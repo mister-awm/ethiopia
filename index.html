@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mister's exam website — Exam, Exercise, Review, Entrance and MCQ practice with instant marking assistance.">
+  <meta name="description" content="Mister's exam website — Exam, Exercise, Review, Entrance and MCQ practice with instant marking assistance and an AI tutor (offline, or live with your own key).">
   <title>Mister's Exam Website</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -18,6 +18,7 @@
       <button type="button" class="nav-btn" data-nav="library">Library</button>
       <button type="button" class="nav-btn" data-nav="manage">Manage</button>
       <button type="button" class="nav-btn" data-nav="history">History</button>
+      <button type="button" class="nav-btn" data-nav="ai">✨ AI Tutor</button>
       <button type="button" class="nav-btn" id="theme-toggle" aria-label="Switch dark or light theme">🌙 Dark</button>
     </nav>
   </header>
@@ -29,6 +30,7 @@
   <footer class="footer">
     <p>Attempts and your own quizzes are saved in this browser only — nothing is sent to a server.</p>
     <p>For marking together, use “Copy answers for pika” after a quiz and paste it to pika.</p>
+    <p>AI Tutor: offline help needs no key. Live AI uses your own key, saved only in this browser — never share it.</p>
   </footer>
 
   <nav class="bottomnav" aria-label="Mobile">
@@ -36,7 +38,10 @@
     <button type="button" data-nav="library">📚<span>Library</span></button>
     <button type="button" data-nav="manage">🛠<span>Manage</span></button>
     <button type="button" data-nav="history">📈<span>History</span></button>
+    <button type="button" data-nav="ai">✨<span>AI Tutor</span></button>
   </nav>
+
+  <button type="button" class="ai-fab" data-nav="ai" aria-label="Open AI Tutor">✨ AI Tutor</button>
 
   <script src="quizzes.js"></script>
   <script src="app.js"></script>
