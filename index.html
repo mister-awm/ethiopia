@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mister's exam website — Exam, Exercise, Review, Entrance and MCQ practice with instant marking assistance.">
+  <title>Mister's Exam Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-nav="dashboard" aria-label="Go to dashboard">
+      <span class="brand-mark" aria-hidden="true">✓</span>
+      <span>Mister's Exam Website</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <button type="button" class="nav-btn" data-nav="dashboard">Dashboard</button>
+      <button type="button" class="nav-btn" data-nav="library">Library</button>
+      <button type="button" class="nav-btn" data-nav="manage">Manage</button>
+      <button type="button" class="nav-btn" data-nav="history">History</button>
+      <button type="button" class="nav-btn" id="theme-toggle" aria-label="Switch dark or light theme">🌙 Dark</button>
+    </nav>
+  </header>
+
+  <main id="app" class="container">
+    <noscript><p class="card">This exam website needs JavaScript turned on to run the quizzes.</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <p>Attempts and your own quizzes are saved in this browser only — nothing is sent to a server.</p>
+    <p>For marking together, use “Copy answers for pika” after a quiz and paste it to pika.</p>
+  </footer>
+
+  <nav class="bottomnav" aria-label="Mobile">
+    <button type="button" data-nav="dashboard">🏠<span>Home</span></button>
+    <button type="button" data-nav="library">📚<span>Library</span></button>
+    <button type="button" data-nav="manage">🛠<span>Manage</span></button>
+    <button type="button" data-nav="history">📈<span>History</span></button>
+  </nav>
+
+  <script src="quizzes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
