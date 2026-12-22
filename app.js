@@ -1,28 +1,22 @@
-// ============================================================
-// Mister's Exam Website — advanced static app
-// HTML/CSS/JavaScript only. No server, libraries or CDN.
-// Library: Exam / Exercise / Review / Entrance / MCQ Practice
-// Modes: Exam, Practice, Review, Entrance. Manage + import/export.
-// Attempts + custom quizzes live in this browser (localStorage).
-// ============================================================
+// Mister's Exam Website — simple, comfortable, animated.
+// Grades 9-12 review structure for all subjects/units (data/index.json),
+// verified quizzes lazy-loaded per unit, custom quizzes + AI in this browser.
+// No history is kept: old attempt/history keys are deleted on load.
 "use strict";
-
-const CATEGORIES = ["Exam", "Exercise", "Review", "Entrance", "MCQ Practice"];
-const SUBJECTS = ["Biology", "Chemistry", "Physics", "Maths", "English", "Agriculture", "Other"];
-const GRADES = ["9", "10", "11", "12", "Entrance"];
-const LETTERS = ["A", "B", "C", "D"];
-const ATTEMPTS_KEY = "misterExamAttempts";
-const CUSTOM_KEY = "misterExamCustomQuizzes";
-const THEME_KEY = "misterExamTheme";
-// AI key is stored separately (misterExamAiSettings) and never exported.
-const MODES = {
-  exam: { label: "Exam", help: "Timed. No answers shown until you submit." },
-  practice: { label: "Practice / MCQ", help: "Check each question instantly, with the explanation." },
-  review: { label: "Review", help: "Study cards: question, flip for answer, mark Know / Don't know." },
-  entrance: { label: "Entrance", help: "Timed MCQ only, optional negative marking, section summary." }
+const CATEGORIES=["Review","Exercise","Exam","Entrance","MCQ Practice"];
+const SUBJECTS=["Biology","Chemistry","Physics","Maths","English","Agriculture","Geography","History","Economics","Citizenship","IT","HPE","Scholastic Aptitude","Other"];
+const GRADES=["9","10","11","12","Entrance"];
+const LETTERS=["A","B","C","D"];
+const CUSTOM_KEY="misterExamCustomQuizzes";
+const SETTINGS_KEY="misterExamSettings";
+const AI_KEY="misterExamAiSettings";
+const SESSION_KEY="misterExamCurrentSession";
+const MODES={
+ exam:{label:"Exam",desc:"Timed. Answers only after you submit."},
+ practice:{label:"Practice / MCQ",desc:"Check each answer instantly, with explanation."},
+ review:{label:"Review",desc:"Study cards. See the answer, mark Know / Don't know."},
+ entrance:{label:"Entrance",desc:"Timed MCQ only. Optional -0.25 for a wrong answer."}
 };
-
-/* ---------- Pure helpers (also tested in Node) ---------- */
 function esc(v) {
   return String(v == null ? "" : v).replace(/&/g, "&amp;").replace(/</g, "&lt;")
     .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
@@ -100,30 +94,6 @@ function scoreAttempt(questions, answers, penalty) {
 }
 function isAnswered(q, e) { return !!e && (q.type === "mcq" ? !!e.answer : !!(e.answer && e.answer.trim())); }
 function isMissed(q, e) { return q.type === "mcq" ? !e || e.answer !== q.correct : !e || e.selfMark !== "got"; }
-function bestForQuiz(id, attempts) {
-  const mine = attempts.filter(function (a) { return String(a.quizId) === String(id) && !a.retakeMissed; });
-  return mine.length ? mine.reduce(function (b, a) { return a.percent > b.percent ? a : b; }, mine[0]) : null;
-}
-function filterQuizzes(quizzes, f, attempts) {
-  attempts = attempts || [];
-  let out = quizzes.filter(function (q) {
-    const hay = (q.title + " " + q.subject + " " + q.unit + " " + q.category + " " + q.tags.join(" ")).toLowerCase();
-    return (f.category === "All" || q.category === f.category || q.tags.includes(f.category)) &&
-      (f.subject === "All" || q.subject === f.subject) &&
-      (f.grade === "All" || q.grade === f.grade) &&
-      (!f.search || hay.includes(f.search.toLowerCase()));
-  });
-  const by = {
-    subject: function (a, b) { return a.subject.localeCompare(b.subject) || a.title.localeCompare(b.title); },
-    grade: function (a, b) { return GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade) || a.title.localeCompare(b.title); },
-    newest: function (a, b) { return String(b.createdAt || b.id).localeCompare(String(a.createdAt || a.id)); },
-    best: function (a, b) {
-      const ba = bestForQuiz(a.id, attempts), bb = bestForQuiz(b.id, attempts);
-      return ((bb && bb.percent) || -1) - ((ba && ba.percent) || -1);
-    }
-  };
-  return out.sort(by[f.sort] || by.subject);
-}
 const STOP = new Set("the and for with that this from into are was were has have had not but any two one each she her they them then than when what which would will can all also its their there been".split(" "));
 function keywordCheck(model, answer) {
   const seen = new Set(), keys = [];
@@ -137,27 +107,6 @@ function keywordCheck(model, answer) {
     return { keyword: k, found: text.includes(k) || text.includes(stem) };
   });
 }
-function dashboardStats(quizzes, attempts) {
-  const totalQ = quizzes.reduce(function (n, q) { return n + q.questions.length; }, 0);
-  const avg = attempts.length ? Math.round(attempts.reduce(function (n, a) { return n + (a.percent || 0); }, 0) / attempts.length) : null;
-  const best = attempts.length ? Math.max.apply(null, attempts.map(function (a) { return a.percent || 0; })) : null;
-  // Streak: consecutive days with an attempt, ending today or yesterday.
-  const days = new Set(attempts.map(function (a) { return new Date(a.date).toDateString(); }));
-  let streak = 0; const d = new Date();
-  if (!days.has(d.toDateString())) d.setDate(d.getDate() - 1);
-  while (days.has(d.toDateString())) { streak++; d.setDate(d.getDate() - 1); }
-  const weak = {};
-  attempts.forEach(function (a) {
-    (a.missedTexts || []).forEach(function (t) { weak[t] = (weak[t] || 0) + 1; });
-  });
-  const weakTopics = Object.keys(weak).sort(function (a, b) { return weak[b] - weak[a]; }).slice(0, 6)
-    .map(function (t) { return { text: t, count: weak[t] }; });
-  return { totalQuizzes: quizzes.length, totalQ, attempts: attempts.length, avg, best, streak,
-    last: attempts[0] || null, weakTopics };
-}
-
-/* ---------- AI tutor: pure helpers (also tested in Node) ---------- */
-// SECURITY: no API key is ever in this code. Live AI is bring-your-own-key:
 // the visitor's key lives only in their browser localStorage and requests
 // go directly from their browser to the provider they chose.
 function stripSecrets(value) {
@@ -174,7 +123,7 @@ function stripSecrets(value) {
 }
 function buildExportPayload(kind, data) {
   // Exports NEVER include AI settings or keys.
-  return stripSecrets(kind === "attempts" ? { attempts: data } : kind === "quizzes" ? { quizzes: data } : data);
+  return stripSecrets(kind === "quizzes" ? { quizzes: data } : data);
 }
 function offlineMarkShort(question, answer) {
   const checks = keywordCheck(question.modelAnswer || "", answer || "");
@@ -264,7 +213,7 @@ function offlineStudyPlan(ctx) {
 function offlineTutorAnswer(action, ctx) {
   ctx = ctx || {};
   if (action === "hint") return offlineHint(ctx.question, ctx.quiz);
-  if (action === "explain" || action === "missed") return offlineExplain(ctx.question, ctx.quiz, ctx.entry);
+  if (action === "explain" || action === "missed" || action === "why") return offlineExplain(ctx.question, ctx.quiz, ctx.entry);
   if (action === "mark") {
     if (!ctx.question || ctx.question.type !== "short") return "Open a short-answer question or result, then ask me to mark it.";
     return offlineMarkShort(ctx.question, ctx.entry && ctx.entry.answer).text;
@@ -302,7 +251,7 @@ function buildAiPrompt(action, ctx, userText) {
   const asks = {
     hint: "Give a hint only. Do NOT reveal or name the correct answer. Guide the student to eliminate options / plan points.",
     explain: "Explain this question step by step: why the correct answer is correct and why each other option is wrong (or, for short answer, the key ideas).",
-    missed: "Explain why the student missed this: their trap, the correct idea, and a memory rule so they do not miss it again.",
+    why: "Explain why the student missed this: their trap, the correct idea, and a memory rule so they do not miss it again.",
     mark: "Mark the student's short answer against the model answer. Give a suggested score out of 1 (0, 0.5 or 1), key ideas found, key ideas missing, and a corrected version in simple English. Say this is marking assistance, not a final mark.",
     practice: "Make 5 new practice questions on this topic (mix MCQ with A-D options and short answer), with answers and short explanations at the end, separated so the student can try first.",
     plan: "Make a short 3-day study plan from the weak topics and result. Specific, realistic, 30-45 minutes a day."
@@ -349,1027 +298,647 @@ function aiErrorMessage(status, detail) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { CATEGORIES, SUBJECTS, GRADES, validateQuiz, scoreAttempt, filterQuizzes, keywordCheck, dashboardStats, normalizeQuiz, stripSecrets, buildExportPayload, offlineTutorAnswer, offlineMarkShort, offlineHint, buildAiPrompt, parseAiQuizJson, extractGeminiText, extractOpenAiText, aiErrorMessage };
+  module.exports = { CATEGORIES, SUBJECTS, GRADES, validateQuiz, scoreAttempt, keywordCheck, normalizeQuiz, stripSecrets, buildExportPayload, offlineTutorAnswer, offlineMarkShort, offlineHint, buildAiPrompt, parseAiQuizJson, extractGeminiText, extractOpenAiText, aiErrorMessage };
 }
 
 /* ---------- Browser app ---------- */
-if (typeof document !== "undefined") {
-const $app = document.getElementById("app");
-let view = "dashboard";
-let filters = { category: "All", subject: "All", grade: "All", search: "", sort: "subject" };
-let session = null;       // exam/practice/entrance session
-let review = null;        // review-mode session
-let setup = null;         // {quiz, mode, minutes, penalty}
-let draft = null;         // manage editor draft
-let manageMsg = "";
-let timerId = null;
+// ---------- Browser state (settings, custom quizzes, AI, current session only) ----------
+const $app=document.getElementById("app");
+let view="home", direction="forward", coverage=null, coverageError="";
+let selectedGrade="9", selectedSubject=null, searchText="", coverageFilter={grade:"All",status:"All",q:""};
+let session=null, result=null, setup=null, timerId=null;
+let aiChat=[], aiBusy=false, aiAbort=null, aiReturn=null;
+let manageDraft=null, importMessage="", generatorPreview=null;
 
-function loadJSON(key, fallback) {
-  try { const v = JSON.parse(localStorage.getItem(key) || "null"); return v == null ? fallback : v; }
-  catch (e) { return fallback; }
+function deleteOldHistory(){
+  const exact=["misterExamAttempts","misterExamHistory","examAttempts","examHistory","attempts","history"];
+  try{
+    exact.forEach(k=>localStorage.removeItem(k));
+    Object.keys(localStorage).forEach(k=>{ if(/attempt|history/i.test(k)) localStorage.removeItem(k); });
+  }catch(e){}
 }
-function saveJSON(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
-const loadAttempts = function () { const a = loadJSON(ATTEMPTS_KEY, []); return Array.isArray(a) ? a : []; };
-const loadCustom = function () { const a = loadJSON(CUSTOM_KEY, []); return Array.isArray(a) ? a.map(function (q) { return normalizeQuiz(q, "custom"); }) : []; };
-function allQuizzes() {
-  const defaults = (typeof QUIZZES !== "undefined" ? QUIZZES : []).map(function (q) { return normalizeQuiz(q, "default"); });
-  return defaults.concat(loadCustom());
+function loadJSON(key,fallback){try{const v=JSON.parse(localStorage.getItem(key)||"null");return v==null?fallback:v}catch(e){return fallback}}
+function saveJSON(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
+function settings(){return Object.assign({theme:"light",motion:"on",grade:"9"},loadJSON(SETTINGS_KEY,{}))}
+function saveSettings(patch){const s=Object.assign(settings(),patch);saveJSON(SETTINGS_KEY,s);applySettings();return s}
+function applySettings(){
+  const s=settings();
+  document.body.classList.toggle("dark",s.theme==="dark");
+  document.body.classList.toggle("motion-reduced",s.motion==="reduced");
+  document.body.classList.toggle("motion-off",s.motion==="off");
+  selectedGrade=s.grade||"9";
+  const m=document.getElementById("motion-toggle"); if(m)m.textContent="Motion: "+(s.motion==="on"?"On":s.motion==="reduced"?"Reduced":"Off");
+  const t=document.getElementById("theme-toggle"); if(t)t.textContent=s.theme==="dark"?"☀️":"🌙";
 }
-function findQuiz(id) { return allQuizzes().find(function (q) { return String(q.id) === String(id); }); }
-function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
-function setNav() {
-  document.querySelectorAll("[data-nav]").forEach(function (b) {
-    b.classList.toggle("active", b.getAttribute("data-nav") === view);
+function toast(msg){const t=document.getElementById("toast");if(!t)return;t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400)}
+function loadCustom(){const a=loadJSON(CUSTOM_KEY,[]);return Array.isArray(a)?a.map(q=>normalizeQuiz(q,"custom")):[]}
+function defaultQuizzes(){return (typeof QUIZZES!=="undefined"?QUIZZES:[]).map(q=>normalizeQuiz(q,"default"))}
+function allQuizzes(){return defaultQuizzes().concat(loadCustom())}
+function findQuiz(id){return allQuizzes().find(q=>String(q.id)===String(id))}
+function coursesFor(grade){return coverage?coverage.courses.filter(c=>String(c.grade)===String(grade)):[]}
+function readyCount(course){return course.units.filter(u=>u.status==="ready").length}
+function questionCount(course){return course.units.reduce((n,u)=>n+(u.questions||0),0)}
+
+async function loadCoverage(){
+  try{
+    const r=await fetch("data/index.json",{cache:"no-cache"});
+    if(!r.ok)throw new Error("index "+r.status);
+    coverage=await r.json();
+  }catch(e){
+    coverageError="Coverage map could not load (offline or file opened directly). Your ready quizzes below still work.";
+    coverage={totalCourses:42,totalUnits:328,readyUnits:2,readyQuestions:30,courses:[],entrance:{streams:{Natural:["English","Maths","Scholastic Aptitude","Physics","Chemistry","Biology"],Social:["English","Maths","Scholastic Aptitude","Geography","History","Economics"]}}};
+  }
+}
+async function loadUnitQuiz(course,unit){
+  if(unit.path){
+    try{const r=await fetch(unit.path,{cache:"no-cache"});if(r.ok){const q=await r.json();return normalizeQuiz(q,"default")}}catch(e){}
+  }
+  return findQuiz(unit.quizId);
+}
+
+function setNav(){
+  document.querySelectorAll("[data-nav]").forEach(b=>{
+    const active=b.dataset.nav===view||(view==="subjects"&&b.dataset.nav==="home")||(view==="units"&&b.dataset.nav==="coverage");
+    b.classList.toggle("active",active);
   });
 }
-function go(next) { if (next !== "ai") { stopTimer(); session = null; review = null; } view = next; render(); window.scrollTo(0, 0); }
-function badges(q) {
-  return '<div class="badges"><span class="badge cat">' + esc(q.category) + '</span>' +
-    '<span class="badge">' + esc(q.subject) + '</span><span class="badge">Grade ' + esc(q.grade) + '</span>' +
-    '<span class="badge ' + (q.source === "default" ? "default" : "custom") + '">' +
-    (q.source === "default" ? "Default · locked" : "My quiz") + "</span>" +
-    q.tags.filter(function (t) { return t !== q.category; }).map(function (t) {
-      return '<span class="badge">' + esc(t) + "</span>"; }).join("") + "</div>";
+function go(next,back){
+  if(next!=="ai"&&next!=="session"){stopTimer()}
+  direction=back?"back":"forward"; view=next; render(); window.scrollTo({top:0,behavior:settings().motion==="off"?"auto":"smooth"});
 }
-function quizCard(q, attempts) {
-  const mcq = q.questions.filter(function (x) { return x.type === "mcq"; }).length;
-  const best = bestForQuiz(q.id, attempts);
-  const mine = attempts.filter(function (a) { return String(a.quizId) === String(q.id); }).length;
-  return '<article class="card quiz-card">' + badges(q) + "<h3>" + esc(q.title) + "</h3>" +
-    '<p class="muted">' + esc(q.unit) + " · " + q.questions.length + " questions (" + mcq + " MCQ" +
-    (q.questions.length - mcq ? " + " + (q.questions.length - mcq) + " short" : "") + ")<br>" +
-    mine + (mine === 1 ? " attempt" : " attempts") + (best ? " · Best " + best.percent + "%" : " · Not attempted yet") + "</p>" +
-    '<div class="card-actions"><button class="btn primary" data-action="setup" data-id="' + esc(q.id) + '">Start</button>' +
-    '<button class="btn" data-action="quick-review" data-id="' + esc(q.id) + '">Review</button>' +
-    '<button class="btn" data-action="duplicate" data-id="' + esc(q.id) + '">Duplicate</button></div></article>';
+function shell(html){$app.innerHTML='<div class="view'+(direction==="back"?" back":"")+'">'+html+"</div>";setNav();bindCommon()}
+function crumbs(parts){
+  return '<nav class="crumbs" aria-label="Breadcrumb"><button data-nav="home">Home</button>'+
+   parts.map(p=>'<span aria-hidden="true">›</span>'+(p.nav?'<button data-nav="'+p.nav+'">'+esc(p.label)+"</button>":"<span>"+esc(p.label)+"</span>")).join("")+"</nav>";
 }
-function categoryCounts(quizzes) {
-  const c = {}; CATEGORIES.forEach(function (cat) {
-    c[cat] = quizzes.filter(function (q) { return q.category === cat || q.tags.includes(cat); }).length;
-  }); return c;
+function bindCommon(){
+  document.querySelectorAll("[data-nav]").forEach(b=>{b.onclick=()=>{if(view==="session"&&b.dataset.nav==="ai"){aiReturn="session"}go(b.dataset.nav)}});
+}
+function quizCard(q){
+  const mcq=q.questions.filter(x=>x.type==="mcq").length, sh=q.questions.length-mcq;
+  return '<article class="card tap-card"><div class="badges"><span class="badge ready">Ready</span><span class="badge">'+esc(q.category)+'</span><span class="badge">Grade '+esc(q.grade)+'</span><span class="badge">'+esc(q.source==="default"?"Default":"My quiz")+'</span></div>'+
+  "<h3>"+esc(q.subject)+" — "+esc(q.title)+"</h3><p class='muted'>"+esc(q.unit)+" · "+q.questions.length+" questions ("+mcq+" MCQ"+(sh?" + "+sh+" short":"")+")</p>"+
+  '<div class="card-actions"><button class="btn primary" data-start="'+esc(q.id)+'">Start</button></div></article>';
+}
+function bindStarts(scope){
+  (scope||document).querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const q=findQuiz(b.dataset.start);if(q)openSetup(q)});
 }
 
-/* ----- Dashboard ----- */
-function renderDashboard() {
-  const quizzes = allQuizzes(), attempts = loadAttempts(), s = dashboardStats(quizzes, attempts);
-  const counts = categoryCounts(quizzes);
-  const suggestions = quizzes.filter(function (q) { return !bestForQuiz(q.id, attempts); }).slice(0, 3);
-  const retry = quizzes.map(function (q) { return { q: q, best: bestForQuiz(q.id, attempts) }; })
-    .filter(function (x) { return x.best && x.best.percent < 85; })
-    .sort(function (a, b) { return a.best.percent - b.best.percent; }).slice(0, 3);
-  $app.innerHTML =
-    '<section class="hero"><h1>Exam, Exercise, Review & Entrance</h1>' +
-    "<p>All your quizzes in one organised place. Pick a category, choose a mode — Exam, Practice, Review or Entrance — and get marking assistance instantly.</p>" +
-    '<div class="toolbar"><button class="btn primary" data-nav="library">Open library</button>' +
-    '<button class="btn" data-nav="manage">Add / manage quizzes</button>' +
-    '<button class="btn" data-nav="ai">✨ AI Tutor</button></div></section>' +
-    '<section class="stats" aria-label="Your progress">' +
-    [["Quizzes", s.totalQuizzes], ["Questions", s.totalQ], ["Attempts", s.attempts],
-     ["Average", s.avg == null ? "—" : s.avg + "%"], ["Best", s.best == null ? "—" : s.best + "%"],
-     ["Day streak", s.streak]].map(function (x) {
-      return '<div class="stat"><strong>' + x[1] + "</strong><span>" + x[0] + "</span></div>"; }).join("") + "</section>" +
-    '<section class="card"><h2>Categories</h2><div class="filter-row">' +
-    CATEGORIES.map(function (cat) {
-      return '<button class="chip" data-action="cat" data-cat="' + cat + '">' + cat + " (" + counts[cat] + ")</button>";
-    }).join("") + "</div>" +
-    (counts.Entrance === 0 ? '<p class="muted">No Entrance quizzes yet — add one in Manage, or ask pika to add a verified set. Same for any empty category: the shelf is ready, nothing is invented.</p>' : "") +
-    "</section>" +
-    '<section class="card" style="margin-top:16px"><h2>Weak topics</h2>' +
-    (s.weakTopics.length ? "<ul>" + s.weakTopics.map(function (w) {
-        return "<li>" + esc(w.text) + ' <span class="muted">(missed ' + w.count + "×)</span></li>"; }).join("") + "</ul>"
-      : '<p class="muted">No weak topics yet. Finish a quiz and the questions you miss will collect here.</p>') + "</section>" +
-    (s.last ? '<section class="card" style="margin-top:16px"><h2>Last attempt</h2><p>' +
-      esc(s.last.subject) + " · " + esc(s.last.quizTitle) + " — <strong>" + s.last.percent + "%</strong> · " +
-      fmtDate(s.last.date) + '</p><button class="btn" data-nav="history">See history</button></section>' : "") +
-    "<h2 style='margin-top:24px'>" + (retry.length ? "Retake to improve" : "Start here") + "</h2>" +
-    '<section class="grid">' +
-    (retry.length ? retry.map(function (x) { return quizCard(x.q, attempts); }).join("")
-      : suggestions.map(function (q) { return quizCard(q, attempts); }).join("") ||
-        '<div class="card empty">Every quiz attempted. Add a new set in Manage.</div>') + "</section>";
+function renderHome(){
+  const s=settings(); selectedGrade=s.grade||"9";
+  const courses=coursesFor(selectedGrade);
+  const ready=allQuizzes();
+  const saved=loadJSON(SESSION_KEY,null);
+  shell(
+   '<section class="hero"><h1>Start in 3 taps.</h1><p>Pick your grade, pick a subject, pick a unit. Review for every Grade 9–12 subject is organised here — ready sets start now, coming sets show exactly where they will live.</p></section>'+
+   (saved&&saved.quizId?'<section class="card" style="margin-bottom:14px"><h2>Continue where you left off</h2><p class="muted">'+esc(saved.title||"Quiz")+" · Question "+((saved.index||0)+1)+" of "+(saved.total||"?")+'</p><button class="btn primary big" id="continue-btn">Continue</button></section>':"")+
+   '<h2>1. Your grade</h2><div class="grade-row" role="group" aria-label="Choose grade">'+
+   ["9","10","11","12"].map(g=>'<button class="grade-btn'+(g===selectedGrade?" active":"")+'" data-grade="'+g+'">Grade '+g+"<small>"+coursesFor(g).length+" subjects · "+coursesFor(g).reduce((n,c)=>n+c.units.length,0)+" units</small></button>").join("")+"</div>"+
+   '<div class="toolbar"><button class="btn primary" data-nav="entrance">🎓 Entrance practice</button><button class="btn" data-nav="coverage">📚 All Review coverage map</button><button class="btn" data-nav="ai">✨ Ask AI Tutor</button></div>'+
+   (coverageError?'<p class="error">'+esc(coverageError)+"</p>":"")+
+   "<h2>2. Subject — Grade "+esc(selectedGrade)+"</h2>"+
+   (courses.length?'<div class="grid">'+courses.map(c=>'<button class="card tap-card" data-subject="'+esc(c.slug)+'"><h3>'+esc(c.subject)+'</h3><p class="muted">'+c.units.length+" units · "+readyCount(c)+" ready · "+questionCount(c)+' questions</p><span class="badge '+(readyCount(c)?"ready":"coming")+'">'+(readyCount(c)?readyCount(c)+" ready":"Coming soon")+"</span></button>").join("")+"</div>"
+     :'<div class="grid">'+ready.map(quizCard).join("")+"</div>")+
+   "<h2 style='margin-top:26px'>Ready now</h2>"+(ready.length?'<div class="grid">'+ready.map(quizCard).join("")+"</div>":'<div class="card empty">No ready quizzes yet. Add one in Manage.</div>')
+  );
+  document.querySelectorAll("[data-grade]").forEach(b=>b.onclick=()=>{saveSettings({grade:b.dataset.grade});renderHome();toast("Grade "+b.dataset.grade+" saved")});
+  document.querySelectorAll("[data-subject]").forEach(b=>b.onclick=()=>{selectedSubject=courses.find(c=>c.slug===b.dataset.subject);go("units")});
+  const cb=document.getElementById("continue-btn"); if(cb)cb.onclick=resumeSession;
+  bindStarts();
 }
-
-/* ----- Library ----- */
-function chipRow(label, values, key, counts) {
-  return '<div class="filter-row"><strong>' + label + "</strong>" + values.map(function (v) {
-    const n = counts && counts[v] != null ? " (" + counts[v] + ")" : "";
-    return '<button class="chip' + (filters[key] === v ? " active" : "") + '" data-action="filter" data-key="' +
-      key + '" data-value="' + esc(v) + '">' + esc(v) + n + "</button>";
-  }).join("") + "</div>";
-}
-function renderLibrary() {
-  const quizzes = allQuizzes(), attempts = loadAttempts();
-  const shown = filterQuizzes(quizzes, filters, attempts);
-  const emptyCat = filters.category !== "All" && !shown.length;
-  $app.innerHTML = '<section class="hero"><h1>Quiz library</h1><p>Filter by category, subject and grade. ' +
-    "Default quizzes are locked and verified; your own quizzes are labelled “My quiz”.</p></section>" +
-    '<section class="filters" aria-label="Filters">' +
-    chipRow("Category", ["All"].concat(CATEGORIES), "category", categoryCounts(quizzes)) +
-    chipRow("Subject", ["All"].concat(SUBJECTS), "subject") +
-    chipRow("Grade", ["All"].concat(GRADES), "grade") +
-    '<div class="form-grid"><div class="field"><label for="search">Search</label>' +
-    '<input id="search" type="search" placeholder="Cells, Solutions, Unit 2…" value="' + esc(filters.search) + '"></div>' +
-    '<div class="field"><label for="sort">Sort by</label><select id="sort">' +
-    [["subject", "Subject"], ["grade", "Grade"], ["newest", "Newest"], ["best", "Best score"]].map(function (o) {
-      return '<option value="' + o[0] + '"' + (filters.sort === o[0] ? " selected" : "") + ">" + o[1] + "</option>";
-    }).join("") + "</select></div></div>" +
-    '<div class="toolbar"><span class="muted">' + shown.length + " of " + quizzes.length + ' quizzes</span><span class="spacer"></span>' +
-    '<button class="btn" data-action="clear-filters">Clear filters</button></div></section>' +
-    (shown.length ? '<section class="grid">' + shown.map(function (q) { return quizCard(q, attempts); }).join("") + "</section>"
-      : '<section class="card empty"><h2>' + (emptyCat ? "No " + esc(filters.category) + " quizzes yet" : "Nothing matches") + "</h2>" +
-        "<p>" + (emptyCat
-          ? "Add one in Manage, import a verified JSON set, or ask pika to add a verified set. Nothing here is invented or labelled official without a source."
-          : "Try clearing a filter or changing your search.") + '</p><div class="toolbar" style="justify-content:center">' +
-        '<button class="btn primary" data-nav="manage">Go to Manage</button>' +
-        '<button class="btn" data-action="clear-filters">Clear filters</button></div></section>');
-  const search = document.getElementById("search");
-  search.addEventListener("input", function () {
-    filters.search = search.value;
-    const pos = search.selectionStart; renderLibrary();
-    const again = document.getElementById("search"); again.focus(); again.setSelectionRange(pos, pos);
-  });
-  document.getElementById("sort").addEventListener("change", function (e) { filters.sort = e.target.value; renderLibrary(); });
-}
-
-/* ----- Setup + modes ----- */
-function renderSetup() {
-  const q = setup.quiz;
-  const mcqCount = q.questions.filter(function (x) { return x.type === "mcq"; }).length;
-  $app.innerHTML = '<section class="card">' + badges(q) + "<h1>" + esc(q.subject) + " · " + esc(q.title) + "</h1>" +
-    '<p class="muted">' + esc(q.unit) + " · " + q.questions.length + " questions (" + mcqCount + " MCQ)</p>" +
-    "<h2>Choose a mode</h2><div class='mode-grid'>" +
-    Object.keys(MODES).map(function (m) {
-      const disabled = m === "entrance" && mcqCount === 0;
-      return '<button class="mode-card' + (setup.mode === m ? " selected" : "") + '" data-action="mode" data-mode="' + m + '"' +
-        (disabled ? " disabled" : "") + "><strong>" + MODES[m].label + "</strong>" + MODES[m].help +
-        (disabled ? "<br>No MCQ in this quiz." : "") + "</button>";
-    }).join("") + "</div>" +
-    (setup.mode !== "review" ?
-      '<div class="form-grid"><div class="field"><label for="minutes">Time limit</label><select id="minutes">' +
-      [10, 15, 20, 30, 0].map(function (m) {
-        return '<option value="' + m + '"' + (setup.minutes === m ? " selected" : "") + ">" +
-          (m ? m + " minutes" : "Untimed") + "</option>"; }).join("") + "</select></div>" +
-      (setup.mode === "entrance" ?
-        '<div class="field"><label for="penalty">Negative marking</label><select id="penalty">' +
-        '<option value="0"' + (setup.penalty === 0 ? " selected" : "") + ">Off (0)</option>" +
-        '<option value="0.25"' + (setup.penalty === 0.25 ? " selected" : "") + ">−0.25 per wrong answer</option></select></div>" : "") +
-      "</div>" : "") +
-    '<div class="toolbar"><button class="btn primary" data-action="begin">Begin ' + MODES[setup.mode].label + "</button>" +
-    '<button class="btn" data-nav="library">Back to library</button></div>' +
-    '<p class="muted">Keyboard: A–D or 1–4 to answer, ← → to move, F to flag.</p></section>';
-}
-function beginSession(quiz, questions, mode, minutes, penalty, retakeMissed) {
-  stopTimer();
-  if (mode === "review") {
-    review = { quiz, questions, index: 0, flipped: false, marks: questions.map(function () { return ""; }) };
-    view = "review"; render(); return;
-  }
-  session = { quiz, questions, mode, minutes, penalty: penalty || 0, retakeMissed: !!retakeMissed,
-    index: 0, answers: questions.map(function () { return { answer: "", selfMark: "" }; }),
-    flags: questions.map(function () { return false; }), checked: questions.map(function () { return false; }),
-    startedAt: Date.now(), secondsLeft: minutes ? minutes * 60 : null };
-  view = "exam"; render();
-  timerId = setInterval(function () {
-    if (!session) return stopTimer();
-    if (session.secondsLeft != null) {
-      session.secondsLeft--;
-      const el = document.getElementById("timer");
-      if (el) { el.textContent = fmtTime(session.secondsLeft); el.classList.toggle("low", session.secondsLeft < 60); }
-      if (session.secondsLeft <= 0) submitSession(true);
-    }
-  }, 1000);
-}
-function renderExam() {
-  const s = session, q = s.questions[s.index], e = s.answers[s.index];
-  const answered = s.questions.filter(function (x, i) { return isAnswered(x, s.answers[i]); }).length;
-  let body = "";
-  if (q.type === "mcq") {
-    body = '<div class="options" role="radiogroup" aria-label="Answer choices">' + q.options.map(function (opt, i) {
-      const letter = LETTERS[i];
-      let cls = "option" + (e.answer === letter ? " selected" : "");
-      if (s.mode === "practice" && s.checked[s.index]) {
-        if (letter === q.correct) cls += " correct";
-        else if (e.answer === letter) cls += " wrong";
-      }
-      return '<button class="' + cls + '" data-action="answer" data-letter="' + letter + '" aria-checked="' +
-        (e.answer === letter) + '"><span class="letter">' + letter + "</span><span>" + esc(opt) + "</span></button>";
-    }).join("") + "</div>";
-    if (s.mode === "practice") {
-      body += s.checked[s.index]
-        ? '<div class="explain' + (e.answer === q.correct ? "" : " bad") + '"><strong>' +
-          (e.answer === q.correct ? "Correct. " : "Not quite — correct answer is " + q.correct + ". ") +
-          "</strong>" + esc(q.explanation) + "</div>"
-        : '<button class="btn" data-action="check"' + (e.answer ? "" : " disabled") + ">Check answer</button>";
-    }
-  } else {
-    body = '<div class="field"><label for="short-answer">Your answer</label>' +
-      '<textarea id="short-answer" placeholder="Write in your own words…">' + esc(e.answer) + "</textarea></div>";
-    if (s.mode === "practice") {
-      body += s.checked[s.index]
-        ? '<div class="explain"><strong>Model answer:</strong> ' + esc(q.modelAnswer) + keywordHtml(q, e) + "</div>"
-        : '<button class="btn" data-action="check">Show model answer + keyword check</button>';
-    }
-  }
-  $app.innerHTML = '<section class="card"><div class="exam-head"><div>' + badges(s.quiz) +
-    "<h1>" + esc(s.quiz.title) + " — " + MODES[s.mode].label + (s.retakeMissed ? " (missed retake)" : "") + "</h1>" +
-    '<p class="muted">Question ' + (s.index + 1) + " of " + s.questions.length + " · " + answered + " answered" +
-    (s.mode === "entrance" && s.penalty ? " · −" + s.penalty + " per wrong" : "") + "</p></div>" +
-    (s.secondsLeft != null ? '<div class="timer" id="timer" aria-label="Time left">' + fmtTime(s.secondsLeft) + "</div>"
-      : '<div class="timer">Untimed</div>') + "</div>" +
-    '<div class="progress" aria-hidden="true"><i style="width:' + Math.round(answered / s.questions.length * 100) + '%"></i></div>' +
-    '<nav class="navigator" aria-label="Question navigator">' + s.questions.map(function (x, i) {
-      return '<button class="nav-q' + (isAnswered(x, s.answers[i]) ? " answered" : "") +
-        (i === s.index ? " current" : "") + (s.flags[i] ? " flagged" : "") +
-        '" data-action="goto" data-index="' + i + '" aria-label="Question ' + (i + 1) + '">' + (i + 1) + "</button>";
-    }).join("") + "</nav>" +
-    "<h2>" + esc(q.text) + "</h2>" + body +
-    '<div class="toolbar"><button class="btn" data-action="prev"' + (s.index === 0 ? " disabled" : "") + ">← Previous</button>" +
-    '<button class="btn" data-action="flag">' + (s.flags[s.index] ? "⚑ Flagged" : "⚑ Flag for review") + "</button>" +
-    '<span class="spacer"></span>' +
-    (s.index < s.questions.length - 1
-      ? '<button class="btn primary" data-action="next">Next →</button>'
-      : '<button class="btn good" data-action="submit">Submit</button>') +
-    '<button class="btn" data-action="submit">Submit now</button>' +
-    '<button class="btn" data-nav="ai">✨ Ask AI Tutor</button></div></section>';
-  const ta = document.getElementById("short-answer");
-  if (ta) ta.addEventListener("input", function () { s.answers[s.index].answer = ta.value; });
-}
-function keywordHtml(q, e) {
-  const checks = keywordCheck(q.modelAnswer, e.answer);
-  return '<p><strong>Keyword assistance</strong> <span class="muted">(assistance, not a final mark)</span><br>' +
-    checks.map(function (c) {
-      return '<span class="kw ' + (c.found ? "found" : "missing") + '">' + (c.found ? "✓ " : "✗ ") + esc(c.keyword) + "</span>";
-    }).join("") + "</p>";
-}
-function submitSession(auto) {
-  if (!session) return;
-  const s = session;
-  const unanswered = s.questions.filter(function (q, i) { return !isAnswered(q, s.answers[i]); }).length;
-  if (!auto && unanswered && !window.confirm(unanswered + " question(s) unanswered. Submit anyway?")) return;
-  stopTimer();
-  const score = scoreAttempt(s.questions, s.answers, s.penalty);
-  const attempt = {
-    id: "a" + Date.now(), quizId: s.quiz.id, quizTitle: s.quiz.title, subject: s.quiz.subject,
-    unit: s.quiz.unit, category: s.quiz.category, grade: s.quiz.grade, mode: s.mode, penalty: s.penalty,
-    date: new Date().toISOString(), timeLimitMinutes: s.minutes,
-    timeTakenSeconds: Math.round((Date.now() - s.startedAt) / 1000), autoSubmitted: !!auto,
-    retakeMissed: s.retakeMissed, answers: s.answers, questions: s.questions,
-    missedTexts: s.questions.filter(function (q, i) { return isMissed(q, s.answers[i]); })
-      .map(function (q) { return q.text; }),
-    points: score.points, total: score.total, percent: score.percent
+function renderUnits(){
+  const c=selectedSubject; if(!c){go("home",true);return}
+  shell(crumbs([{label:"Grade "+c.grade,nav:"home"},{label:c.subject}])+
+   "<h1>"+esc(c.subject)+" — Grade "+c.grade+"</h1><p class='muted'>"+esc(c.stream)+" · "+c.units.length+" units · "+readyCount(c)+" ready · "+questionCount(c)+" questions. Tap a ready unit to start.</p>"+
+   '<div class="search"><input id="unit-search" type="search" placeholder="Search units…" value="'+esc(searchText)+'" aria-label="Search units"></div><div id="unit-list"></div>');
+  const draw=()=>{
+    const q=searchText.toLowerCase();
+    const units=c.units.filter(u=>!q||u.title.toLowerCase().includes(q)||String(u.n)===q);
+    document.getElementById("unit-list").innerHTML=units.length?units.map(u=>
+      '<button class="card tap-card unit-row" data-unit="'+u.n+'"><span class="unit-num">'+u.n+'</span><span class="grow"><h3>'+esc(u.title)+'</h3><span class="muted small">Unit '+u.n+" · Review"+(u.questions?" · "+u.questions+" questions":"")+'</span></span><span class="badge '+(u.status==="ready"?"ready":"coming")+'">'+(u.status==="ready"?"Ready":"Coming soon")+"</span></button>").join("")
+      :'<div class="card empty"><h3>No unit matches</h3><p class="muted">Try another word, or clear the search.</p><button class="btn" id="clear-search">Clear search</button></div>';
+    document.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>openUnit(c,c.units[Number(b.dataset.unit)-1]));
+    const cs=document.getElementById("clear-search"); if(cs)cs.onclick=()=>{searchText="";renderUnits()};
   };
-  const attempts = loadAttempts(); attempts.unshift(attempt); saveJSON(ATTEMPTS_KEY, attempts);
-  const quiz = s.quiz, questions = s.questions; session = null;
-  view = "results"; renderResults(quiz, questions, attempt);
+  draw();
+  document.getElementById("unit-search").oninput=e=>{searchText=e.target.value;draw()};
 }
-function sectionSummary(quiz, questions, attempt) {
-  const groups = {};
-  questions.forEach(function (q, i) {
-    const key = q.section || quiz.subject + " · " + quiz.unit;
-    groups[key] = groups[key] || { correct: 0, total: 0 };
-    if (q.type === "mcq") { groups[key].total++; if ((attempt.answers[i] || {}).answer === q.correct) groups[key].correct++; }
-  });
-  return Object.keys(groups).filter(function (k) { return groups[k].total; }).map(function (k) {
-    return "<li>" + esc(k) + ": " + groups[k].correct + "/" + groups[k].total + "</li>"; }).join("");
-}
-function renderResults(quiz, questions, attempt) {
-  const score = scoreAttempt(questions, attempt.answers, attempt.penalty || 0);
-  attempt.points = score.points; attempt.total = score.total; attempt.percent = score.percent;
-  attempt.missedTexts = questions.filter(function (q, i) { return isMissed(q, attempt.answers[i]); })
-    .map(function (q) { return q.text; });
-  const attempts = loadAttempts();
-  const ix = attempts.findIndex(function (a) { return a.id === attempt.id; });
-  if (ix >= 0) { attempts[ix] = attempt; saveJSON(ATTEMPTS_KEY, attempts); }
-  const missed = questions.map(function (q, i) { return isMissed(q, attempt.answers[i]) ? i : -1; })
-    .filter(function (i) { return i >= 0; });
-  $app.innerHTML = '<section class="card"><p class="muted">' + esc(quiz.subject) + " · " + esc(quiz.unit) +
-    " · " + MODES[attempt.mode || "exam"].label + "</p><h1>" + esc(quiz.title) + " — results</h1>" +
-    '<p class="score-big">' + score.points + "/" + score.total + " · " + score.percent + "%</p>" +
-    "<p>MCQ " + score.mcqCorrect + "/" + score.mcqTotal +
-    (score.shortTotal ? " · Short-answer self-mark " + score.shortPoints + "/" + score.shortTotal : "") +
-    (attempt.penalty ? " · Negative marking −" + attempt.penalty + " × " + score.mcqWrong + " wrong" : "") +
-    "<br>Time taken " + fmtTime(attempt.timeTakenSeconds) + (attempt.autoSubmitted ? " · Time ran out, submitted for you." : "") + "</p>" +
-    (attempt.mode === "entrance" ? "<h3>Section summary</h3><ul>" + sectionSummary(quiz, questions, attempt) + "</ul>" : "") +
-    '<div class="toolbar"><button class="btn primary" data-action="retake" data-id="' + esc(quiz.id) + '">Retake quiz</button>' +
-    (missed.length ? '<button class="btn" data-action="retake-missed">Retake only missed (' + missed.length + ")</button>" : "") +
-    '<button class="btn" data-action="copy">Copy answers for pika</button>' +
-    '<button class="btn" data-nav="ai">✨ AI Tutor</button>' +
-    '<button class="btn" data-nav="library">Library</button><button class="btn" data-nav="history">History</button></div>' +
-    '<p id="copy-msg" class="muted" role="status"></p></section>' +
-    (missed.length ? '<section class="card" style="margin-top:16px"><h2>Weak topics — review these</h2><ul>' +
-      missed.map(function (i) { return "<li>" + esc(questions[i].text) + "</li>"; }).join("") + "</ul></section>" : "") +
-    questions.map(function (q, i) {
-      const e = attempt.answers[i] || {};
-      if (q.type === "mcq") {
-        const ok = e.answer === q.correct;
-        return '<article class="card" style="margin-top:14px"><h3>' + (i + 1) + ". " + esc(q.text) + "</h3>" +
-          "<p>Your answer: <strong>" + (e.answer ? e.answer + ". " + esc(q.options[LETTERS.indexOf(e.answer)]) : "— blank") +
-          "</strong><br>Correct: <strong>" + q.correct + ". " + esc(q.options[LETTERS.indexOf(q.correct)]) + "</strong></p>" +
-          '<div class="explain' + (ok ? "" : " bad") + '">' + esc(q.explanation) + "</div>" +
-          (ok ? "" : '<div class="toolbar"><button class="btn" data-ai-action="explain-missed" data-index="' + i + '">✨ Ask AI why I missed this</button></div>') +
-          (aiMarkFeedback[i] ? '<div class="explain ai-feedback">' + esc(aiMarkFeedback[i]) + "</div>" : "") + "</article>";
-      }
-      return '<article class="card" style="margin-top:14px"><h3>' + (i + 1) + ". " + esc(q.text) + "</h3>" +
-        "<p><strong>Your answer:</strong> " + esc(e.answer || "— blank") + "</p>" +
-        '<div class="explain"><strong>Model answer:</strong> ' + esc(q.modelAnswer) + keywordHtml(q, e) + "</div>" +
-        '<div class="toolbar" aria-label="Self mark">' +
-        [["got", "Got it (1)"], ["partly", "Partly (½)"], ["missed", "Missed (0)"]].map(function (m) {
-          return '<button class="chip' + (e.selfMark === m[0] ? " active" : "") +
-            '" data-action="selfmark" data-index="' + i + '" data-mark="' + m[0] + '">' + m[1] + "</button>";
-        }).join("") + '<button class="chip" data-ai-action="mark-short" data-index="' + i + '">✨ Ask AI to mark</button></div>' +
-        (aiMarkFeedback[i] ? '<div class="explain ai-feedback">' + esc(aiMarkFeedback[i]) + "</div>" : "") + "</article>";
-    }).join("");
-  $app.dataset.quizId = quiz.id;
-  window._lastResult = { quiz: quiz, questions: questions, attempt: attempt, missed: missed };
-}
-function copyForPika() {
-  const r = window._lastResult; if (!r) return;
-  const score = scoreAttempt(r.questions, r.attempt.answers, r.attempt.penalty || 0);
-  const lines = ["Mister's exam answers — " + r.quiz.subject + " · " + r.quiz.title + " (" + r.quiz.unit + ")",
-    "Mode: " + (r.attempt.mode || "exam") + " · Score: " + score.points + "/" + score.total + " (" + score.percent +
-    "%) · Time: " + fmtTime(r.attempt.timeTakenSeconds), ""];
-  r.questions.forEach(function (q, i) {
-    const e = r.attempt.answers[i] || {};
-    lines.push((i + 1) + ". " + q.text);
-    if (q.type === "mcq") lines.push("   Mine: " + (e.answer || "blank") + " · Correct: " + q.correct);
-    else { lines.push("   Mine: " + (e.answer || "blank")); lines.push("   Model: " + q.modelAnswer);
-      lines.push("   Self-mark: " + (e.selfMark || "unmarked")); }
-  });
-  const text = lines.join("\n");
-  const done = function () { const m = document.getElementById("copy-msg"); if (m) m.textContent = "Copied — paste it to pika for marking together."; };
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
-  else { fallbackCopy(text); done(); }
-}
-function fallbackCopy(text) {
-  const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta);
-  ta.select(); try { document.execCommand("copy"); } catch (e) {} ta.remove();
-}
-
-/* ----- Review mode ----- */
-function renderReview() {
-  const r = review, q = r.questions[r.index];
-  const known = r.marks.filter(function (m) { return m === "know"; }).length;
-  const done = r.marks.filter(Boolean).length;
-  if (r.index >= r.questions.length) {
-    $app.innerHTML = '<section class="card empty"><h1>Review finished</h1><p class="score-big">' +
-      known + "/" + r.questions.length + " known</p><p>" + (r.questions.length - known) +
-      ' to revise again.</p><div class="toolbar" style="justify-content:center">' +
-      '<button class="btn primary" data-action="review-again">Review again</button>' +
-      '<button class="btn" data-nav="library">Library</button></div></section>';
-    return;
+async function openUnit(course,unit){
+  if(unit.status!=="ready"){
+    shell(crumbs([{label:"Grade "+course.grade,nav:"home"},{label:course.subject,nav:"units"},{label:"Unit "+unit.n}])+
+     '<section class="card empty"><span class="badge coming">Coming soon</span><h1>Unit '+unit.n+": "+esc(unit.title)+"</h1>"+
+     "<p>This review set is organised here, but verified questions are not added yet. We do not invent book questions.</p>"+
+     "<p class='muted'>Ask pika to add this unit, or add your own set in Manage — it will appear in your library straight away.</p>"+
+     '<div class="toolbar" style="justify-content:center"><button class="btn primary" data-nav="manage">Add in Manage</button><button class="btn" data-nav="ai">Ask AI Tutor</button><button class="btn" id="back-units">← Back to units</button></div></section>');
+    document.getElementById("back-units").onclick=()=>go("units",true); bindCommon(); return;
   }
-  const answer = q.type === "mcq"
-    ? "<strong>" + q.correct + ". " + esc(q.options[LETTERS.indexOf(q.correct)]) + "</strong><p>" + esc(q.explanation) + "</p>"
-    : "<strong>Model answer:</strong> " + esc(q.modelAnswer);
-  $app.innerHTML = '<section class="card flip"><p class="muted">' + esc(r.quiz.title) + " · Review · Card " +
-    (r.index + 1) + " of " + r.questions.length + " · " + done + " marked · " + known + " known</p>" +
-    '<div class="progress"><i style="width:' + Math.round(done / r.questions.length * 100) + '%"></i></div>' +
-    "<h2>" + esc(q.text) + "</h2>" +
-    (q.type === "mcq" ? "<ol type='A'>" + q.options.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ol>" : "") +
-    (r.flipped ? '<div class="explain">' + answer + "</div>" +
-      '<div class="toolbar"><button class="btn good" data-action="know">✓ I know this</button>' +
-      '<button class="btn danger" data-action="dontknow">✗ Don\'t know yet</button></div>'
-      : '<div class="toolbar"><button class="btn primary" data-action="flip">Flip — show answer</button>' +
-        '<button class="btn" data-nav="ai">✨ Ask AI Tutor</button></div>') +
-    '<div class="toolbar"><button class="btn" data-action="review-prev"' + (r.index === 0 ? " disabled" : "") +
-    '>← Previous</button><button class="btn" data-nav="library">Exit review</button></div></section>';
+  $app.innerHTML='<div class="skeleton"><i></i><i></i></div>';
+  const quiz=await loadUnitQuiz(course,unit);
+  if(quiz)openSetup(quiz); else {toast("Could not load this quiz");go("units",true)}
+}
+function renderCoverage(){
+  const f=coverageFilter;
+  let rows=[];
+  (coverage?coverage.courses:[]).forEach(c=>c.units.forEach(u=>{
+    if(f.grade!=="All"&&String(c.grade)!==f.grade)return;
+    if(f.status!=="All"&&u.status!==f.status)return;
+    const hay=("grade "+c.grade+" "+c.subject+" unit "+u.n+" "+u.title).toLowerCase();
+    if(f.q&&!hay.includes(f.q.toLowerCase()))return;
+    rows.push({c,u});
+  }));
+  shell(crumbs([{label:"All Review"}])+"<h1>All Review — Grades 9–12</h1>"+
+   "<p class='muted'>"+(coverage?coverage.totalCourses+" courses · "+coverage.totalUnits+" units · "+coverage.readyUnits+" ready units · "+coverage.readyQuestions+" verified questions. ":"")+"Every unit has its place. Ready = start now. Coming soon = verified set not added yet.</p>"+
+   '<div class="toolbar" role="group" aria-label="Grade filter">'+["All","9","10","11","12"].map(g=>'<button class="chip'+(f.grade===g?" active":"")+'" data-cgrade="'+g+'">'+(g==="All"?"All grades":"Grade "+g)+"</button>").join("")+
+   ["All","ready","coming"].map(s=>'<button class="chip'+(f.status===s?" active":"")+'" data-cstatus="'+s+'">'+(s==="All"?"All status":s==="ready"?"Ready":"Coming soon")+"</button>").join("")+"</div>"+
+   '<div class="search"><input id="cov-search" type="search" placeholder="Search subject or unit…" value="'+esc(f.q)+'" aria-label="Search coverage"></div>'+
+   "<p class='muted'>"+rows.length+" units shown</p>"+
+   (rows.length?'<div class="card" style="overflow:auto"><table class="coverage-table"><thead><tr><th>Grade · Subject</th><th>Unit</th><th>Questions</th><th>Status</th></tr></thead><tbody>'+
+     rows.slice(0,400).map((r,i)=>'<tr><td><strong>G'+r.c.grade+" "+esc(r.c.subject)+'</strong><br><span class="muted small">'+esc(r.c.stream)+'</span></td><td><button class="btn" data-cov="'+i+'">Unit '+r.u.n+": "+esc(r.u.title)+'</button></td><td>'+(r.u.questions||0)+'</td><td><span class="badge '+(r.u.status==="ready"?"ready":"coming")+'">'+(r.u.status==="ready"?"Ready":"Coming soon")+"</span></td></tr>").join("")+
+     "</tbody></table>"+(rows.length>400?"<p class='muted'>Showing first 400 — search to narrow it.</p>":"")+"</div>"
+     :'<div class="card empty"><h3>Nothing matches</h3><button class="btn" id="cov-clear">Clear filters</button></div>'));
+  document.querySelectorAll("[data-cgrade]").forEach(b=>b.onclick=()=>{f.grade=b.dataset.cgrade;renderCoverage()});
+  document.querySelectorAll("[data-cstatus]").forEach(b=>b.onclick=()=>{f.status=b.dataset.cstatus;renderCoverage()});
+  document.getElementById("cov-search").oninput=e=>{f.q=e.target.value;clearTimeout(window._covT);window._covT=setTimeout(renderCoverage,250)};
+  document.querySelectorAll("[data-cov]").forEach(b=>b.onclick=()=>{const r=rows[Number(b.dataset.cov)];selectedSubject=r.c;openUnit(r.c,r.u)});
+  const cc=document.getElementById("cov-clear"); if(cc)cc.onclick=()=>{coverageFilter={grade:"All",status:"All",q:""};renderCoverage()};
+}
+function renderEntrance(){
+  const streams=coverage&&coverage.entrance?coverage.entrance.streams:{Natural:[],Social:[]};
+  const custom=allQuizzes().filter(q=>q.category==="Entrance"||q.tags.includes("Entrance"));
+  shell(crumbs([{label:"Entrance"}])+"<h1>Entrance practice</h1>"+
+   "<p class='muted'>Organised by stream and subject. Verified papers are added here when we have them — counts and times are not shown as official until verified.</p>"+
+   Object.keys(streams).map(stream=>"<h2>"+esc(stream)+" stream</h2><div class='grid'>"+streams[stream].map(sub=>{
+     const mine=custom.filter(q=>q.subject===sub);
+     return '<article class="card"><h3>'+esc(sub)+'</h3><p class="muted">'+(mine.length?mine.length+" set(s) ready":"No verified paper yet")+'</p><span class="badge '+(mine.length?"ready":"coming")+'">'+(mine.length?"Ready":"Coming soon")+"</span></article>"}).join("")+"</div>").join("")+
+   (custom.length?"<h2>Ready entrance sets</h2><div class='grid'>"+custom.map(quizCard).join("")+"</div>":
+    '<section class="card empty" style="margin-top:18px"><h3>No entrance paper added yet</h3><p class="muted">Add your own in Manage, generate one with AI, or ask pika to add a verified paper.</p><div class="toolbar" style="justify-content:center"><button class="btn primary" data-nav="manage">Manage</button><button class="btn" data-nav="ai">AI Tutor</button></div></section>'));
+  bindStarts();
 }
 
-/* ----- Manage ----- */
-function blankQuestion(type) {
-  return type === "short"
-    ? { type: "short", text: "", modelAnswer: "" }
-    : { type: "mcq", text: "", options: ["", "", "", ""], correct: "A", explanation: "" };
-}
-function newDraft() {
-  return { id: null, title: "", subject: "Biology", grade: "9", category: "Exercise",
-    unit: "", tags: [], questions: [blankQuestion("mcq")] };
-}
-function download(name, text) {
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([text], { type: "application/json" }));
-  a.download = name; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
-}
-function renderManage() {
-  const quizzes = allQuizzes();
-  if (!draft) draft = newDraft();
-  const d = draft;
-  const sel = function (id, values, value) {
-    return '<select id="' + id + '">' + values.map(function (v) {
-      return '<option' + (String(v) === String(value) ? " selected" : "") + ">" + esc(v) + "</option>";
-    }).join("") + "</select>";
+// ---------- Setup + session ----------
+function openSetup(quiz){setup={quiz,mode:"practice",minutes:15,penalty:0};go("setup")}
+function renderSetup(){
+  if(!setup){go("home",true);return}
+  const q=setup.quiz;
+  shell(crumbs([{label:"Grade "+q.grade,nav:"home"},{label:q.subject},{label:q.title}])+
+   "<h1>"+esc(q.subject)+" — "+esc(q.title)+"</h1><p class='muted'>"+esc(q.unit)+" · "+q.questions.length+" questions · "+esc(q.category)+"</p>"+
+   "<h2>How do you want to do it?</h2><div class='mode-grid'>"+
+   Object.keys(MODES).map(m=>'<button class="mode-card'+(setup.mode===m?" selected":"")+'" data-mode="'+m+'"><strong>'+MODES[m].label+"</strong><span class='muted'>"+MODES[m].desc+"</span></button>").join("")+"</div>"+
+   '<div class="form-grid"><div class="field"><label for="minutes">Time</label><select id="minutes">'+[0,10,15,20,30,60].map(m=>'<option value="'+m+'"'+(setup.minutes===m?" selected":"")+">"+(m?m+" minutes":"No timer")+"</option>").join("")+'</select></div>'+
+   '<div class="field"><label for="penalty">Wrong-answer penalty (Entrance)</label><select id="penalty"><option value="0"'+(setup.penalty===0?" selected":"")+'>None</option><option value="0.25"'+(setup.penalty===0.25?" selected":"")+">-0.25 each</option></select></div></div>"+
+   '<button class="btn primary big" id="start-btn">▶ Start — '+MODES[setup.mode].label+'</button>'+
+   '<p class="muted small" style="text-align:center">Keyboard: A–D or 1–4 answer · ← → move · F flag</p>');
+  document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{setup.mode=b.dataset.mode;renderSetup()});
+  document.getElementById("minutes").onchange=e=>setup.minutes=Number(e.target.value);
+  document.getElementById("penalty").onchange=e=>setup.penalty=Number(e.target.value);
+  document.getElementById("start-btn").onclick=()=>{
+    let questions=q.questions.slice();
+    if(setup.mode==="entrance")questions=questions.filter(x=>x.type==="mcq");
+    if(!questions.length){toast("No MCQ questions in this set for Entrance mode");return}
+    session={quiz:q,questions,mode:setup.mode,minutes:setup.minutes,penalty:setup.mode==="entrance"?setup.penalty:0,
+      index:0,answers:{},flags:{},checked:{},known:{},startedAt:Date.now(),endsAt:setup.minutes?Date.now()+setup.minutes*60000:0,dir:"forward"};
+    saveSession(); go("session"); startTimer();
   };
-  $app.innerHTML = '<section class="hero"><h1>Manage quizzes</h1><p>Add your own Exam, Exercise, Review, ' +
-    "Entrance or MCQ sets. They save in this browser and appear in the library immediately. Default quizzes stay locked — duplicate one to edit your copy.</p></section>" +
-    (manageMsg ? '<p class="' + (manageMsg.startsWith("Error") ? "error" : "success") + '">' + esc(manageMsg) + "</p>" : "") +
-    '<section class="card"><h2>All quizzes (' + quizzes.length + ")</h2>" +
-    quizzes.map(function (q) {
-      return '<div class="toolbar">' + badges(q) + "<strong>" + esc(q.title) + "</strong><span class='muted'>" +
-        q.questions.length + " Qs</span><span class='spacer'></span>" +
-        '<button class="btn" data-action="duplicate" data-id="' + esc(q.id) + '">Duplicate</button>' +
-        '<button class="btn" data-action="export-one" data-id="' + esc(q.id) + '">Export</button>' +
-        (q.source === "custom"
-          ? '<button class="btn" data-action="edit" data-id="' + esc(q.id) + '">Edit</button>' +
-            '<button class="btn danger" data-action="delete" data-id="' + esc(q.id) + '">Delete</button>'
-          : '<span class="muted">Locked</span>') + "</div>";
-    }).join("") +
-    '<div class="toolbar"><button class="btn" data-action="export-all">Export my quizzes (JSON)</button>' +
-    '<button class="btn" data-action="export-attempts">Export attempts/history</button>' +
-    '<button class="btn danger" data-action="reset-custom">Reset my quizzes</button></div></section>' +
-    aiGeneratorHtml() +
-    '<section class="card" style="margin-top:16px"><h2>Import quizzes</h2>' +
-    '<p class="muted">Paste JSON (one quiz, a list, or {"quizzes":[...]}) or choose a file. Every question is validated; bad sets are rejected with the reason.</p>' +
-    '<div class="field"><label for="import-text">Paste JSON</label><textarea id="import-text" placeholder=\'{"title":"…","subject":"Biology","grade":"9","category":"Entrance","unit":"…","questions":[…]}\'></textarea></div>' +
-    '<div class="toolbar"><button class="btn primary" data-action="import-paste">Import pasted JSON</button>' +
-    '<label class="btn">Import file <input id="import-file" type="file" accept=".json,application/json" hidden></label></div></section>' +
-    '<section class="card" style="margin-top:16px"><h2>' + (d.id ? "Edit my quiz" : "Add a quiz") + "</h2>" +
-    '<div class="form-grid">' +
-    '<div class="field"><label>Title</label><input id="f-title" value="' + esc(d.title) + '"></div>' +
-    '<div class="field"><label>Category</label>' + sel("f-category", CATEGORIES, d.category) + "</div>" +
-    '<div class="field"><label>Subject</label>' + sel("f-subject", SUBJECTS, d.subject) + "</div>" +
-    '<div class="field"><label>Grade</label>' + sel("f-grade", GRADES, d.grade) + "</div>" +
-    '<div class="field"><label>Unit</label><input id="f-unit" value="' + esc(d.unit) + '" placeholder="Grade 11 Unit 1"></div>' +
-    '<div class="field"><label>Tags (comma separated)</label><input id="f-tags" value="' + esc(d.tags.join(", ")) + '"></div></div>' +
-    d.questions.map(function (q, i) {
-      return '<div class="q-editor" data-q="' + i + '"><div class="toolbar"><strong>Question ' + (i + 1) + "</strong>" +
-        '<select class="q-type" aria-label="Question type"><option value="mcq"' + (q.type === "mcq" ? " selected" : "") +
-        '>MCQ</option><option value="short"' + (q.type === "short" ? " selected" : "") + ">Short answer</option></select>" +
-        '<span class="spacer"></span><button class="btn danger" data-action="remove-q" data-index="' + i + '">Remove</button></div>' +
-        '<div class="field"><label>Question text</label><textarea class="q-text">' + esc(q.text) + "</textarea></div>" +
-        (q.type === "mcq"
-          ? LETTERS.map(function (letter, oi) {
-              return '<div class="field"><label>Option ' + letter + '</label><input class="q-opt" value="' +
-                esc(q.options[oi] || "") + '"></div>'; }).join("") +
-            '<div class="form-grid"><div class="field"><label>Correct</label><select class="q-correct">' +
-            LETTERS.map(function (l) { return "<option" + (q.correct === l ? " selected" : "") + ">" + l + "</option>"; }).join("") +
-            '</select></div><div class="field"><label>Section (optional, for Entrance summary)</label>' +
-            '<input class="q-section" value="' + esc(q.section || "") + '"></div></div>' +
-            '<div class="field"><label>Explanation</label><textarea class="q-explain">' + esc(q.explanation || "") + "</textarea></div>"
-          : '<div class="field"><label>Model answer</label><textarea class="q-model">' + esc(q.modelAnswer || "") + "</textarea></div>") +
-        "</div>";
-    }).join("") +
-    '<div class="toolbar"><button class="btn" data-action="add-q" data-type="mcq">+ MCQ question</button>' +
-    '<button class="btn" data-action="add-q" data-type="short">+ Short question</button><span class="spacer"></span>' +
-    '<button class="btn" data-action="new-draft">Clear form</button>' +
-    '<button class="btn primary" data-action="save-quiz">Save quiz</button></div></section>';
-  document.getElementById("import-file").addEventListener("change", function (e) {
-    const file = e.target.files[0]; if (!file) return;
-    file.text().then(function (text) { importQuizzes(text); });
+}
+function saveSession(){
+  if(!session)return;
+  saveJSON(SESSION_KEY,{quizId:session.quiz.id,title:session.quiz.subject+" — "+session.quiz.title,index:session.index,total:session.questions.length,
+    mode:session.mode,minutes:session.minutes,penalty:session.penalty,answers:session.answers,flags:session.flags,checked:session.checked,known:session.known,endsAt:session.endsAt,startedAt:session.startedAt});
+}
+function resumeSession(){
+  const s=loadJSON(SESSION_KEY,null); if(!s)return;
+  const q=findQuiz(s.quizId); if(!q){localStorage.removeItem(SESSION_KEY);toast("That quiz is no longer here");renderHome();return}
+  let questions=q.questions.slice(); if(s.mode==="entrance")questions=questions.filter(x=>x.type==="mcq");
+  session={quiz:q,questions,mode:s.mode||"practice",minutes:s.minutes||0,penalty:s.penalty||0,index:Math.min(s.index||0,questions.length-1),
+    answers:s.answers||{},flags:s.flags||{},checked:s.checked||{},known:s.known||{},startedAt:s.startedAt||Date.now(),endsAt:s.endsAt||0,dir:"forward"};
+  go("session"); startTimer();
+}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+function startTimer(){
+  stopTimer(); if(!session||!session.endsAt)return;
+  timerId=setInterval(()=>{
+    const el=document.getElementById("timer"); if(!el){stopTimer();return}
+    const left=Math.max(0,Math.round((session.endsAt-Date.now())/1000));
+    el.textContent="⏱ "+fmtTime(left); el.classList.toggle("low",left<60);
+    if(left<=0){stopTimer();toast("Time finished — submitting");submitSession(true)}
+  },500);
+}
+function renderSession(){
+  if(!session){go("home",true);return}
+  const q=session.questions[session.index], entry=session.answers[session.index]||{};
+  const answered=session.questions.filter((x,i)=>isAnswered(x,session.answers[i])).length;
+  const pct=Math.round(answered/session.questions.length*100);
+  const checked=!!session.checked[session.index];
+  const showAnswer=(session.mode==="practice"&&checked)||(session.mode==="review"&&checked);
+  let body="";
+  if(q.type==="mcq"){
+    body='<div class="options" role="radiogroup" aria-label="Answers">'+q.options.map((o,i)=>{
+      const L=LETTERS[i]; let cls="option";
+      if(entry.answer===L)cls+=" selected";
+      if(showAnswer&&L===q.correct)cls+=" correct";
+      if(showAnswer&&entry.answer===L&&L!==q.correct)cls+=" wrong";
+      const icon=showAnswer&&L===q.correct?" ✓":showAnswer&&entry.answer===L?" ✗":"";
+      return '<button class="'+cls+'" data-answer="'+L+'" role="radio" aria-checked="'+(entry.answer===L)+'"><span class="letter">'+L+'</span><span>'+esc(o)+icon+"</span></button>"}).join("")+"</div>";
+  }else{
+    body='<div class="field"><label for="short-answer">Your answer</label><textarea id="short-answer" placeholder="Write your answer here…">'+esc(entry.answer||"")+"</textarea></div>";
+  }
+  if(showAnswer){
+    const right=q.type==="mcq"&&entry.answer===q.correct;
+    body+='<div class="explain'+(q.type==="mcq"&&!right?" bad":"")+'"><strong>'+(q.type==="mcq"?(right?"✓ Correct":"✗ Correct answer: "+q.correct):"Model answer")+"</strong><p>"+esc(q.type==="mcq"?q.explanation:q.modelAnswer)+"</p>"+
+      (q.type==="short"?keywordHtml(q,entry.answer)+selfMarkHtml(entry):"")+"</div>";
+  }
+  shell(crumbs([{label:"Grade "+session.quiz.grade,nav:"home"},{label:session.quiz.subject},{label:MODES[session.mode].label}])+
+   '<div class="progress-wrap"><div class="exam-head"><strong>Q '+(session.index+1)+" / "+session.questions.length+"</strong><span class='muted'>"+answered+" answered</span>"+
+   (session.endsAt?'<span class="timer" id="timer">⏱ '+fmtTime(Math.max(0,Math.round((session.endsAt-Date.now())/1000)))+"</span>":"")+"</div>"+
+   '<div class="progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div></div>'+
+   '<section class="card question'+(session.dir==="back"?" back":"")+'"><div class="badges"><span class="badge">'+esc(session.quiz.category)+'</span><span class="badge">'+(q.type==="mcq"?"MCQ":"Short answer")+'</span>'+(session.flags[session.index]?'<span class="badge coming">⚑ Flagged</span>':"")+"</div>"+
+   "<h2>"+esc(q.text)+"</h2>"+body+
+   '<div class="toolbar"><button class="btn" id="flag-btn">⚑ '+(session.flags[session.index]?"Unflag":"Flag")+'</button>'+
+   (session.mode==="practice"&&!checked?'<button class="btn primary" id="check-btn">Check answer</button>':"")+
+   (session.mode==="review"&&!checked?'<button class="btn primary" id="check-btn">Show answer</button>':"")+
+   (session.mode==="review"&&checked?'<button class="btn good" data-known="yes">✓ I know this</button><button class="btn danger" data-known="no">✗ Still learning</button>':"")+
+   '<button class="btn" id="ai-help">✨ AI help</button></div></section>'+
+   '<nav class="navigator" aria-label="Questions">'+session.questions.map((x,i)=>'<button class="nav-q'+(isAnswered(x,session.answers[i])?" answered":"")+(i===session.index?" current":"")+(session.flags[i]?" flagged":"")+'" data-jump="'+i+'" aria-label="Question '+(i+1)+'">'+(i+1)+"</button>").join("")+"</nav>"+
+   '<div class="thumb-bar"><button class="btn" id="prev-btn" '+(session.index===0?"disabled":"")+'>← Back</button>'+
+   (session.index<session.questions.length-1?'<button class="btn primary" id="next-btn">Next →</button>':'<button class="btn good" id="submit-btn">Submit ✓</button>')+"</div>"+
+   (session.index<session.questions.length-1?'<button class="btn" id="submit-btn" style="width:100%">Submit now</button>':""));
+  document.querySelectorAll("[data-answer]").forEach(b=>b.onclick=()=>{
+    session.answers[session.index]={answer:b.dataset.answer,selfMark:(session.answers[session.index]||{}).selfMark};
+    saveSession(); renderSession();
   });
-  $app.querySelectorAll(".q-type").forEach(function (select, i) {
-    select.addEventListener("change", function () {
-      syncDraft(); const old = draft.questions[i];
-      draft.questions[i] = Object.assign(blankQuestion(select.value), { text: old.text });
-      renderManage();
+  const ta=document.getElementById("short-answer");
+  if(ta)ta.oninput=()=>{session.answers[session.index]={answer:ta.value,selfMark:(session.answers[session.index]||{}).selfMark};saveSession()};
+  const check=document.getElementById("check-btn"); if(check)check.onclick=()=>{session.checked[session.index]=true;saveSession();renderSession()};
+  document.querySelectorAll("[data-known]").forEach(b=>b.onclick=()=>{session.known[session.index]=b.dataset.known;saveSession();move(1)});
+  document.getElementById("flag-btn").onclick=()=>{session.flags[session.index]=!session.flags[session.index];saveSession();renderSession()};
+  document.getElementById("ai-help").onclick=()=>{aiReturn="session";go("ai")};
+  document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{session.dir=Number(b.dataset.jump)<session.index?"back":"forward";session.index=Number(b.dataset.jump);saveSession();renderSession()});
+  const prev=document.getElementById("prev-btn"); if(prev)prev.onclick=()=>move(-1);
+  const next=document.getElementById("next-btn"); if(next)next.onclick=()=>move(1);
+  const sub=document.getElementById("submit-btn"); if(sub)sub.onclick=()=>submitSession(false);
+  bindSelfMark(); startTimer();
+}
+function move(d){
+  if(!session)return;
+  const n=session.index+d;
+  if(n<0)return;
+  if(n>=session.questions.length){submitSession(false);return}
+  session.dir=d<0?"back":"forward"; session.index=n; saveSession(); renderSession(); window.scrollTo({top:0,behavior:"smooth"});
+}
+function keywordHtml(q,answer){
+  const checks=keywordCheck(q.modelAnswer||"",answer||"");
+  if(!checks.length)return "";
+  return "<p><strong>Key ideas:</strong> "+checks.map(c=>'<span class="kw '+(c.found?"found":"missing")+'">'+(c.found?"✓ ":"○ ")+esc(c.keyword)+"</span>").join("")+"</p><p class='muted small'>Marking assistance only — not a final mark.</p>";
+}
+function selfMarkHtml(entry){
+  return '<div class="toolbar" aria-label="Self mark"><span><strong>Self-mark:</strong></span>'+
+   [["got","✓ Got it"],["partly","◐ Partly"],["missed","✗ Missed"]].map(x=>'<button class="chip'+(entry.selfMark===x[0]?" active":"")+'" data-selfmark="'+x[0]+'">'+x[1]+"</button>").join("")+"</div>";
+}
+function bindSelfMark(){
+  document.querySelectorAll("[data-selfmark]").forEach(b=>b.onclick=()=>{
+    const i=b.closest("[data-result-index]")?Number(b.closest("[data-result-index]").dataset.resultIndex):session.index;
+    const target=result&&view==="result"?result.answers:session.answers;
+    target[i]=Object.assign({},target[i],{selfMark:b.dataset.selfmark});
+    if(view==="result")renderResult(); else {saveSession();renderSession()}
+  });
+}
+function submitSession(auto){
+  if(!session)return;
+  const unanswered=session.questions.filter((q,i)=>!isAnswered(q,session.answers[i])).length;
+  if(!auto&&unanswered&&!confirm(unanswered+" question(s) unanswered. Submit anyway?"))return;
+  stopTimer();
+  const score=scoreAttempt(session.questions,session.answers,session.penalty);
+  result={quiz:session.quiz,questions:session.questions,answers:JSON.parse(JSON.stringify(session.answers)),mode:session.mode,
+    penalty:session.penalty,seconds:Math.round((Date.now()-session.startedAt)/1000),auto:!!auto,known:session.known};
+  Object.assign(result,score);
+  localStorage.removeItem(SESSION_KEY); session=null; go("result");
+}
+function weakTopicsFromResult(){
+  if(!result)return [];
+  return result.questions.filter((q,i)=>isMissed(q,result.answers[i])).map(q=>q.text);
+}
+function renderResult(){
+  if(!result){go("home",true);return}
+  const score=scoreAttempt(result.questions,result.answers,result.penalty);
+  Object.assign(result,score);
+  const weak=weakTopicsFromResult();
+  shell(crumbs([{label:result.quiz.subject},{label:"Result"}])+
+   '<section class="card empty"><p class="muted">'+esc(result.quiz.subject)+" — "+esc(result.quiz.title)+" · "+MODES[result.mode].label+(result.auto?" · time finished":"")+'</p>'+
+   '<div class="score-big" id="score-count">0%</div><p><strong>'+score.points+" / "+score.total+"</strong> · "+score.mcqCorrect+" MCQ correct"+(score.mcqWrong?" · "+score.mcqWrong+" wrong":"")+" · "+fmtTime(result.seconds)+"</p>"+
+   (weak.length?"<p class='muted'>Weak topics: "+weak.length+" to review below.</p>":"<p>🎉 Nothing missed. Well done!</p>")+
+   '<div class="toolbar" style="justify-content:center"><button class="btn primary" id="retake-btn">↻ Retake</button>'+
+   (weak.length?'<button class="btn" id="retake-missed">Retake missed only</button>':"")+
+   '<button class="btn" id="copy-btn">Copy answers for pika</button><button class="btn" data-nav="ai">✨ AI study plan</button><button class="btn" data-nav="home">Home</button></div></section>'+
+   "<h2>Review every question</h2>"+
+   result.questions.map((q,i)=>{
+     const e=result.answers[i]||{}; const right=q.type==="mcq"&&e.answer===q.correct;
+     return '<article class="card" data-result-index="'+i+'" style="margin:12px 0"><div class="badges"><span class="badge '+(right||e.selfMark==="got"?"ready":"coming")+'">'+(q.type==="mcq"?(right?"✓ Correct":"✗ Wrong"):"Short answer")+'</span><span class="badge">Q '+(i+1)+"</span></div>"+
+     "<h3>"+esc(q.text)+"</h3>"+
+     (q.type==="mcq"?"<p>Your answer: <strong>"+esc(e.answer?e.answer+". "+q.options[LETTERS.indexOf(e.answer)]:"—")+"</strong><br>Correct: <strong>"+q.correct+". "+esc(q.options[LETTERS.indexOf(q.correct)])+"</strong></p><div class='explain"+(right?"":" bad")+"'>"+esc(q.explanation)+"</div>"+
+       (!right?'<button class="btn" data-ai-why="'+i+'">✨ Ask AI why I missed this</button><div class="ai-feedback" id="ai-fb-'+i+'"></div>':"")
+      :"<p>Your answer: "+esc(e.answer||"—")+"</p><div class='explain'><strong>Model answer</strong><p>"+esc(q.modelAnswer)+"</p>"+keywordHtml(q,e.answer)+selfMarkHtml(e)+"</div>"+
+       '<button class="btn" data-ai-mark="'+i+'">✨ Ask AI to mark</button><div class="ai-feedback" id="ai-fb-'+i+'"></div>')+"</article>"}).join(""));
+  // score count-up
+  const el=document.getElementById("score-count"); let n=0; const target=score.percent;
+  if(settings().motion==="off"||!target){el.textContent=target+"%"}
+  else{const iv=setInterval(()=>{n+=Math.max(1,Math.round(target/24));if(n>=target){n=target;clearInterval(iv)}el.textContent=n+"%"},28)}
+  document.getElementById("retake-btn").onclick=()=>openSetup(result.quiz);
+  const rm=document.getElementById("retake-missed");
+  if(rm)rm.onclick=()=>{
+    const missed=result.questions.filter((q,i)=>isMissed(q,result.answers[i]));
+    const quiz=Object.assign({},result.quiz,{id:result.quiz.id+"-missed",title:result.quiz.title+" (missed only)",questions:missed});
+    openSetup(quiz);
+  };
+  document.getElementById("copy-btn").onclick=async()=>{
+    const text=copyText();
+    try{await navigator.clipboard.writeText(text);toast("Copied — paste it to pika ✓")}
+    catch(e){prompt("Copy your answers:",text)}
+  };
+  document.querySelectorAll("[data-ai-why]").forEach(b=>b.onclick=()=>aiFeedback(Number(b.dataset.aiWhy),"why"));
+  document.querySelectorAll("[data-ai-mark]").forEach(b=>b.onclick=()=>aiFeedback(Number(b.dataset.aiMark),"mark"));
+  bindSelfMark(); bindCommon();
+}
+function copyText(){
+  if(!result)return "";
+  const lines=["Mister's exam answers — "+result.quiz.subject+" "+result.quiz.title+" ("+result.quiz.unit+")",
+    "Mode: "+MODES[result.mode].label+" · Score: "+result.points+"/"+result.total+" ("+result.percent+"%) · Time: "+fmtTime(result.seconds),""];
+  result.questions.forEach((q,i)=>{
+    const e=result.answers[i]||{};
+    lines.push("Q"+(i+1)+". "+q.text);
+    if(q.type==="mcq")lines.push("My answer: "+(e.answer||"—")+" · Correct: "+q.correct);
+    else lines.push("My answer: "+(e.answer||"—")+"\nModel answer: "+q.modelAnswer);
+    lines.push("");
+  });
+  lines.push("Pika, please mark my short answers and explain my mistakes.");
+  return lines.join("\n");
+}
+
+// ---------- Manage (custom quizzes, import/export, AI generator) ----------
+function blankDraft(){return {title:"",subject:"Biology",grade:"9",category:"Review",unit:"",tags:[],questions:[{type:"mcq",text:"",options:["","","",""],correct:"A",explanation:""}]}}
+function renderManage(){
+  const custom=loadCustom(), defaults=defaultQuizzes();
+  if(!manageDraft)manageDraft=blankDraft();
+  const d=manageDraft;
+  shell(crumbs([{label:"Manage"}])+"<h1>Manage quizzes</h1><p class='muted'>Add your own set — it appears straight away. Default quizzes are locked; duplicate one to edit your copy. No history is kept.</p>"+
+   (importMessage?'<p class="'+(importMessage.startsWith("✓")?"success":"error")+'">'+esc(importMessage)+"</p>":"")+
+   "<h2>Your quizzes ("+custom.length+")</h2>"+
+   (custom.length?'<div class="grid">'+custom.map(q=>'<article class="card"><h3>'+esc(q.subject)+" — "+esc(q.title)+'</h3><p class="muted">'+esc(q.category)+" · Grade "+esc(q.grade)+" · "+q.questions.length+' questions</p><div class="card-actions"><button class="btn primary" data-start="'+esc(q.id)+'">Start</button><button class="btn" data-edit="'+esc(q.id)+'">Edit</button><button class="btn danger" data-delete="'+esc(q.id)+'">Delete</button></div></article>').join("")+"</div>"
+     :'<div class="card empty">No custom quizzes yet. Make one below, import JSON, or generate with AI.</div>')+
+   "<h2>Default quizzes ("+defaults.length+")</h2><div class='grid'>"+defaults.map(q=>'<article class="card"><h3>'+esc(q.subject)+" — "+esc(q.title)+'</h3><p class="muted">'+esc(q.unit)+" · "+q.questions.length+' questions · locked</p><div class="card-actions"><button class="btn primary" data-start="'+esc(q.id)+'">Start</button><button class="btn" data-duplicate="'+esc(q.id)+'">Duplicate to edit</button></div></article>').join("")+"</div>"+
+   '<section class="card" style="margin-top:18px"><h2>'+(d.id?"Edit quiz":"Add a quiz")+'</h2>'+
+   '<div class="form-grid">'+
+   field("Title","m-title",d.title)+
+   selectField("Subject","m-subject",SUBJECTS,d.subject)+
+   selectField("Grade","m-grade",GRADES,d.grade)+
+   selectField("Category","m-category",CATEGORIES,d.category)+
+   field("Unit (e.g. Grade 9 Unit 3)","m-unit",d.unit)+"</div>"+
+   '<div id="q-editors">'+d.questions.map((q,i)=>questionEditor(q,i)).join("")+"</div>"+
+   '<div class="toolbar"><button class="btn" id="add-mcq">+ MCQ question</button><button class="btn" id="add-short">+ Short question</button><span class="spacer"></span><button class="btn" id="clear-draft">Clear form</button><button class="btn primary" id="save-draft">Save quiz ✓</button></div></section>'+
+   '<section class="card" style="margin-top:18px"><h2>✨ Generate with AI</h2><p class="muted">Needs your own live AI key (AI Tutor → settings). You preview every question before anything is saved.</p>'+
+   '<div class="form-grid">'+field("Topic","g-topic","Cells")+selectField("Subject","g-subject",SUBJECTS,"Biology")+selectField("Grade","g-grade",GRADES,"9")+selectField("Category","g-category",CATEGORIES,"Review")+
+   '<div class="field"><label for="g-count">Questions</label><input id="g-count" type="number" min="1" max="30" value="10"></div></div>'+
+   '<button class="btn primary" id="generate-btn">Generate preview</button><div id="generator-out">'+
+   (generatorPreview?generatorHtml():"")+"</div></section>"+
+   '<section class="card" style="margin-top:18px"><h2>Import / export</h2><p class="muted">Exports never include your AI key or any secret.</p>'+
+   '<div class="toolbar"><button class="btn" id="export-btn">⬇ Export my quizzes (JSON)</button><button class="btn danger" id="reset-btn">Reset my quizzes</button></div>'+
+   '<div class="field"><label for="import-text">Paste quiz JSON</label><textarea id="import-text" placeholder=\'{"title":"Cells","subject":"Biology","grade":"9","category":"Review","unit":"Grade 9 Unit 3","questions":[...]}\'></textarea></div>'+
+   '<div class="toolbar"><button class="btn primary" id="import-btn">Import pasted JSON</button><label class="btn">Import file<input id="import-file" type="file" accept=".json,application/json" hidden></label></div></section>');
+  bindStarts();
+  document.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{const q=custom.find(x=>String(x.id)===b.dataset.edit);manageDraft=JSON.parse(JSON.stringify(q));renderManage();window.scrollTo(0,document.body.scrollHeight)});
+  document.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{if(!confirm("Delete this quiz?"))return;saveJSON(CUSTOM_KEY,loadCustom().filter(q=>String(q.id)!==b.dataset.delete));toast("Quiz deleted");renderManage()});
+  document.querySelectorAll("[data-duplicate]").forEach(b=>b.onclick=()=>{const q=findQuiz(b.dataset.duplicate);manageDraft=Object.assign(JSON.parse(JSON.stringify(q)),{id:null,title:q.title+" (my copy)"});renderManage();toast("Copy ready to edit below")});
+  bindDraft();
+  document.getElementById("generate-btn").onclick=generateWithAi;
+  const gs=document.getElementById("gen-save"); if(gs)gs.onclick=saveGenerated;
+  const gd=document.getElementById("gen-discard"); if(gd)gd.onclick=()=>{generatorPreview=null;renderManage()};
+  document.getElementById("export-btn").onclick=()=>{
+    const payload=buildExportPayload("quizzes",loadCustom());
+    download("my-quizzes.json",JSON.stringify(payload,null,2)); toast("Exported — no key included ✓");
+  };
+  document.getElementById("reset-btn").onclick=()=>{if(!confirm("Delete all your custom quizzes? Defaults stay."))return;localStorage.removeItem(CUSTOM_KEY);manageDraft=blankDraft();toast("Custom quizzes reset");renderManage()};
+  document.getElementById("import-btn").onclick=()=>importJson(document.getElementById("import-text").value);
+  document.getElementById("import-file").onchange=e=>{const f=e.target.files[0];if(f)f.text().then(importJson)};
+}
+function field(label,id,value){return '<div class="field"><label for="'+id+'">'+label+'</label><input id="'+id+'" value="'+esc(value||"")+'"></div>'}
+function selectField(label,id,values,value){return '<div class="field"><label for="'+id+'">'+label+'</label><select id="'+id+'">'+values.map(v=>'<option'+(v===value?" selected":"")+">"+esc(v)+"</option>").join("")+"</select></div>"}
+function questionEditor(q,i){
+  return '<div class="q-editor" data-q="'+i+'"><div class="toolbar"><strong>Question '+(i+1)+'</strong><span class="badge">'+(q.type==="mcq"?"MCQ":"Short answer")+'</span><span class="spacer"></span><button class="btn danger" data-remove-q="'+i+'">Remove</button></div>'+
+   '<div class="field"><label>Question</label><textarea data-qtext>'+esc(q.text)+"</textarea></div>"+
+   (q.type==="mcq"?q.options.map((o,oi)=>'<div class="field"><label>Option '+LETTERS[oi]+'</label><input data-qopt="'+oi+'" value="'+esc(o)+'"></div>').join("")+
+     '<div class="form-grid"><div class="field"><label>Correct</label><select data-qcorrect>'+LETTERS.map(L=>'<option'+(L===q.correct?" selected":"")+">"+L+"</option>").join("")+'</select></div>'+
+     '<div class="field"><label>Explanation</label><input data-qexplain value="'+esc(q.explanation||"")+'"></div></div>'
+    :'<div class="field"><label>Model answer</label><textarea data-qmodel>'+esc(q.modelAnswer||"")+"</textarea></div>")+"</div>";
+}
+function readDraft(){
+  const d=manageDraft;
+  d.title=document.getElementById("m-title").value; d.subject=document.getElementById("m-subject").value;
+  d.grade=document.getElementById("m-grade").value; d.category=document.getElementById("m-category").value;
+  d.unit=document.getElementById("m-unit").value;
+  d.questions=Array.from(document.querySelectorAll("[data-q]")).map((el,i)=>{
+    const old=d.questions[i]||{type:"mcq"};
+    if(old.type==="short")return {type:"short",text:el.querySelector("[data-qtext]").value,modelAnswer:el.querySelector("[data-qmodel]").value};
+    return {type:"mcq",text:el.querySelector("[data-qtext]").value,
+      options:Array.from(el.querySelectorAll("[data-qopt]")).map(x=>x.value),
+      correct:el.querySelector("[data-qcorrect]").value,explanation:el.querySelector("[data-qexplain]").value};
+  });
+  return d;
+}
+function bindDraft(){
+  document.getElementById("add-mcq").onclick=()=>{readDraft();manageDraft.questions.push({type:"mcq",text:"",options:["","","",""],correct:"A",explanation:""});renderManage()};
+  document.getElementById("add-short").onclick=()=>{readDraft();manageDraft.questions.push({type:"short",text:"",modelAnswer:""});renderManage()};
+  document.querySelectorAll("[data-remove-q]").forEach(b=>b.onclick=()=>{readDraft();manageDraft.questions.splice(Number(b.dataset.removeQ),1);if(!manageDraft.questions.length)manageDraft.questions.push({type:"mcq",text:"",options:["","","",""],correct:"A",explanation:""});renderManage()});
+  document.getElementById("clear-draft").onclick=()=>{manageDraft=blankDraft();importMessage="";renderManage()};
+  document.getElementById("save-draft").onclick=()=>{
+    const raw=readDraft(); const v=validateQuiz(raw);
+    if(v.errors.length){importMessage="✗ "+v.errors.join("\n");renderManage();return}
+    const quiz=v.quiz; quiz.id=raw.id||("custom-"+Date.now()); quiz.source="custom";
+    const custom=loadCustom().filter(q=>String(q.id)!==String(quiz.id)); custom.unshift(quiz);
+    saveJSON(CUSTOM_KEY,custom); manageDraft=blankDraft(); importMessage="✓ Saved: "+quiz.subject+" — "+quiz.title; toast("Quiz saved ✓"); renderManage();
+  };
+}
+function importJson(text){
+  try{
+    const parsed=stripSecrets(JSON.parse(text));
+    const list=Array.isArray(parsed)?parsed:(parsed.quizzes||[parsed]);
+    const custom=loadCustom(); let added=0; const errors=[];
+    list.forEach((raw,i)=>{
+      const v=validateQuiz(raw);
+      if(v.errors.length){errors.push("Set "+(i+1)+": "+v.errors.join("; "));return}
+      v.quiz.id="custom-"+Date.now()+"-"+i; v.quiz.source="custom"; custom.unshift(v.quiz); added++;
     });
-  });
-}
-function syncDraft() {
-  if (!document.getElementById("f-title")) return;
-  draft.title = document.getElementById("f-title").value;
-  draft.category = document.getElementById("f-category").value;
-  draft.subject = document.getElementById("f-subject").value;
-  draft.grade = document.getElementById("f-grade").value;
-  draft.unit = document.getElementById("f-unit").value;
-  draft.tags = document.getElementById("f-tags").value.split(",").map(function (t) { return t.trim(); }).filter(Boolean);
-  draft.questions = Array.from($app.querySelectorAll(".q-editor")).map(function (box) {
-    const type = box.querySelector(".q-type").value;
-    const text = box.querySelector(".q-text").value;
-    if (type === "short") return { type, text, modelAnswer: box.querySelector(".q-model").value };
-    return { type, text, options: Array.from(box.querySelectorAll(".q-opt")).map(function (o) { return o.value; }),
-      correct: box.querySelector(".q-correct").value, explanation: box.querySelector(".q-explain").value,
-      section: box.querySelector(".q-section").value };
-  });
-}
-function saveDraft() {
-  syncDraft();
-  const result = validateQuiz(draft);
-  if (result.errors.length) { manageMsg = "Error — fix these:\n• " + result.errors.join("\n• "); renderManage(); return; }
-  const custom = loadCustom();
-  const quiz = result.quiz;
-  if (draft.id) {
-    quiz.id = draft.id;
-    const ix = custom.findIndex(function (q) { return String(q.id) === String(draft.id); });
-    if (ix >= 0) custom[ix] = quiz; else custom.push(quiz);
-  } else {
-    quiz.id = "custom-" + Date.now(); quiz.createdAt = new Date().toISOString(); custom.push(quiz);
-  }
-  saveJSON(CUSTOM_KEY, custom);
-  manageMsg = "Saved “" + quiz.title + "” in " + quiz.category + ". It is now in the library.";
-  draft = newDraft(); renderManage();
-}
-function importQuizzes(text) {
-  let parsed;
-  try { parsed = JSON.parse(text); }
-  catch (e) { manageMsg = "Error — that is not valid JSON: " + e.message; renderManage(); return; }
-  const clean = stripSecrets(parsed);
-  const list = Array.isArray(clean) ? clean : (clean.quizzes || [clean]);
-  const custom = loadCustom(); const errors = []; let added = 0;
-  list.forEach(function (raw, i) {
-    const r = validateQuiz(raw);
-    if (r.errors.length) { errors.push("Quiz " + (i + 1) + ": " + r.errors.join(" ")); return; }
-    r.quiz.id = "custom-" + Date.now() + "-" + i; r.quiz.createdAt = new Date().toISOString();
-    custom.push(r.quiz); added++;
-  });
-  if (added) saveJSON(CUSTOM_KEY, custom);
-  manageMsg = (errors.length ? "Error — imported " + added + ", rejected " + errors.length + ":\n• " + errors.join("\n• ")
-    : "Imported " + added + " quiz(zes). They are now in the library.");
+    saveJSON(CUSTOM_KEY,custom);
+    importMessage=(added?"✓ Imported "+added+" quiz(zes). ":"✗ Nothing imported. ")+(errors.length?errors.join("\n"):"");
+  }catch(e){importMessage="✗ Import failed: "+e.message}
   renderManage();
 }
-
-/* ----- History ----- */
-function renderHistory() {
-  const attempts = loadAttempts();
-  $app.innerHTML = '<section class="hero"><h1>My attempts</h1><p>Saved in this browser only. ' +
-    "Export them from Manage if you want a backup.</p></section>" +
-    (attempts.length
-      ? attempts.map(function (a) {
-          return '<article class="card" style="margin-bottom:12px"><div class="toolbar"><div><strong>' +
-            esc(a.subject) + " · " + esc(a.quizTitle) + "</strong>" + (a.retakeMissed ? " (missed retake)" : "") +
-            '<br><span class="muted">' + esc(a.category || "") + " · " + esc(a.unit || "") + " · " +
-            MODES[a.mode || "exam"].label + " · " + fmtDate(a.date) + " · Time " + fmtTime(a.timeTakenSeconds) +
-            '</span></div><span class="spacer"></span><strong>' + a.points + "/" + a.total + " · " + a.percent + "%</strong>" +
-            '<button class="btn" data-action="review-attempt" data-id="' + esc(a.id) + '">Review</button></div></article>';
-        }).join("") +
-        '<div class="toolbar"><button class="btn danger" data-action="clear-history">Clear history</button></div>'
-      : '<section class="card empty"><h2>No attempts yet</h2><p>Take a quiz and your score will be saved here.</p>' +
-        '<button class="btn primary" data-nav="library">Open library</button></section>');
+function download(name,text){
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type:"application/json"})); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),500);
+}
+function generatorHtml(){
+  const q=generatorPreview;
+  return '<div class="explain"><strong>Preview — not saved yet:</strong> '+esc(q.subject)+" — "+esc(q.title)+" · "+q.questions.length+" questions<ol>"+
+   q.questions.map(x=>"<li>"+esc(x.text)+(x.type==="mcq"?" <strong>("+x.correct+")</strong>":"")+"</li>").join("")+
+   '</ol><div class="toolbar"><button class="btn primary" id="gen-save">Save as my quiz ✓</button><button class="btn" id="gen-discard">Discard</button></div></div>';
+}
+async function generateWithAi(){
+  const meta={topic:document.getElementById("g-topic").value,subject:document.getElementById("g-subject").value,
+    grade:document.getElementById("g-grade").value,category:document.getElementById("g-category").value,
+    count:Number(document.getElementById("g-count").value)||10};
+  const out=document.getElementById("generator-out");
+  if(!aiSettings().apiKey){out.innerHTML='<p class="error">Live AI needs your own key first — open AI Tutor → AI settings. Offline tutor cannot invent a new quiz.</p>';return}
+  out.innerHTML='<div class="skeleton"><i></i></div>';
+  try{
+    const prompt="Create "+meta.count+" "+meta.category+" questions for Ethiopian Grade "+meta.grade+" "+meta.subject+", topic: "+meta.topic+
+      '. Reply with ONLY JSON: {"title":"...","unit":"...","questions":[{"type":"mcq","text":"...","options":["...","...","...","..."],"correct":"A","explanation":"..."}]}. Every MCQ needs 4 options, one correct letter, and a clear explanation.';
+    const text=await callLiveAi(prompt);
+    const parsed=parseAiQuizJson(text,meta);
+    if(parsed.errors.length)throw new Error(parsed.errors.join("; "));
+    generatorPreview=parsed.quiz; generatorPreview.tags=["AI generated"]; renderManage(); toast("Preview ready — check it before saving");
+  }catch(e){out.innerHTML='<p class="error">✗ '+esc(e.message)+"</p>"}
+}
+function saveGenerated(){
+  if(!generatorPreview)return;
+  const q=generatorPreview; q.id="custom-"+Date.now(); q.source="custom";
+  const custom=loadCustom(); custom.unshift(q); saveJSON(CUSTOM_KEY,custom);
+  generatorPreview=null; importMessage="✓ AI quiz saved: "+q.title; toast("AI quiz saved ✓"); renderManage();
 }
 
-
-/* ----- AI Tutor (offline + bring-your-own-key live AI) ----- */
-const AI_SETTINGS_KEY = "misterExamAiSettings";
-let aiMessages = [];
-let aiBusy = false;
-let aiAbort = null;
-let aiEngine = "auto"; // auto | offline | live
-let aiSettingsMsg = "";
-let aiMarkFeedback = {};
-let aiGenerated = null;
-let aiGenMsg = "";
-
-function loadAiSettings() {
-  const s = loadJSON(AI_SETTINGS_KEY, {}) || {};
-  return {
-    provider: s.provider === "openai" ? "openai" : "gemini",
-    model: String(s.model || (s.provider === "openai" ? "gpt-4o-mini" : "gemini-2.0-flash")),
-    endpoint: String(s.endpoint || "https://api.openai.com/v1/chat/completions"),
-    apiKey: String(s.apiKey || "")
-  };
+// ---------- AI Tutor (offline + bring-your-own-key live) ----------
+function aiSettings(){return Object.assign({provider:"gemini",model:"",apiKey:"",engine:"auto"},loadJSON(AI_KEY,{}))}
+function saveAiSettings(patch){saveJSON(AI_KEY,Object.assign(aiSettings(),patch))}
+function aiContext(){
+  if(session)return {quiz:session.quiz,question:session.questions[session.index],entry:session.answers[session.index],mode:session.mode,topic:session.quiz.subject+" "+session.quiz.title};
+  if(result)return {quiz:result.quiz,attempt:result,weakTopics:weakTopicsFromResult().map(t=>({text:t,count:1})),topic:result.quiz.subject+" "+result.quiz.title};
+  return {topic:"Grades 9-12 review"};
 }
-function saveAiSettings(s) { saveJSON(AI_SETTINGS_KEY, s); }
-function aiContext() {
-  const stats = dashboardStats(allQuizzes(), loadAttempts());
-  if (session) return { quiz: session.quiz, question: session.questions[session.index],
-    entry: session.answers[session.index], mode: session.mode, weakTopics: stats.weakTopics };
-  if (review && review.questions[review.index]) return { quiz: review.quiz,
-    question: review.questions[review.index], entry: null, mode: "review", weakTopics: stats.weakTopics };
-  if (window._lastResult) {
-    const r = window._lastResult;
-    const missedIx = r.missed && r.missed.length ? r.missed[0] : 0;
-    return { quiz: r.quiz, question: r.questions[missedIx], entry: r.attempt.answers[missedIx],
-      attempt: r.attempt, mode: "results", weakTopics: stats.weakTopics };
-  }
-  return { quiz: null, question: null, entry: null, weakTopics: stats.weakTopics };
-}
-function aiSettingsHtml() {
-  const s = loadAiSettings();
-  return '<section class="card ai-settings"><h2>AI settings — your own key</h2>' +
-    '<div class="explain bad"><strong>Keep your key secret.</strong> Never share it, never put it in GitHub or chat. ' +
-    "It is saved only in this browser (localStorage), sent only from your browser to the provider you choose, " +
-    "and it is never included in quiz/history exports. Use Clear key on a shared device.</div>" +
-    (aiSettingsMsg ? '<p class="' + (aiSettingsMsg.startsWith("Error") ? "error" : "success") + '">' + esc(aiSettingsMsg) + "</p>" : "") +
-    '<p class="muted">Status: <strong>' + (s.apiKey ? "Key saved in this browser" : "No key — offline tutor only") +
-    "</strong> · Provider: " + (s.provider === "gemini" ? "Gemini" : "OpenAI-compatible") + " · Model: " + esc(s.model) + "</p>" +
-    '<div class="form-grid">' +
-    '<div class="field"><label>Provider</label><select class="ai-provider">' +
-    '<option value="gemini"' + (s.provider === "gemini" ? " selected" : "") + ">Gemini (Google AI Studio, free key)</option>" +
-    '<option value="openai"' + (s.provider === "openai" ? " selected" : "") + ">OpenAI-compatible</option></select></div>" +
-    '<div class="field"><label>Model</label><input class="ai-model" value="' + esc(s.model) + '" autocomplete="off"></div>' +
-    '<div class="field"><label>Endpoint (OpenAI-compatible only)</label><input class="ai-endpoint" value="' + esc(s.endpoint) + '" autocomplete="off"></div>' +
-    '<div class="field"><label>Your API key</label><div class="key-row">' +
-    '<input class="ai-key" type="password" autocomplete="off" placeholder="' +
-    (s.apiKey ? "Key saved — paste a new key to replace it" : "Paste your own key here") + '">' +
-    '<button type="button" class="btn" data-ai-action="toggle-key" aria-label="Show or hide key">Show</button></div></div></div>' +
-    '<div class="toolbar"><button class="btn primary" data-ai-action="save-settings">Save AI settings</button>' +
-    '<button class="btn" data-ai-action="test-ai">Test connection</button>' +
-    '<button class="btn danger" data-ai-action="clear-key">Clear key</button></div>' +
-    '<p class="muted">No key yet? Get a free Gemini key at ' +
-    '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> ' +
-    "— sign in, create a key, paste it above. The offline tutor below works with no key and no internet.</p></section>";
-}
-function readAiSettingsForm(box) {
-  const current = loadAiSettings();
-  const provider = box.querySelector(".ai-provider").value;
-  const typedKey = box.querySelector(".ai-key").value.trim();
-  return {
-    provider: provider,
-    model: box.querySelector(".ai-model").value.trim() ||
-      (provider === "gemini" ? "gemini-2.0-flash" : "gpt-4o-mini"),
-    endpoint: box.querySelector(".ai-endpoint").value.trim() || "https://api.openai.com/v1/chat/completions",
-    apiKey: typedKey || current.apiKey
-  };
-}
-async function callLiveAi(prompt) {
-  const s = loadAiSettings();
-  if (!s.apiKey) throw new Error("No API key saved. Add your own key in AI settings, or use the offline tutor.");
-  aiAbort = typeof AbortController !== "undefined" ? new AbortController() : null;
-  const signal = aiAbort ? aiAbort.signal : undefined;
+async function callLiveAi(prompt){
+  const s=aiSettings(); if(!s.apiKey)throw new Error("No AI key saved in this browser.");
+  aiAbort=new AbortController();
   let response;
-  try {
-    if (s.provider === "gemini") {
-      response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" +
-        encodeURIComponent(s.model) + ":generateContent", {
-        method: "POST", signal: signal,
-        headers: { "Content-Type": "application/json", "x-goog-api-key": s.apiKey },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: { temperature: 0.4, maxOutputTokens: 1200 } })
-      });
-    } else {
-      response = await fetch(s.endpoint, {
-        method: "POST", signal: signal,
-        headers: { "Content-Type": "application/json", "Authorization": "Bearer " + s.apiKey },
-        body: JSON.stringify({ model: s.model, temperature: 0.4, max_tokens: 1200,
-          messages: [{ role: "user", content: prompt }] })
-      });
+  try{
+    if(s.provider==="gemini"){
+      const model=s.model||"gemini-2.0-flash";
+      response=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent",{
+        method:"POST",signal:aiAbort.signal,headers:{"Content-Type":"application/json","x-goog-api-key":s.apiKey},
+        body:JSON.stringify({contents:[{parts:[{text:prompt}]}]})});
+    }else{
+      response=await fetch("https://api.openai.com/v1/chat/completions",{
+        method:"POST",signal:aiAbort.signal,headers:{"Content-Type":"application/json","Authorization":"Bearer "+s.apiKey},
+        body:JSON.stringify({model:s.model||"gpt-4o-mini",messages:[{role:"user",content:prompt}]})});
     }
-  } catch (e) {
-    if (e && e.name === "AbortError") throw new Error("Cancelled.");
-    throw new Error(aiErrorMessage(0));
-  }
-  const text = await response.text();
-  let data = null;
-  try { data = JSON.parse(text); } catch (e) {}
-  if (!response.ok) {
-    const detail = data && data.error && (data.error.message || data.error.status) || "";
-    throw new Error(aiErrorMessage(response.status, detail));
-  }
-  const out = s.provider === "gemini" ? extractGeminiText(data) : extractOpenAiText(data);
-  if (!out) throw new Error("The AI replied with no text. Try again, or use the offline tutor.");
-  return out;
+  }catch(e){ if(e.name==="AbortError")throw new Error("Cancelled."); throw new Error("Network or CORS problem — check internet, or use the offline tutor."); }
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok)throw new Error(aiErrorMessage(response.status,JSON.stringify(data).slice(0,300)));
+  const text=s.provider==="gemini"?extractGeminiText(data):extractOpenAiText(data);
+  if(!text)throw new Error("AI returned an empty answer.");
+  return text;
 }
-function useLiveAi() {
-  if (aiEngine === "offline") return false;
-  if (aiEngine === "live") return true;
-  return !!loadAiSettings().apiKey;
-}
-async function aiAnswer(action, userText, ctxOverride) {
-  const ctx = ctxOverride || aiContext();
-  if (ctx.mode === "exam" && (action === "explain" || action === "missed" || action === "mark")) {
-    return { engine: "Offline tutor", text: "You are in Exam mode, so I will not reveal answers until you submit. " +
-      "Use “Give me a hint” now, then Explain / Mark after submitting." };
+async function askAi(action,userText){
+  const ctx=aiContext();
+  if(session&&session.mode==="exam"&&(action==="explain"||action==="mark")){
+    return "Exam mode: I can give a hint now, but I will not reveal or mark answers until you submit.";
   }
-  if (!useLiveAi()) return { engine: "Offline tutor", text: offlineTutorAnswer(action, ctx) };
-  try {
-    const text = await callLiveAi(buildAiPrompt(action, ctx, userText));
-    return { engine: "Live AI (" + loadAiSettings().provider + ")", text: text };
-  } catch (e) {
-    if (e.message === "Cancelled.") throw e;
-    return { engine: "Offline tutor (live AI failed)", text: "Live AI problem: " + e.message +
-      "\n\nOffline answer instead:\n" + offlineTutorAnswer(action, ctx) };
+  const s=aiSettings();
+  const wantLive=s.engine==="live"||(s.engine==="auto"&&s.apiKey);
+  if(wantLive){
+    try{return await callLiveAi(buildAiPrompt(action,ctx,userText))}
+    catch(e){return "Live AI could not answer ("+e.message+")\n\nOffline tutor instead:\n"+offlineTutorAnswer(action,ctx)}
   }
+  return offlineTutorAnswer(action,ctx);
 }
-function renderAi() {
-  const ctx = aiContext();
-  const hasKey = !!loadAiSettings().apiKey;
-  const quick = [
-    ["explain", "Explain this question"], ["hint", "Give me a hint (not the answer)"],
-    ["mark", "Mark my short answer"], ["missed", "Explain why I missed this"],
-    ["practice", "Make 5 practice questions"], ["plan", "Weak topics / study plan"]
-  ];
-  $app.innerHTML = '<section class="hero"><h1>AI Tutor</h1><p>Two engines: an offline tutor that uses this site\'s ' +
-    "own explanations with no key and no internet, and optional live AI with your own key.</p></section>" +
-    '<section class="card"><h2>Current context</h2>' +
-    (ctx.quiz ? "<p><strong>" + esc(ctx.quiz.subject) + " · " + esc(ctx.quiz.title) + "</strong> · " + esc(ctx.quiz.unit) +
-      (ctx.question ? "<br>" + esc(ctx.question.text) : "") + "</p>"
-      : '<p class="muted">No quiz open. Open a quiz or a result and I will know which question you mean — or ask for a study plan.</p>') +
-    '<div class="field"><label for="ai-engine">Engine</label><select id="ai-engine">' +
-    '<option value="auto"' + (aiEngine === "auto" ? " selected" : "") + ">Auto — live AI if a key is saved, else offline</option>" +
-    '<option value="offline"' + (aiEngine === "offline" ? " selected" : "") + ">Offline tutor only (no key, no internet)</option>" +
-    '<option value="live"' + (aiEngine === "live" ? " selected" : "") + ">Live AI only (needs your key)</option></select></div>" +
-    '<p class="muted">' + (hasKey ? "Live AI is ready with your saved key." : "No key saved — offline tutor is active.") + "</p>" +
-    '<div class="filter-row" aria-label="Quick actions">' + quick.map(function (q) {
-      return '<button class="chip" data-ai-action="quick" data-quick="' + q[0] + '"' + (aiBusy ? " disabled" : "") + ">" + q[1] + "</button>";
-    }).join("") + "</div>" +
-    '<div class="chat" aria-live="polite" aria-label="AI tutor chat">' +
-    (aiMessages.length ? aiMessages.map(function (m) {
-      return '<div class="chat-msg ' + m.role + '"><strong>' +
-        (m.role === "user" ? "You" : esc(m.engine || "Tutor")) + "</strong><p>" + esc(m.text) + "</p></div>";
-    }).join("") : '<p class="muted">Ask a question, or tap a quick action above.</p>') +
-    (aiBusy ? '<p class="muted">Thinking…</p>' : "") + "</div>" +
-    '<div class="field"><label for="ai-input">Ask the tutor</label>' +
-    '<textarea id="ai-input" placeholder="Example: explain osmosis simply, with an example"></textarea></div>' +
-    '<div class="toolbar"><button class="btn primary" data-ai-action="send"' + (aiBusy ? " disabled" : "") + ">Send</button>" +
-    (aiBusy ? '<button class="btn danger" data-ai-action="cancel">Cancel</button>' : "") +
-    '<button class="btn" data-ai-action="clear-chat">Clear chat</button>' +
-    '<span class="spacer"></span><button class="btn" data-nav="library">Library</button></div></section>' +
-    aiSettingsHtml();
-  document.getElementById("ai-engine").addEventListener("change", function (e) { aiEngine = e.target.value; renderAi(); });
-  const chat = $app.querySelector(".chat");
-  if (chat) chat.scrollTop = chat.scrollHeight;
+async function aiFeedback(index,kind){
+  const box=document.getElementById("ai-fb-"+index); if(!box||!result)return;
+  box.innerHTML='<div class="skeleton"><i></i></div>';
+  const q=result.questions[index], entry=result.answers[index]||{};
+  const ctx={quiz:result.quiz,question:q,entry,attempt:result,topic:result.quiz.subject+" "+result.quiz.title};
+  let text;
+  const s=aiSettings();
+  if(s.apiKey&&s.engine!=="offline"){
+    try{text=await callLiveAi(buildAiPrompt(kind==="mark"?"mark":"explain",ctx,""))}
+    catch(e){text="Live AI failed ("+e.message+"). Offline:\n"+(kind==="mark"?offlineMarkShort(q,entry.answer).text:offlineExplain(q,result.quiz,entry))}
+  }else text=kind==="mark"?offlineMarkShort(q,entry.answer).text:offlineExplain(q,result.quiz,entry);
+  box.innerHTML='<div class="explain"><strong>✨ AI marking assistance</strong> <span class="muted small">(not a final mark)</span><p>'+esc(text)+"</p></div>";
 }
-async function runAiChat(action, label, userText, ctxOverride) {
-  aiMessages.push({ role: "user", text: label || userText });
-  aiBusy = true; if (view === "ai") renderAi();
-  try {
-    const result = await aiAnswer(action, userText, ctxOverride);
-    aiMessages.push({ role: "tutor", engine: result.engine, text: result.text });
-  } catch (e) {
-    aiMessages.push({ role: "tutor", engine: "Tutor", text: e.message });
-  }
-  aiBusy = false; aiAbort = null;
-  if (view === "ai") renderAi();
-}
-function aiGeneratorHtml() {
-  const hasKey = !!loadAiSettings().apiKey;
-  const sel = function (id, values, value) {
-    return '<select id="' + id + '">' + values.map(function (v) {
-      return '<option' + (String(v) === String(value) ? " selected" : "") + ">" + esc(v) + "</option>";
-    }).join("") + "</select>";
+function renderAi(){
+  const s=aiSettings(), ctx=aiContext();
+  shell(crumbs([{label:"AI Tutor"}])+"<h1>✨ AI Tutor</h1>"+
+   "<p class='muted'>Context: "+esc(ctx.topic||"Grades 9-12 review")+(session?" · Q "+(session.index+1)+" of "+session.questions.length:"")+". Offline tutor works now. Live AI uses your own key, only in this browser.</p>"+
+   (aiReturn==="session"?'<button class="btn primary" id="ai-back">← Back to my question</button>':"")+
+   '<div class="toolbar">'+[["explain","Explain this question"],["hint","Give me a hint"],["mark","Mark my short answer"],["why","Why did I miss this?"],["practice","Make 5 practice questions"],["plan","Weak topics / study plan"]]
+     .map(x=>'<button class="chip" data-ai-action="'+x[0]+'">'+x[1]+"</button>").join("")+"</div>"+
+   '<div class="chat" id="chat">'+(aiChat.length?aiChat.map(m=>'<div class="chat-msg '+m.role+'"><strong>'+(m.role==="user"?"You":"AI Tutor")+"</strong><p>"+esc(m.text)+"</p></div>").join("")
+     :'<div class="chat-msg tutor"><strong>AI Tutor</strong><p>Ask me anything, or tap a quick action above. In Exam mode I give hints only until you submit.</p></div>')+"</div>"+
+   '<div class="key-row"><input id="ai-input" placeholder="Ask the tutor…" aria-label="Ask the tutor"><button class="btn primary" id="ai-send">Send</button>'+
+   (aiBusy?'<button class="btn danger" id="ai-cancel">Cancel</button>':"")+"</div>"+
+   '<section class="card ai-settings" style="margin-top:18px"><h2>AI settings</h2>'+
+   '<div class="form-grid">'+selectField("Engine","ai-engine",["auto","offline","live"],s.engine)+
+   selectField("Provider","ai-provider",["gemini","openai"],s.provider)+
+   field("Model (blank = default)","ai-model",s.model)+"</div>"+
+   '<div class="field"><label for="ai-key">Your API key '+(s.apiKey?"(saved in this browser — paste a new one to replace)":"")+'</label><div class="key-row"><input id="ai-key" type="password" autocomplete="off" placeholder="'+(s.apiKey?"•••••••• saved":"Paste your key here")+'"><button class="btn" id="ai-show" type="button">Show</button></div></div>'+
+   '<p class="muted small">Free Gemini key: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. Never put a key in GitHub or share it. Exports never include it.</p>'+
+   '<div class="toolbar"><button class="btn primary" id="ai-save">Save settings</button><button class="btn" id="ai-test">Test connection</button><button class="btn danger" id="ai-clear-key">Clear key</button><button class="btn" id="ai-clear-chat">Clear chat</button></div>'+
+   '<p id="ai-settings-msg" class="muted"></p></section>');
+  const chat=document.getElementById("chat"); chat.scrollTop=chat.scrollHeight;
+  const back=document.getElementById("ai-back"); if(back)back.onclick=()=>{aiReturn=null;go("session",true);startTimer()};
+  document.querySelectorAll("[data-ai-action]").forEach(b=>b.onclick=()=>sendAi(b.dataset.aiAction,b.textContent));
+  document.getElementById("ai-send").onclick=()=>{const v=document.getElementById("ai-input").value.trim();if(v)sendAi("chat",v)};
+  document.getElementById("ai-input").onkeydown=e=>{if(e.key==="Enter")document.getElementById("ai-send").click()};
+  const cancel=document.getElementById("ai-cancel"); if(cancel)cancel.onclick=()=>{if(aiAbort)aiAbort.abort()};
+  document.getElementById("ai-show").onclick=e=>{const k=document.getElementById("ai-key");k.type=k.type==="password"?"text":"password";e.target.textContent=k.type==="password"?"Show":"Hide"};
+  document.getElementById("ai-save").onclick=()=>{
+    const key=document.getElementById("ai-key").value.trim();
+    saveAiSettings({engine:document.getElementById("ai-engine").value,provider:document.getElementById("ai-provider").value,
+      model:document.getElementById("ai-model").value.trim(),apiKey:key||aiSettings().apiKey});
+    toast("AI settings saved in this browser ✓"); renderAi();
   };
-  let preview = "";
-  if (aiGenerated) {
-    preview = '<div class="explain"><strong>Preview — not saved yet:</strong> ' + esc(aiGenerated.title) +
-      " (" + aiGenerated.questions.length + " questions)<ol>" +
-      aiGenerated.questions.map(function (q) {
-        return "<li>" + esc(q.text) + (q.type === "mcq"
-          ? "<br>" + q.options.map(function (o, i) { return LETTERS[i] + ". " + esc(o); }).join(" · ") +
-            "<br><strong>Correct: " + q.correct + "</strong> — " + esc(q.explanation)
-          : "<br><strong>Model answer:</strong> " + esc(q.modelAnswer)) + "</li>";
-      }).join("") + "</ol></div>" +
-      '<div class="toolbar"><button class="btn primary" data-ai-action="save-generated">Save as My quiz</button>' +
-      '<button class="btn danger" data-ai-action="discard-generated">Discard</button></div>';
-  }
-  return '<section class="card" style="margin-top:16px"><h2>AI quiz generator</h2>' +
-    "<p>Generate a new quiz with live AI, preview it, and save it only if you confirm. " +
-    "Generated quizzes are labelled “AI generated” — always check the answers before trusting them.</p>" +
-    (hasKey ? '<p class="muted">Live AI key saved in this browser. Generation sends your topic to your provider.</p>'
-      : '<div class="explain"><strong>No AI key yet.</strong> Get a free Gemini key at ' +
-        '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>, ' +
-        "paste it in AI settings (AI Tutor tab), then come back. Without a key I will not fake AI generation — " +
-        "use the offline template instead and write the questions yourself, or ask pika for a verified set.</div>") +
-    (aiGenMsg ? '<p class="' + (aiGenMsg.startsWith("Error") ? "error" : "success") + '">' + esc(aiGenMsg) + "</p>" : "") +
-    '<div class="form-grid">' +
-    '<div class="field"><label>Topic</label><input id="gen-topic" placeholder="Example: Osmosis and diffusion"></div>' +
-    '<div class="field"><label>Subject</label>' + sel("gen-subject", SUBJECTS, "Biology") + "</div>" +
-    '<div class="field"><label>Grade</label>' + sel("gen-grade", GRADES, "9") + "</div>" +
-    '<div class="field"><label>Category</label>' + sel("gen-category", CATEGORIES, "MCQ Practice") + "</div>" +
-    '<div class="field"><label>How many questions</label><select id="gen-count">' +
-    [5, 10, 15].map(function (n) { return "<option>" + n + "</option>"; }).join("") + "</select></div>" +
-    '<div class="field"><label>Question type</label><select id="gen-type">' +
-    '<option value="mcq">MCQ only</option><option value="mixed">Mixed MCQ + short</option>' +
-    '<option value="short">Short answer only</option></select></div></div>' +
-    '<div class="toolbar"><button class="btn primary" data-ai-action="generate"' + (aiBusy ? " disabled" : "") +
-    ">" + (aiBusy ? "Generating…" : "Generate with AI") + "</button>" +
-    (aiBusy ? '<button class="btn danger" data-ai-action="cancel">Cancel</button>' : "") +
-    '<button class="btn" data-ai-action="template">Offline template instead</button>' +
-    '<button class="btn" data-nav="ai">AI settings</button></div>' + preview + "</section>";
-}
-async function generateAiQuiz() {
-  const topic = document.getElementById("gen-topic").value.trim();
-  const meta = {
-    topic: topic, title: topic || "AI quiz",
-    subject: document.getElementById("gen-subject").value,
-    grade: document.getElementById("gen-grade").value,
-    category: document.getElementById("gen-category").value,
-    unit: topic, count: Number(document.getElementById("gen-count").value),
-    type: document.getElementById("gen-type").value
+  document.getElementById("ai-clear-key").onclick=()=>{saveAiSettings({apiKey:""});toast("Key cleared");renderAi()};
+  document.getElementById("ai-clear-chat").onclick=()=>{aiChat=[];renderAi()};
+  document.getElementById("ai-test").onclick=async()=>{
+    const msg=document.getElementById("ai-settings-msg"); msg.textContent="Testing…";
+    const key=document.getElementById("ai-key").value.trim();
+    if(key)saveAiSettings({apiKey:key,provider:document.getElementById("ai-provider").value,model:document.getElementById("ai-model").value.trim()});
+    try{const t=await callLiveAi("Reply with exactly: OK");msg.textContent="✓ Live AI works: "+t.slice(0,80)}
+    catch(e){msg.textContent="✗ "+e.message}
   };
-  if (!topic) { aiGenMsg = "Error — write a topic first."; renderManage(); return; }
-  if (!loadAiSettings().apiKey) {
-    aiGenMsg = "Error — no AI key saved, so I cannot generate. Add your free Gemini key in AI settings, or use the offline template.";
-    renderManage(); return;
-  }
-  aiBusy = true; aiGenMsg = ""; renderManage();
-  const prompt = "Create a quiz for an Ethiopian Grade " + meta.grade + " " + meta.subject +
-    " student on: " + topic + ". Exactly " + meta.count + " questions, type: " + meta.type + ". " +
-    "Reply with JSON ONLY, no markdown, in this exact shape: " +
-    '{"title":"...","subject":"' + meta.subject + '","grade":"' + meta.grade + '","category":"' + meta.category +
-    '","unit":"' + topic + '","tags":["AI generated"],"questions":[' +
-    '{"type":"mcq","text":"...","options":["...","...","...","..."],"correct":"A","explanation":"why correct and why others wrong"},' +
-    '{"type":"short","text":"...","modelAnswer":"..."}]}. ' +
-    "Every MCQ needs exactly 4 options, one correct letter A-D, and an explanation. Check every answer is correct.";
-  try {
-    const text = await callLiveAi(prompt);
-    const result = parseAiQuizJson(text, meta);
-    if (result.errors.length) {
-      aiGenerated = null;
-      aiGenMsg = "Error — AI quiz was rejected, nothing saved:\n• " + result.errors.join("\n• ");
-    } else {
-      aiGenerated = result.quiz;
-      aiGenMsg = "Generated " + aiGenerated.questions.length + " questions. Preview below — check every answer, then Save as My quiz.";
-    }
-  } catch (e) {
-    aiGenMsg = "Error — " + e.message;
-  }
-  aiBusy = false; aiAbort = null; renderManage();
 }
-document.addEventListener("click", async function (event) {
-  const btn = event.target.closest("[data-ai-action]");
-  if (!btn || btn.disabled) return;
-  const action = btn.getAttribute("data-ai-action");
-  if (action === "quick") {
-    const labels = { explain: "Explain this question", hint: "Give me a hint (not the answer)",
-      mark: "Mark my short answer", missed: "Explain why I missed this",
-      practice: "Make 5 practice questions on this topic", plan: "Summarise my weak topics / study plan" };
-    const q = btn.getAttribute("data-quick");
-    runAiChat(q, labels[q], labels[q]);
-  }
-  else if (action === "send") {
-    const input = document.getElementById("ai-input");
-    const text = input.value.trim();
-    if (text) runAiChat("chat", text, text);
-  }
-  else if (action === "cancel") { if (aiAbort) aiAbort.abort(); }
-  else if (action === "clear-chat") { aiMessages = []; renderAi(); }
-  else if (action === "toggle-key") {
-    const input = btn.closest(".ai-settings").querySelector(".ai-key");
-    input.type = input.type === "password" ? "text" : "password";
-    btn.textContent = input.type === "password" ? "Show" : "Hide";
-  }
-  else if (action === "save-settings") {
-    saveAiSettings(readAiSettingsForm(btn.closest(".ai-settings")));
-    aiSettingsMsg = "Saved. Your key stays in this browser only — never share it.";
-    if (view === "ai") renderAi(); else renderManage();
-  }
-  else if (action === "clear-key") {
-    const s = loadAiSettings(); s.apiKey = ""; saveAiSettings(s);
-    aiSettingsMsg = "Key cleared from this browser. Offline tutor still works.";
-    if (view === "ai") renderAi(); else renderManage();
-  }
-  else if (action === "test-ai") {
-    saveAiSettings(readAiSettingsForm(btn.closest(".ai-settings")));
-    aiSettingsMsg = "Testing connection…"; if (view === "ai") renderAi();
-    try {
-      const out = await callLiveAi("Reply with exactly: OK");
-      aiSettingsMsg = "Connection works. Provider replied: " + out.slice(0, 80);
-    } catch (e) { aiSettingsMsg = "Error — " + e.message; }
-    aiAbort = null;
-    if (view === "ai") renderAi(); else renderManage();
-  }
-  else if (action === "generate") generateAiQuiz();
-  else if (action === "template") {
-    const topic = document.getElementById("gen-topic").value.trim() || "My topic";
-    draft = newDraft();
-    draft.title = topic; draft.unit = topic;
-    draft.subject = document.getElementById("gen-subject").value;
-    draft.grade = document.getElementById("gen-grade").value;
-    draft.category = document.getElementById("gen-category").value;
-    draft.tags = ["Offline template"];
-    draft.questions = [blankQuestion("mcq"), blankQuestion("short")];
-    aiGenMsg = "Offline template loaded in the Add a quiz form below — write your own questions and answers, then Save quiz. This is not AI-generated.";
-    renderManage();
-  }
-  else if (action === "save-generated" && aiGenerated) {
-    const custom = loadCustom();
-    aiGenerated.id = "custom-" + Date.now();
-    aiGenerated.createdAt = new Date().toISOString();
-    custom.push(normalizeQuiz(aiGenerated, "custom"));
-    saveJSON(CUSTOM_KEY, custom);
-    aiGenMsg = "Saved “" + aiGenerated.title + "” as My quiz. It is now in the library.";
-    aiGenerated = null; renderManage();
-  }
-  else if (action === "discard-generated") { aiGenerated = null; aiGenMsg = "Discarded. Nothing was saved."; renderManage(); }
-  else if (action === "mark-short" || action === "explain-missed") {
-    const r = window._lastResult; if (!r) return;
-    const i = Number(btn.getAttribute("data-index"));
-    const ctx = { quiz: r.quiz, question: r.questions[i], entry: r.attempt.answers[i],
-      attempt: r.attempt, mode: "results", weakTopics: dashboardStats(allQuizzes(), loadAttempts()).weakTopics };
-    btn.disabled = true; btn.textContent = "Asking AI…";
-    try {
-      const result = await aiAnswer(action === "mark-short" ? "mark" : "missed", "", ctx);
-      aiMarkFeedback[i] = result.engine + "\n" + result.text;
-    } catch (e) { aiMarkFeedback[i] = e.message; }
-    renderResults(r.quiz, r.questions, r.attempt);
-  }
-});
+async function sendAi(action,label){
+  if(aiBusy)return;
+  aiChat.push({role:"user",text:label}); aiBusy=true; renderAi();
+  try{const text=await askAi(action,action==="chat"?label:"");aiChat.push({role:"tutor",text})}
+  catch(e){aiChat.push({role:"tutor",text:"Sorry — "+e.message})}
+  aiBusy=false; renderAi();
+}
 
-/* ----- Render + events ----- */
-function render() {
-  setNav();
-  if (view === "dashboard") renderDashboard();
-  else if (view === "library") renderLibrary();
-  else if (view === "manage") renderManage();
-  else if (view === "history") renderHistory();
-  else if (view === "ai") renderAi();
-  else if (view === "setup") renderSetup();
-  else if (view === "exam") renderExam();
-  else if (view === "review") renderReview();
+// ---------- Render + init ----------
+function render(){
+  ({home:renderHome,units:renderUnits,coverage:renderCoverage,entrance:renderEntrance,setup:renderSetup,
+    session:renderSession,result:renderResult,manage:renderManage,ai:renderAi}[view]||renderHome)();
 }
-document.addEventListener("click", function (event) {
-  const nav = event.target.closest("[data-nav]");
-  if (nav) { event.preventDefault(); go(nav.getAttribute("data-nav")); return; }
-  const btn = event.target.closest("[data-action]");
-  if (!btn || btn.disabled) return;
-  const action = btn.getAttribute("data-action"), id = btn.getAttribute("data-id");
-  if (action === "cat") { filters.category = btn.getAttribute("data-cat"); go("library"); }
-  else if (action === "filter") { filters[btn.getAttribute("data-key")] = btn.getAttribute("data-value"); renderLibrary(); }
-  else if (action === "clear-filters") { filters = { category: "All", subject: "All", grade: "All", search: "", sort: "subject" }; renderLibrary(); }
-  else if (action === "setup") { setup = { quiz: findQuiz(id), mode: "exam", minutes: 15, penalty: 0 }; view = "setup"; render(); }
-  else if (action === "quick-review") { const q = findQuiz(id); beginSession(q, q.questions, "review", 0, 0); }
-  else if (action === "mode") {
-    setup.mode = btn.getAttribute("data-mode");
-    const m = document.getElementById("minutes"); if (m) setup.minutes = Number(m.value);
-    renderSetup();
-  }
-  else if (action === "begin") {
-    const m = document.getElementById("minutes"); if (m) setup.minutes = Number(m.value);
-    const p = document.getElementById("penalty"); if (p) setup.penalty = Number(p.value);
-    const questions = setup.mode === "entrance"
-      ? setup.quiz.questions.filter(function (q) { return q.type === "mcq"; }) : setup.quiz.questions;
-    beginSession(setup.quiz, questions, setup.mode, setup.minutes, setup.penalty);
-  }
-  else if (action === "answer" && session) { session.answers[session.index].answer = btn.getAttribute("data-letter"); renderExam(); }
-  else if (action === "check" && session) {
-    const ta = document.getElementById("short-answer");
-    if (ta) session.answers[session.index].answer = ta.value;
-    session.checked[session.index] = true; renderExam();
-  }
-  else if (action === "goto" && session) { session.index = Number(btn.getAttribute("data-index")); renderExam(); }
-  else if (action === "prev" && session) { session.index = Math.max(0, session.index - 1); renderExam(); }
-  else if (action === "next" && session) { session.index = Math.min(session.questions.length - 1, session.index + 1); renderExam(); }
-  else if (action === "flag" && session) { session.flags[session.index] = !session.flags[session.index]; renderExam(); }
-  else if (action === "submit") submitSession(false);
-  else if (action === "flip" && review) { review.flipped = true; renderReview(); }
-  else if ((action === "know" || action === "dontknow") && review) {
-    review.marks[review.index] = action === "know" ? "know" : "dont";
-    review.index++; review.flipped = false; renderReview();
-  }
-  else if (action === "review-prev" && review) { review.index = Math.max(0, review.index - 1); review.flipped = false; renderReview(); }
-  else if (action === "review-again" && review) beginSession(review.quiz, review.questions, "review", 0, 0);
-  else if (action === "selfmark") {
-    const r = window._lastResult;
-    r.attempt.answers[Number(btn.getAttribute("data-index"))].selfMark = btn.getAttribute("data-mark");
-    renderResults(r.quiz, r.questions, r.attempt);
-  }
-  else if (action === "copy") copyForPika();
-  else if (action === "retake") { setup = { quiz: findQuiz(id), mode: "exam", minutes: 15, penalty: 0 }; view = "setup"; render(); }
-  else if (action === "retake-missed") {
-    const r = window._lastResult;
-    beginSession(r.quiz, r.missed.map(function (i) { return r.questions[i]; }),
-      r.attempt.mode === "entrance" ? "entrance" : "exam", 15, r.attempt.penalty || 0, true);
-  }
-  else if (action === "duplicate") {
-    const q = findQuiz(id), custom = loadCustom();
-    const copy = JSON.parse(JSON.stringify(q));
-    copy.id = "custom-" + Date.now(); copy.title = q.title + " (my copy)"; copy.source = "custom";
-    copy.createdAt = new Date().toISOString(); custom.push(copy); saveJSON(CUSTOM_KEY, custom);
-    manageMsg = "Duplicated “" + q.title + "” as your editable copy."; go("manage");
-  }
-  else if (action === "edit") { draft = JSON.parse(JSON.stringify(findQuiz(id))); manageMsg = ""; view = "manage"; render(); window.scrollTo(0, document.body.scrollHeight); }
-  else if (action === "delete") {
-    if (window.confirm("Delete this quiz from this browser?")) {
-      saveJSON(CUSTOM_KEY, loadCustom().filter(function (q) { return String(q.id) !== String(id); }));
-      manageMsg = "Deleted."; renderManage();
-    }
-  }
-  else if (action === "export-one") download("quiz-" + id + ".json", JSON.stringify(buildExportPayload("quiz", findQuiz(id)), null, 2));
-  else if (action === "export-all") download("my-quizzes.json", JSON.stringify(buildExportPayload("quizzes", loadCustom()), null, 2));
-  else if (action === "export-attempts") download("my-attempts.json", JSON.stringify(buildExportPayload("attempts", loadAttempts()), null, 2));
-  else if (action === "reset-custom") {
-    if (window.confirm("Delete ALL your custom quizzes in this browser? Default quizzes stay.")) {
-      saveJSON(CUSTOM_KEY, []); draft = newDraft(); manageMsg = "Your custom quizzes were reset. Defaults are untouched."; renderManage();
-    }
-  }
-  else if (action === "import-paste") importQuizzes(document.getElementById("import-text").value);
-  else if (action === "add-q") { syncDraft(); draft.questions.push(blankQuestion(btn.getAttribute("data-type"))); renderManage(); }
-  else if (action === "remove-q") {
-    syncDraft();
-    if (draft.questions.length > 1) draft.questions.splice(Number(btn.getAttribute("data-index")), 1);
-    renderManage();
-  }
-  else if (action === "new-draft") { draft = newDraft(); manageMsg = ""; renderManage(); }
-  else if (action === "save-quiz") saveDraft();
-  else if (action === "clear-history") {
-    if (window.confirm("Delete all saved attempts in this browser?")) { saveJSON(ATTEMPTS_KEY, []); renderHistory(); }
-  }
-  else if (action === "review-attempt") {
-    const attempt = loadAttempts().find(function (a) { return a.id === id; });
-    if (!attempt) return;
-    const quiz = findQuiz(attempt.quizId) ||
-      normalizeQuiz({ id: attempt.quizId, title: attempt.quizTitle, subject: attempt.subject,
-        unit: attempt.unit, category: attempt.category, grade: attempt.grade, questions: attempt.questions || [] }, "custom");
-    view = "results"; renderResults(quiz, attempt.questions || quiz.questions, attempt);
-  }
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-nav]"); if(!b)return;
+  if(view==="session"&&b.dataset.nav==="ai")aiReturn="session";
+  go(b.dataset.nav);
 });
-document.addEventListener("keydown", function (event) {
-  if (!session || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
-  const key = event.key.toUpperCase();
-  if (LETTERS.includes(key) && session.questions[session.index].type === "mcq") {
-    session.answers[session.index].answer = key; renderExam();
-  } else if (["1", "2", "3", "4"].includes(key) && session.questions[session.index].type === "mcq") {
-    session.answers[session.index].answer = LETTERS[Number(key) - 1]; renderExam();
-  } else if (event.key === "ArrowRight") { session.index = Math.min(session.questions.length - 1, session.index + 1); renderExam(); }
-  else if (event.key === "ArrowLeft") { session.index = Math.max(0, session.index - 1); renderExam(); }
-  else if (key === "F") { session.flags[session.index] = !session.flags[session.index]; renderExam(); }
+document.getElementById("theme-toggle").onclick=()=>{saveSettings({theme:settings().theme==="dark"?"light":"dark"});toast(settings().theme==="dark"?"Dark theme":"Light theme")};
+document.getElementById("motion-toggle").onclick=()=>{
+  const order=["on","reduced","off"], next=order[(order.indexOf(settings().motion)+1)%3];
+  saveSettings({motion:next}); toast("Motion: "+next);
+};
+document.addEventListener("keydown",e=>{
+  if(view!=="session"||!session)return;
+  if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;
+  const q=session.questions[session.index];
+  if(q.type==="mcq"&&/^[a-d1-4]$/i.test(e.key)){
+    const L=/[1-4]/.test(e.key)?LETTERS[Number(e.key)-1]:e.key.toUpperCase();
+    session.answers[session.index]={answer:L}; saveSession(); renderSession();
+  }
+  else if(e.key==="ArrowRight")move(1);
+  else if(e.key==="ArrowLeft")move(-1);
+  else if(e.key.toLowerCase()==="f"){session.flags[session.index]=!session.flags[session.index];saveSession();renderSession()}
 });
-function applyTheme(theme) {
-  document.body.classList.toggle("dark", theme === "dark");
-  document.getElementById("theme-toggle").textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
-  try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
-}
-document.getElementById("theme-toggle").addEventListener("click", function () {
-  applyTheme(document.body.classList.contains("dark") ? "light" : "dark");
-});
-applyTheme(loadJSON(THEME_KEY, null) === "dark" || localStorage.getItem(THEME_KEY) === "dark" ? "dark" : "light");
-render();
-}
+(async function init(){
+  deleteOldHistory();
+  applySettings();
+  await loadCoverage();
+  render();
+})();

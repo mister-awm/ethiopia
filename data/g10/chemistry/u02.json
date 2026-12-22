@@ -1,0 +1,196 @@
+{
+  "id": 2,
+  "title": "Solutions",
+  "subject": "Chemistry",
+  "grade": "10",
+  "category": "Exercise",
+  "tags": [
+    "Exercise",
+    "MCQ Practice"
+  ],
+  "unit": "Grade 10 Unit 2",
+  "unitTitle": "Solutions",
+  "source": "default",
+  "questions": [
+    {
+      "type": "mcq",
+      "text": "Which of these is a colloid?",
+      "options": [
+        "Salt dissolved in water",
+        "Milk",
+        "Sand in water",
+        "Sugar dissolved in tea"
+      ],
+      "correct": "B",
+      "explanation": "Milk is a colloid (an emulsion). Salt and sugar dissolved in water are true solutions, and sand in water is a suspension."
+    },
+    {
+      "type": "mcq",
+      "text": "The Tyndall effect is used to distinguish:",
+      "options": [
+        "Acids from bases",
+        "Colloids from true solutions",
+        "Solids from liquids",
+        "Elements from compounds"
+      ],
+      "correct": "B",
+      "explanation": "A beam of light is visible passing through a colloid because the particles scatter it, but it passes unseen through a true solution. That is how you tell them apart."
+    },
+    {
+      "type": "mcq",
+      "text": "\"Like dissolves like\" means:",
+      "options": [
+        "Hot solvents dissolve more",
+        "Polar substances dissolve in polar solvents",
+        "All salts dissolve in water",
+        "Similar colours mix well"
+      ],
+      "correct": "B",
+      "explanation": "Polar substances dissolve in polar solvents (like water), and non-polar substances dissolve in non-polar solvents. Oil does not dissolve in water because oil is non-polar and water is polar."
+    },
+    {
+      "type": "mcq",
+      "text": "Which of these salts is INSOLUBLE in water?",
+      "options": [
+        "Sodium chloride",
+        "Potassium nitrate",
+        "Silver chloride",
+        "Ammonium sulfate"
+      ],
+      "correct": "C",
+      "explanation": "Silver chloride is insoluble — it forms the white precipitate. Sodium, potassium and ammonium salts are soluble, and all nitrates are soluble."
+    },
+    {
+      "type": "mcq",
+      "text": "Which change increases the RATE of dissolving but does not change how much can dissolve?",
+      "options": [
+        "Heating the solvent",
+        "Stirring",
+        "Adding more solvent",
+        "Increasing pressure"
+      ],
+      "correct": "B",
+      "explanation": "Stirring only makes dissolving faster; it does not change how much can dissolve. Heating usually changes the solubility itself, and more solvent means more can dissolve in total."
+    },
+    {
+      "type": "mcq",
+      "text": "A solution that contains more dissolved solute than a saturated solution at the same temperature is:",
+      "options": [
+        "Unsaturated",
+        "Dilute",
+        "Supersaturated",
+        "Concentrated"
+      ],
+      "correct": "C",
+      "explanation": "A supersaturated solution holds more solute than a saturated one at the same temperature. It is unstable — a small disturbance makes the extra solute crystallise out."
+    },
+    {
+      "type": "mcq",
+      "text": "For most solid solutes, solubility in water generally:",
+      "options": [
+        "Decreases as temperature rises",
+        "Increases as temperature rises",
+        "Never changes",
+        "Depends only on pressure"
+      ],
+      "correct": "B",
+      "explanation": "For most solids, hotter water dissolves more. Gases are the opposite — they escape when heated."
+    },
+    {
+      "type": "mcq",
+      "text": "For a gas dissolved in a liquid, solubility:",
+      "options": [
+        "Increases with temperature",
+        "Decreases with pressure",
+        "Increases with pressure and decreases with temperature",
+        "Is never affected by temperature"
+      ],
+      "correct": "C",
+      "explanation": "More pressure pushes more gas into the liquid (Henry's law), but heating drives gas out — that is why a warm soda goes flat faster."
+    },
+    {
+      "type": "mcq",
+      "text": "Henry's law states that the solubility of a gas is:",
+      "options": [
+        "Inversely proportional to pressure",
+        "Directly proportional to the partial pressure of the gas",
+        "Independent of pressure",
+        "Equal to the temperature"
+      ],
+      "correct": "B",
+      "explanation": "Henry's law: C equals k times P — double the pressure of the gas and double the amount that dissolves."
+    },
+    {
+      "type": "mcq",
+      "text": "Molarity is defined as:",
+      "options": [
+        "Moles of solute per kilogram of solvent",
+        "Moles of solute per litre of solution",
+        "Grams of solute per litre of solution",
+        "Moles of solute per mole of solution"
+      ],
+      "correct": "B",
+      "explanation": "Molarity is moles per litre of SOLUTION. Moles per kilogram of solvent is molality, and moles per mole of solution is mole fraction — the exam loves mixing these three."
+    },
+    {
+      "type": "mcq",
+      "text": "Which concentration unit does NOT change when temperature changes?",
+      "options": [
+        "Molarity",
+        "Molality",
+        "Percent by volume",
+        "Normality"
+      ],
+      "correct": "B",
+      "explanation": "Molality uses mass of solvent, and mass does not change with temperature. Molarity and normality use volume, and volume expands when heated."
+    },
+    {
+      "type": "mcq",
+      "text": "When you dilute a solution by adding water, what stays the same?",
+      "options": [
+        "The concentration",
+        "The volume",
+        "The number of moles of solute",
+        "The temperature"
+      ],
+      "correct": "C",
+      "explanation": "Adding water changes the volume and the concentration, but the amount of solute stays exactly the same — that is why M one V one equals M two V two works."
+    },
+    {
+      "type": "mcq",
+      "text": "In the reaction AgNO3 + NaCl → AgCl + NaNO3, the spectator ions are:",
+      "options": [
+        "Ag+ and Cl-",
+        "Na+ and NO3-",
+        "Ag+ and NO3-",
+        "Na+ and Cl-"
+      ],
+      "correct": "B",
+      "explanation": "Sodium and nitrate ions stay dissolved and unchanged on both sides — they only watch, so they are spectators. The real reaction is silver ion plus chloride ion forming solid silver chloride."
+    },
+    {
+      "type": "mcq",
+      "text": "Dissolving ammonium nitrate in water makes the solution cold. This process is:",
+      "options": [
+        "Exothermic",
+        "Endothermic",
+        "Neutralisation",
+        "Combustion"
+      ],
+      "correct": "B",
+      "explanation": "The dissolving absorbs heat from the water, so the solution gets cold — this is how instant cold packs work. Exothermic would release heat and get warm."
+    },
+    {
+      "type": "mcq",
+      "text": "Which statement about a saturated solution is correct?",
+      "options": [
+        "No more solute can dissolve at that temperature, and undissolved solute is in equilibrium with dissolved solute",
+        "It contains no solute",
+        "It can never contain undissolved solid",
+        "Heating always makes it unsaturated for every substance"
+      ],
+      "correct": "A",
+      "explanation": "In a saturated solution, dissolving and crystallising happen at equal rates — a dynamic equilibrium. Heating does not always help: gases dissolve LESS when heated."
+    }
+  ]
+}

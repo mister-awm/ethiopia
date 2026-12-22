@@ -1,153 +1,75 @@
 # Mister's Exam Website
 
-Advanced static exam website — **HTML, CSS and JavaScript only**.
-No server, libraries, CDN or build step. It runs on GitHub Pages exactly as it is,
-and works offline after it loads. Attempts and your own quizzes are saved in
-this browser only (`localStorage`). The offline AI tutor sends nothing anywhere;
-live AI (optional) sends only your prompt, directly from your browser to the
-provider you chose, using your own key.
+Simple, comfortable, animated exam/review practice for Ethiopian Grades 9–12.
+Static HTML/CSS/JavaScript only — no build step, no libraries, no web fonts.
+Live: https://mister-awm.github.io/ethiopia/
 
-## Organisation
+## Start in 3 taps
+Home remembers your grade → subject grid with counts → unit list → Start.
+One question per screen, big answer buttons, progress bar, flag, timer,
+instant marking help, and motion you can turn down or off.
 
-Every quiz has a **category**, **subject** and **grade**, and the library can
-filter by all three plus search, with counts, clear-filters and sorting
-(subject / grade / newest / best score).
+## All Review structure (Grades 9–12)
+- `data/index.json` — the coverage map: **42 courses, 328 units**
+  (Grade 9: 11 subjects/84 units, Grade 10: 11/82, Grade 11: 10/83, Grade 12: 10/79).
+  Unit titles follow the MoE 2023 curriculum structure from the 2026-12-21
+  deep research report. Titles only — textbook questions are not republished.
+- Ready units lazy-load from `data/g{grade}/{subject}/u{nn}.json`.
+- Verified ready now (2 units, 30 questions):
+  - Grade 9 Biology Unit 3 Cells — Review, 15 questions
+  - Grade 10 Chemistry Unit 2 Solutions — Exercise, 15 MCQ
+- Every other unit is honestly **Coming soon** in the coverage map.
+  That is how "all review" fills up: verified set by verified set,
+  never invented questions labelled as book review.
+- Categories: Review, Exercise, Exam, Entrance, MCQ Practice.
+- Modes: Exam (timed), Practice (instant check), Review (study cards),
+  Entrance (timed MCQ, optional −0.25).
 
-- **Categories:** Exam · Exercise · Review · Entrance · MCQ Practice
-- **Subjects:** Biology · Chemistry · Physics · Maths · English · Agriculture · Other
-- **Grades:** 9 · 10 · 11 · 12 · Entrance
+## Entrance
+Organised by stream — Natural: English, Maths, Scholastic Aptitude, Physics,
+Chemistry, Biology. Social: English, Maths, Scholastic Aptitude, Geography,
+History, Economics. No verified paper is added yet, and per-paper counts/times
+are not shown as official until verified.
 
-### Default quizzes included (verified, locked)
-
-| Category | Quiz | Questions |
-| --- | --- | --- |
-| Review (also tagged MCQ Practice) | Biology — Cells, Grade 9 Unit 3 | 15 (12 MCQ + 3 short answer) |
-| Exercise (also tagged MCQ Practice) | Chemistry — Solutions, Grade 10 Unit 2 | 15 MCQ |
-
-### Empty categories — honestly
-
-**Exam** and **Entrance** start empty. No textbook exercise, entrance paper or
-official exam has been invented or copied in without a verified source and
-checked answers. Each empty category is present in the library with an
-"add one in Manage / ask pika for a verified set" message, so new sets can be
-added unit by unit without rebuilding the site.
-
-## Modes
-
-Choose a mode before starting any quiz:
-
-1. **Exam** — timed (10/15/20/30 min or untimed), auto-submit at zero,
-   navigator, flag for review, progress, no answers until submit.
-2. **Practice / MCQ** — check each question instantly with the explanation;
-   short answers show the model answer + keyword assistance.
-3. **Review** — study cards: flip for the answer, mark Know / Don't know,
-   with a known/total summary at the end.
-4. **Entrance** — timed MCQ only, optional negative marking (0 or −0.25 per
-   wrong answer; blanks score 0), and a section summary in the results.
-
-Marking assistance in every scored mode: instant MCQ marking, score/%/time,
-per-question review (your answer, correct answer, explanation), short-answer
-model answer + keyword check (assistance, not a final mark), self-mark
-Got it / Partly / Missed, **Copy answers for pika**, weak topics, retake the
-whole quiz or retake only the missed questions. Keyboard: A–D / 1–4, arrows, F to flag.
-
-**Dashboard:** total quizzes/questions, attempts, average %, best score, day
-streak, last attempt, weak topics across attempts, and retake/start suggestions.
+## No history
+There is no History page and no attempts history. On load, the site deletes
+old attempt/history keys from the browser. Kept only: settings
+(theme/motion/grade), your custom quizzes, your AI key (browser only),
+and a current in-progress session so you can continue.
 
 ## AI Tutor (embedded)
+- **Offline tutor** — no key, no internet. Explain, hint, mark short answers,
+  why-you-missed, practice from real questions, study plan.
+  In Exam mode it gives hints only until you submit.
+- **Live AI, bring your own key** — Gemini (free key:
+  https://aistudio.google.com/apikey) or OpenAI-compatible.
+  Paste the key in AI Tutor → AI settings. It is saved **only in your
+  browser**, sent directly to the provider, never put in this code or GitHub,
+  and exports strip secrets. Never share your key.
+- **AI quiz generator** in Manage: preview and check every question before saving.
 
-Tap **✨ AI Tutor** (top nav, mobile bottom nav, or the floating button). It
-knows the current quiz/question/result and offers quick actions: explain this
-question, give a hint (not the answer), mark my short answer, explain why I
-missed this, make 5 practice questions, and weak-topics study plan. Results
-also have **Ask AI to mark** / **Ask AI why I missed this** buttons.
+## Manage
+Add/edit/delete your own quizzes, duplicate a default to edit it,
+import/export JSON (secrets stripped), reset custom quizzes.
+Defaults are locked and unchanged.
 
-Two engines, clearly labelled on every reply:
+## Add a verified unit set
+1. Create `data/g9/biology/u03.json` style file:
+   `{id,title,subject,grade,category,tags,unit,unitTitle,source:"default",questions:[...]}`
+   MCQ: `{type:"mcq",text,options:[A,B,C,D],correct:"B",explanation}`
+   Short: `{type:"short",text,modelAnswer}`
+2. In `data/index.json`, set that unit to
+   `"status":"ready","questions":<count>,"category":"Review","quizId":<id>,"path":"data/g9/biology/u03.json"`.
+3. Check every answer against its source before publishing. Do not copy
+   textbook questions without rights/verification.
 
-1. **Offline tutor** — works with no key and no internet. It answers from this
-   site's own explanations, model answers, keyword marking and your weak
-   topics. Honest label: it is not an AI model, and practice questions offline
-   come from the current quiz or as study prompts — never faked as AI-written.
-2. **Live AI (bring your own key)** — optional. Provider choice: **Gemini**
-   (default model `gemini-2.0-flash`) or an **OpenAI-compatible** endpoint
-   (default `https://api.openai.com/v1/chat/completions`, model `gpt-4o-mini`).
-   Requests go directly from your browser to that provider. Bad key, quota,
-   network/CORS errors are shown plainly and the offline tutor answers instead.
-
-### Get a free Gemini key
-
-1. Go to <https://aistudio.google.com/apikey> and sign in.
-2. Create an API key and copy it.
-3. In this site: **AI Tutor → AI settings**, paste the key, **Save**, then
-   **Test connection**.
-
-### Key security — read this
-
-- **Never put an API key in this code, in `quizzes.js`, in the README, or in
-  GitHub.** This is a public static site; anything committed is public.
-- Your key is saved only in your browser (`localStorage`), shown as a password
-  field, and is **never included in quiz/history JSON exports** (exports strip
-  key/secret fields, and imports strip them too).
-- Never share your key in chat or screenshots. Use **Clear key** on a shared
-  device. If a key ever leaks, delete/regenerate it with the provider.
-
-### AI quiz generator (Manage)
-
-Manage → **AI quiz generator**: topic, subject, grade, category, count and
-type → generate with live AI → preview every question and answer → **Save as
-My quiz** only after you confirm. Generated quizzes are tagged `AI generated`
-and validated before saving; invalid AI output is rejected with the reason.
-Without a key, generation is refused (not faked) — use the offline template
-and write questions yourself, or ask pika for a verified set. Always check
-AI-generated answers before trusting them; AI marking is assistance, not a
-final mark. **Copy answers for pika** still works for marking together.
-
-## Manage (no server needed)
-
-Open **Manage** to:
-
-- Add your own quiz (title, category, subject, grade, unit, tags, MCQ and/or
-  short-answer questions with correct answer + explanation / model answer).
-- Edit or delete your quizzes; **duplicate** a locked default to edit your copy.
-- **Import** quizzes as JSON (paste or file — one quiz, a list, or
-  `{"quizzes":[...]}`), with validation and clear error messages.
-- **Export** one quiz, all your quizzes, or your attempts/history as JSON.
-- Reset your custom quizzes (defaults are never touched).
-
-Default quizzes are labelled **Default · locked**; yours are **My quiz**.
-
-## Adding the next verified set
-
-Either use Manage → Add/Import in the browser, or (for a permanent default)
-add one object to `quizzes.js` — copy an existing quiz and change `id`,
-`title`, `subject`, `grade`, `category`, `unit`, `tags` and `questions`.
-Only add a set when every question and answer is verified from its source;
-do not label anything "book" or "official" without that check. Then push —
-GitHub Pages updates automatically.
+## Deploy (GitHub Pages)
+Repo: `mister-awm/ethiopia`. Push all files including `data/` to `main`,
+then Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
+No service worker is used, so updated quizzes are never served stale.
 
 ## Files
-
-| File | What it does |
-| --- | --- |
-| `index.html` | Page structure, sticky header + mobile bottom nav |
-| `style.css` | Responsive styling, dark/light, 360px-safe, reduced-motion |
-| `app.js` | Dashboard, library, 4 modes, marking, AI tutor (offline + BYOK live), AI generator, manage/import/export, history |
-| `quizzes.js` | The verified default quizzes |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
-
-## Deploy to GitHub Pages
-
-1. Upload `index.html`, `style.css`, `app.js`, `quizzes.js`, `README.md`,
-   `.nojekyll` to the repository root (current repo: `mister-awm/ethiopia`).
-   **No API key in any file — ever.**
-2. **Settings → Pages → Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. Wait about a minute, then open `https://mister-awm.github.io/ethiopia/`
-   and test one quiz plus the AI Tutor on your phone.
-
-## Run locally
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
+- `index.html`, `style.css`, `app.js` — the site
+- `quizzes.js` — verified default quizzes (fallback if data fetch fails)
+- `data/index.json` + `data/g*/.../u*.json` — coverage + lazy unit sets
+- `.nojekyll` — GitHub Pages

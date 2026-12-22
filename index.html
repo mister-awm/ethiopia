@@ -1,49 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mister's exam website — Exam, Exercise, Review, Entrance and MCQ practice with instant marking assistance and an AI tutor (offline, or live with your own key).">
-  <title>Mister's Exam Website</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Simple Ethiopian Grades 9-12 review and exam practice. Review, Exercise, Exam, Entrance and MCQ, with marking help and an AI tutor.">
+<title>Mister's Exam Website</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" data-nav="dashboard" aria-label="Go to dashboard">
-      <span class="brand-mark" aria-hidden="true">✓</span>
-      <span>Mister's Exam Website</span>
-    </a>
-    <nav class="topnav" aria-label="Main">
-      <button type="button" class="nav-btn" data-nav="dashboard">Dashboard</button>
-      <button type="button" class="nav-btn" data-nav="library">Library</button>
-      <button type="button" class="nav-btn" data-nav="manage">Manage</button>
-      <button type="button" class="nav-btn" data-nav="history">History</button>
-      <button type="button" class="nav-btn" data-nav="ai">✨ AI Tutor</button>
-      <button type="button" class="nav-btn" id="theme-toggle" aria-label="Switch dark or light theme">🌙 Dark</button>
-    </nav>
-  </header>
-
-  <main id="app" class="container">
-    <noscript><p class="card">This exam website needs JavaScript turned on to run the quizzes.</p></noscript>
-  </main>
-
-  <footer class="footer">
-    <p>Attempts and your own quizzes are saved in this browser only — nothing is sent to a server.</p>
-    <p>For marking together, use “Copy answers for pika” after a quiz and paste it to pika.</p>
-    <p>AI Tutor: offline help needs no key. Live AI uses your own key, saved only in this browser — never share it.</p>
-  </footer>
-
-  <nav class="bottomnav" aria-label="Mobile">
-    <button type="button" data-nav="dashboard">🏠<span>Home</span></button>
-    <button type="button" data-nav="library">📚<span>Library</span></button>
-    <button type="button" data-nav="manage">🛠<span>Manage</span></button>
-    <button type="button" data-nav="history">📈<span>History</span></button>
-    <button type="button" data-nav="ai">✨<span>AI Tutor</span></button>
+<header class="topbar">
+  <button class="brand" data-nav="home" aria-label="Home"><span class="brand-mark" aria-hidden="true">✓</span><span>Exam Website</span></button>
+  <nav class="topnav" aria-label="Main">
+    <button data-nav="home">Home</button>
+    <button data-nav="coverage">All Review</button>
+    <button data-nav="entrance">Entrance</button>
+    <button data-nav="manage">Manage</button>
+    <button data-nav="ai">✨ AI Tutor</button>
+    <button id="motion-toggle" aria-label="Motion setting">Motion: On</button>
+    <button id="theme-toggle" aria-label="Switch dark or light theme">🌙</button>
   </nav>
-
-  <button type="button" class="ai-fab" data-nav="ai" aria-label="Open AI Tutor">✨ AI Tutor</button>
-
-  <script src="quizzes.js"></script>
-  <script src="app.js"></script>
+</header>
+<main id="app" class="container" aria-live="polite">
+  <div class="skeleton" aria-label="Loading"><i></i><i></i><i></i></div>
+  <noscript><p class="card">This exam website needs JavaScript turned on.</p></noscript>
+</main>
+<footer class="footer">
+  <p>Your own quizzes and settings stay in this browser. No history is kept.</p>
+  <p>AI Tutor: offline help needs no key. Live AI uses your own key, saved only in this browser — never share it.</p>
+</footer>
+<nav class="bottomnav" aria-label="Mobile">
+  <button data-nav="home"><span aria-hidden="true">🏠</span><small>Home</small></button>
+  <button data-nav="coverage"><span aria-hidden="true">📚</span><small>Review</small></button>
+  <button data-nav="entrance"><span aria-hidden="true">🎓</span><small>Entrance</small></button>
+  <button data-nav="manage"><span aria-hidden="true">🛠</span><small>Manage</small></button>
+  <button data-nav="ai"><span aria-hidden="true">✨</span><small>AI Tutor</small></button>
+  <span class="nav-indicator" aria-hidden="true"></span>
+</nav>
+<button class="ai-fab" data-nav="ai" aria-label="Open AI Tutor">✨ AI</button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="quizzes.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

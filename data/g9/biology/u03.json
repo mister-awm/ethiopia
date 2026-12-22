@@ -1,0 +1,176 @@
+{
+  "id": 1,
+  "title": "Cells",
+  "subject": "Biology",
+  "grade": "9",
+  "category": "Review",
+  "tags": [
+    "Review",
+    "MCQ Practice",
+    "Short answer"
+  ],
+  "unit": "Grade 9 Unit 3",
+  "unitTitle": "Cells",
+  "source": "default",
+  "questions": [
+    {
+      "type": "mcq",
+      "text": "Which structure controls what enters and leaves the cell?",
+      "options": [
+        "Cell wall",
+        "Cell membrane",
+        "Cytoplasm",
+        "Nucleus"
+      ],
+      "correct": "B",
+      "explanation": "The cell membrane is partially permeable — it controls what enters and leaves. The cell wall (plants only) gives support and shape but does not control entry."
+    },
+    {
+      "type": "mcq",
+      "text": "A plant cell is placed in a very concentrated salt solution. What happens?",
+      "options": [
+        "It swells and bursts",
+        "Nothing happens",
+        "Water leaves and the cell shrinks",
+        "It makes more chloroplasts"
+      ],
+      "correct": "C",
+      "explanation": "The salt solution is hypertonic, so water leaves the cell by osmosis and the cell shrinks (plasmolysis). The cell wall stops it bursting or collapsing completely."
+    },
+    {
+      "type": "mcq",
+      "text": "Which organelle releases energy from food?",
+      "options": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Vacuole"
+      ],
+      "correct": "C",
+      "explanation": "Mitochondria carry out respiration, releasing energy from food. Ribosomes make proteins; the Golgi packages and transports."
+    },
+    {
+      "type": "mcq",
+      "text": "Osmosis is best defined as:",
+      "options": [
+        "Movement of any substance from high to low concentration",
+        "Movement of water through a partially permeable membrane, from a dilute solution to a concentrated solution",
+        "Movement of substances using energy",
+        "Movement of water from a concentrated solution to a dilute solution"
+      ],
+      "correct": "B",
+      "explanation": "Osmosis is water only, through a partially permeable membrane, dilute to concentrated. A is diffusion; C is active transport; D is backwards."
+    },
+    {
+      "type": "mcq",
+      "text": "Which of these is found in an animal cell but not in a typical plant cell?",
+      "options": [
+        "Nucleus",
+        "Cell membrane",
+        "Centriole",
+        "Mitochondrion"
+      ],
+      "correct": "C",
+      "explanation": "In the textbook, centrioles (and lysosomes) are animal-cell structures. Nucleus, membrane and mitochondria are in both."
+    },
+    {
+      "type": "mcq",
+      "text": "The jelly-like substance where most of the cell's chemical reactions happen is the:",
+      "options": [
+        "Cytoplasm",
+        "Cell sap",
+        "Nucleus",
+        "Chloroplast"
+      ],
+      "correct": "A",
+      "explanation": "Most chemical reactions happen in the cytoplasm. Cell sap is the liquid inside a plant vacuole."
+    },
+    {
+      "type": "mcq",
+      "text": "Red blood cells placed in pure water will:",
+      "options": [
+        "Shrink",
+        "Stay the same",
+        "Swell and burst",
+        "Become plant cells"
+      ],
+      "correct": "C",
+      "explanation": "Pure water is hypotonic, water enters by osmosis, and with no cell wall the red blood cell swells and bursts (haemolysis)."
+    },
+    {
+      "type": "mcq",
+      "text": "Which order of levels of organisation is correct, smallest to largest?",
+      "options": [
+        "Organ → tissue → cell → system",
+        "Cell → tissue → organ → system",
+        "Tissue → cell → organ → organism",
+        "Cell → organ → tissue → system"
+      ],
+      "correct": "B",
+      "explanation": "Cell → tissue → organ → system → organism. Similar cells form a tissue; tissues form an organ; organs form a system."
+    },
+    {
+      "type": "mcq",
+      "text": "Active transport is different from diffusion because active transport:",
+      "options": [
+        "Needs a membrane",
+        "Moves substances from low to high concentration, using energy",
+        "Only moves water",
+        "Happens only in plants"
+      ],
+      "correct": "B",
+      "explanation": "Active transport goes against the concentration gradient (low to high) and needs energy. Diffusion goes high to low with no energy."
+    },
+    {
+      "type": "mcq",
+      "text": "The function of the Golgi apparatus is to:",
+      "options": [
+        "Make proteins",
+        "Package and transport substances",
+        "Store DNA",
+        "Produce energy"
+      ],
+      "correct": "B",
+      "explanation": "The Golgi apparatus packages and transports substances. Ribosomes make proteins; the nucleus stores DNA; mitochondria produce energy."
+    },
+    {
+      "type": "mcq",
+      "text": "A cell with the same water concentration inside and outside is in a ___ solution.",
+      "options": [
+        "Hypotonic",
+        "Hypertonic",
+        "Isotonic",
+        "Concentrated"
+      ],
+      "correct": "C",
+      "explanation": "Isotonic means equal concentration, so no net movement of water. Hypotonic is more dilute outside; hypertonic is more concentrated outside."
+    },
+    {
+      "type": "mcq",
+      "text": "Which structure is present in ALL cells, including bacteria?",
+      "options": [
+        "Nucleus",
+        "Cell membrane",
+        "Chloroplast",
+        "Mitochondrion"
+      ],
+      "correct": "B",
+      "explanation": "Every cell has a cell membrane (also cytoplasm, DNA and ribosomes). Bacteria have no nucleus, chloroplasts or mitochondria."
+    },
+    {
+      "type": "short",
+      "text": "Name two structures found in plant cells but not in animal cells, and give the function of each.",
+      "modelAnswer": "Cell wall — support and shape. Chloroplast — photosynthesis. Large permanent vacuole — stores cell sap and keeps the cell firm (turgid). Any two."
+    },
+    {
+      "type": "short",
+      "text": "Explain why a wilted plant becomes firm again after it is watered.",
+      "modelAnswer": "Water enters the plant cells by osmosis. The vacuole fills, pushes the cytoplasm against the cell wall, and the cells become turgid (firm), so the plant stands up again."
+    },
+    {
+      "type": "short",
+      "text": "A student looks at onion cells and cheek cells under a microscope. Give two differences she would see.",
+      "modelAnswer": "Onion cells have a cell wall and a regular rectangular shape; cheek cells have no cell wall and an irregular shape. Onion cells have a large permanent vacuole; cheek cells do not. (Onion bulb cells have no chloroplasts.)"
+    }
+  ]
+}

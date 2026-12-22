@@ -1,0 +1,2674 @@
+{
+  "version": 2,
+  "source": "MoE 2023 curriculum structure via deep research report 2026-12-21; unit titles only, no textbook questions republished",
+  "totalCourses": 42,
+  "totalUnits": 328,
+  "readyUnits": 2,
+  "readyQuestions": 30,
+  "categories": [
+    "Review",
+    "Exercise",
+    "Exam",
+    "Entrance",
+    "MCQ Practice"
+  ],
+  "entrance": {
+    "note": "Structure only. Per-paper counts/times unverified — not shown as official.",
+    "streams": {
+      "Natural": [
+        "English",
+        "Maths",
+        "Scholastic Aptitude",
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "Social": [
+        "English",
+        "Maths",
+        "Scholastic Aptitude",
+        "Geography",
+        "History",
+        "Economics"
+      ]
+    }
+  },
+  "courses": [
+    {
+      "grade": 9,
+      "subject": "Maths",
+      "slug": "maths",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Further on Sets",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "The Number System",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Solving Equations",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Solving Inequalities",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Introduction to Trigonometry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Regular Polygons",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Congruency and Similarity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Vectors in Two Dimensions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Statistics and Probability",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Physics",
+      "slug": "physics",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Physics and Human Society",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Physical Quantities",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Motion in a Straight Line",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Force, Work, Energy and Power",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Simple Machines",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Mechanical Oscillation and Sound Wave",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Temperature and Thermometry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Chemistry",
+      "slug": "chemistry",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Chemistry and its Importance",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Measurements and Scientific Methods",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Structure of the Atom",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Periodic Classification of Elements",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Chemical Bonding",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Biology",
+      "slug": "biology",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Introduction to Biology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Characteristics and Classification of Organisms",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Cells",
+          "status": "ready",
+          "questions": 15,
+          "category": "Review",
+          "quizId": 1,
+          "path": "data/g9/biology/u03.json"
+        },
+        {
+          "n": 4,
+          "title": "Reproduction",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Human Health, Nutrition and Disease",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Ecology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "English",
+      "slug": "english",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Living in Urban Areas",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Study Skills",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Traffic Accident",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "National Parks",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Horticulture",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Poverty in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Community Services",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Communicable Diseases",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Fairness and Equity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "The Internet",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "IT",
+      "slug": "it",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Organization of Files",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Computer Network",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Application Software",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Image Processing and Multimedia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Information and Computer Security",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Fundamentals of Programming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Economics",
+      "slug": "economics",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Introducing Economics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "The Basic Economic Problems and Economic Systems",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Economic Resources and Markets",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Introduction to Demand and Supply",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Introduction to Production and Cost",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Introduction to Money",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Introduction to Macroeconomics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Basic Entrepreneurship",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Citizenship",
+      "slug": "citizenship",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Ethical Values",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "The Culture of Using Digital Technology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Constitution and Constitutionalism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Understanding Indigenous Knowledge",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Multiculturalism in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "National Unity through Diversity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Problem Solving Skills",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Ethiopia's Foreign Relations in East Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "Geography",
+      "slug": "geography",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Geological History and Topography of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Climate of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Natural Resource Base of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Population and Demographic Characteristics of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Major Economic and Cultural Activities in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Human–Natural Environment Interactions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Contemporary Geographic Issues and Public Concerns in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Geographic Inquiry Skills and Techniques",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "History",
+      "slug": "history",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "The Discipline of History and Human Evolution",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Ancient World Civilizations up to c.500 AD",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Peoples and States in Ethiopia and the Horn to End of 13th C.",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "The Middle Ages and Early Modern World c.500–1750s",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Peoples and States of Africa to 1500",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Africa and the Outside World 1500–1880s",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "States, Principalities and Population Movements in Ethiopia 13th–mid-16th C.",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Political, Social and Economic Processes in Ethiopia Mid-16th–Mid-19th C.",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "The Age of Revolutions 1750s–1815",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "subject": "HPE",
+      "slug": "hpe",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Sport and Society",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Health and Physical Fitness",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Athletics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Football",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Volleyball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Basketball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Handball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Self-defense and Sport Ethics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Maths",
+      "slug": "maths",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Relations and Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Polynomial Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Exponential and Logarithmic Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Trigonometric Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Circles",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Solid Figures",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Coordinate Geometry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Physics",
+      "slug": "physics",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Vector Quantities",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Uniformly Accelerated Motion",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Elasticity and Static Equilibrium of Rigid Bodies",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Static and Current Electricity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Magnetism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Electromagnetic Waves and Geometrical Optics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Chemistry",
+      "slug": "chemistry",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Chemical Reactions and Stoichiometry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Solutions",
+          "status": "ready",
+          "questions": 15,
+          "category": "Exercise",
+          "quizId": 2,
+          "path": "data/g10/chemistry/u02.json"
+        },
+        {
+          "n": 3,
+          "title": "Important Inorganic Compounds",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Energy Changes and Electrochemistry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Metals and Nonmetals",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Hydrocarbons and their Natural Sources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Biology",
+      "slug": "biology",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Sub-fields of Biology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Plants",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Biochemical Molecules",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Cell Reproduction",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Human Biology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Ecological Interactions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "English",
+      "slug": "english",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Population Growth",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Travel Behaviors",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Punctuality",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Tourist Attractions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Honey Processing",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Migration",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Branding Ethiopia and National Identity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "The Healing Power of Plants",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Multilingualism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "Digital vs Satellite Television",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "IT",
+      "slug": "it",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Organization of Files",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Computer Network",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Application Software",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Image Processing and Multimedia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Information and Computer Security",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Fundamentals of Programming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Economics",
+      "slug": "economics",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Theory of Consumer Behaviour",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Theories of Demand and Supply",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Theories of Production and Cost",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Market Structure",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Banking and Finance",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Economic Growth",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "The Ethiopian Economy",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Business Startups and Innovation",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Citizenship",
+      "slug": "citizenship",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Democracy and Democratization",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Citizens in the Digital Technology Age",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Understanding Good Governance",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Peace and Indigenous Conflict Resolution Mechanisms",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Federalism in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Human Rights",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Patriotism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Globalization and Global Issues",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "Geography",
+      "slug": "geography",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Landforms of Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Climate of Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Natural Resource Base of Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Population of Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Major Economic and Cultural Activities of Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Human–Natural Environment Interactions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Geographic Issues and Public Concerns in Africa",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Geospatial Information and Data Processing",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "History",
+      "slug": "history",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Development of Capitalism and Nationalism 1815–1914",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Africa and the Colonial Experience 1880s–1960s",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Developments in Ethiopia Mid-19th C.–1941",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Society and Politics in the Age of World Wars 1914–1945",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Global and Regional Developments since 1945",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Ethiopia: Internal Developments and External Influences 1941–1991",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Africa since 1960",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Post-1991 Developments in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Indigenous Knowledge and Heritages of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "subject": "HPE",
+      "slug": "hpe",
+      "stream": "Common",
+      "units": [
+        {
+          "n": 1,
+          "title": "Sport and Society",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Health and Physical Fitness",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Athletics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Football",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Volleyball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Basketball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Handball",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Self-defence and Sport Ethics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Maths",
+      "slug": "maths",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Relations and Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Rational Expressions and Rational Functions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Matrices",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Determinants and their Properties",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Vectors",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Transformations of the Plane",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Statistics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Probability",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Physics",
+      "slug": "physics",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Physics and Human Society",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Vectors",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Motion in One and Two Dimensions",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Dynamics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Heat Conduction and Calorimetry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Electrostatics and Electric Circuits",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Nuclear Physics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Chemistry",
+      "slug": "chemistry",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Atomic Structure and Periodic Properties",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Chemical Bonding",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Physical States of Matter",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Chemical Kinetics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Chemical Equilibrium",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Some Important Oxygen-containing Organic Compounds",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Biology",
+      "slug": "biology",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Biology and Technology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Animals",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Enzymes",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Genetics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "The Human Body Systems",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Population and Natural Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Agriculture",
+      "slug": "agriculture",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Introduction to Crop Production",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Field Crops Production and Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Industrial Crops Production and Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Introduction to Farm Animals",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Animal Feeds and Feeding Practices",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Animal Genetics and Breeding Practices",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Farm Animal Housing",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Basic Animal Health and Disease Control",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Dairy Cattle Production and Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "Introduction to Natural Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 11,
+          "title": "Management of Natural Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 12,
+          "title": "Concepts of Biodiversity",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 13,
+          "title": "Climate Change Adaptation and Mitigation",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 14,
+          "title": "Mechanized Farming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 15,
+          "title": "Introduction to Human Nutrition",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 16,
+          "title": "Diversified Food Production and Consumption",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Geography",
+      "slug": "geography",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "Formation of the Continents",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Climate Classification and Climate Regions of Our World",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Natural Resources and Conflicts over Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Global Population Dynamics and Challenges",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Geography and Economic Development",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Major Global Environmental Changes",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Geographic Issues and Public Concerns",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Geo-spatial Information and Data Processing",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "History",
+      "slug": "history",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "History, Historiography and Human Evolution",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Major Spots of Ancient World Civilizations up to c.500 AD",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Peoples, States and Historical Processes in Ethiopia and the Horn to End of 13th C.",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "The Middle Ages and Early Modern World c.500–1789",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Peoples and States of Africa to 1500",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Africa and the Outside World 1500–1880s",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "States, Principalities, Population Movements and Interactions in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Political, Social and Economic Processes in Ethiopia Mid-16th–Mid-19th C.",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "The Age of Revolutions 1789–1815",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "Economics",
+      "slug": "economics",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "Theory of Consumer Behavior and Demand",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Market Structure and the Decisions of Firms",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "National Income Accounting",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Consumption, Saving and Investment",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Trade and Finance",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Economic Development",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Main Sectors, Sectoral Policies and Strategies",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "English",
+      "slug": "english",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Environmental Hazards",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Civilization",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Causes of Road Traffic Accidents",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "People and Natural Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Irrigation",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Global Warming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Patriotism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Efficiency of Health Services",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Indigenous Conflict Resolution",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "Artificial Intelligence",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "subject": "IT",
+      "slug": "it",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Information Systems and their Applications",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Emerging Technologies",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Database Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Web Development",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Hardware Troubleshooting and Preventive Maintenance",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Fundamentals of Programming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Maths",
+      "slug": "maths",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Sequences and Series",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Introduction to Calculus",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Statistics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Introduction to Linear Programming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Mathematical Applications in Business",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Physics",
+      "slug": "physics",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Application of Physics in Other Fields",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Two-dimensional Motion",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Fluid Mechanics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Electromagnetism",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Basics of Electronics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Chemistry",
+      "slug": "chemistry",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Acid-Base Equilibria",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Electrochemistry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Industrial Chemistry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Polymers",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Introduction to Environmental Chemistry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Biology",
+      "slug": "biology",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Application of Biology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Microorganisms",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Energy Transformation",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Evolution",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Human Body Systems",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Climate Change",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Agriculture",
+      "slug": "agriculture",
+      "stream": "Natural",
+      "units": [
+        {
+          "n": 1,
+          "title": "Vegetable Crops",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Fruit Crops",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Root and Tuber Crops",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Coffee, Tea and Spices",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Crop/Plant Biotechnology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Beef Cattle",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Sheep and Goat",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Camel",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Poultry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "Fishery",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 11,
+          "title": "Apiculture",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 12,
+          "title": "Nursery and Plantation Technology",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 13,
+          "title": "Basics of Agro-forestry",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 14,
+          "title": "Soil and Water Conservation",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 15,
+          "title": "Gender and Human Nutrition",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 16,
+          "title": "Safe Food Production and Postharvest Handling",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 17,
+          "title": "ICT in Agriculture (full titles “…Production and Management” for 1–4, 6–10)",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Geography",
+      "slug": "geography",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "Major Geological Processes Associated with Plate Tectonics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Climate Change",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Management of Conflict over Resources",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Population Policies, Programs and the Environment",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Challenges of Economic Development",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Solutions to Environmental and Sustainability Problems",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Contemporary Global Geographic Issues and Public Concerns",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Geographical Enquiry and Map Making",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "History",
+      "slug": "history",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "Development of Capitalism and Nationalism 1815–1914",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Africa and the Colonial Experience 1880s–1960s",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Developments in Ethiopia Mid-19th C.–1941",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Society and Politics in the Age of World Wars 1914–1945",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Global and Regional Developments since 1945",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Ethiopia: Internal Developments and External Influences 1941–1991",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Africa since 1960",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Post-1991 Developments in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Indigenous Knowledge Systems and Heritages of Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "Economics",
+      "slug": "economics",
+      "stream": "Social",
+      "units": [
+        {
+          "n": 1,
+          "title": "Fundamental Concepts of Macroeconomics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Aggregate Demand and Aggregate Supply",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Market Failure and Consumer Protection",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Macroeconomic Policy Instruments",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Tax Theory and Practice",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Poverty and Inequality",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "Macroeconomic Reforms in Ethiopia",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Economy, Environment and Climate Change",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "English",
+      "slug": "english",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Sustainable Development",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Time Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Evidence on Traffic Accidents",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Natural Resource Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Mechanized Agriculture",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Green Economies",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 7,
+          "title": "National Pride",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 8,
+          "title": "Telemedicine",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 9,
+          "title": "Conflict Management",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 10,
+          "title": "Robotics",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "subject": "IT",
+      "slug": "it",
+      "stream": "Both",
+      "units": [
+        {
+          "n": 1,
+          "title": "Information Systems and their Applications",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 2,
+          "title": "Emerging Technologies",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 3,
+          "title": "Database Management System",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 4,
+          "title": "Web Authoring",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 5,
+          "title": "Maintenance and Troubleshooting",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        },
+        {
+          "n": 6,
+          "title": "Fundamentals of Programming",
+          "status": "coming",
+          "questions": 0,
+          "category": "Review"
+        }
+      ]
+    }
+  ]
+}
