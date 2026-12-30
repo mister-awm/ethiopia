@@ -1,0 +1,448 @@
+{
+ "title": "Physics and Human Society",
+ "subject": "Physics",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 1",
+ "unitTitle": "Physics and Human Society",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Physics Student Textbook 2023 (ISBN 978-99990-0-034-5), Unit 1 End of Unit Questions (book p. 16), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. What is the importance of learning physics in your opinion?",
+   "modelAnswer": "Physics explains the natural world and is the foundation of technology: transport (automobiles, airplanes, space shuttles), electronics and communication (semiconductors, lasers, GPS, phones), health (CT scan, MRI, PET, ultrasonic imaging, laser surgery), energy, and strategies against climate change. It also trains numeracy, problem-solving and data analysis, and a country's development is linked to its scientists and engineers (book pp. 2-3)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. What did you benefit from knowing physics at this level?",
+   "modelAnswer": "At this level physics gives understanding of how everyday technology works, skill in the scientific method (observation, question, research, hypothesis, experiment, analysis, conclusion), process skills for investigating phenomena, and awareness of physics careers and recent discoveries such as exoplanets, black holes, the Higgs boson, gravitational waves and the James Webb Space Telescope."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. List at least ten technological benefits that physics has contributed for society.",
+   "modelAnswer": "Any ten, e.g.: automobiles; airplanes; space shuttles/satellites; television; computers; telephones and mobile phones; GPS devices; lasers; X-ray and CT imaging; MRI; PET scans; ultrasonic imaging; laser surgery; semiconductors/electronics; radio transmitters; bar code scanners; nuclear reactors and energy technology; quantum cryptography for secure communication."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. What is the benefit of establishing physics communities?",
+   "modelAnswer": "Physics communities are organised groups of persons associated together for scientific purposes at national, continental and worldwide level. Benefits: they promote physics education and research, organise conferences and exchange of scientific information, popularise physics and attract students, support participation in curriculum design, disseminate scientific information, and (like EPSNA) donate materials and scholarships (book pp. 3-4)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. Is there a physics community in your high school? If the answer is yes, what is it helpful for?",
+   "modelAnswer": "Answer for your own school. A school physics club/community is helpful for: doing experiments and projects together, preparing for competitions and exams, inviting speakers, building devices, and developing interest in physics careers. Nationally, the Ethiopian Physical Society (EPS) was established by Ethiopian physics professionals to enhance physics research and education."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. What process skills should you use investigating a phenomenon?",
+   "modelAnswer": "The skills of the scientific method: observing carefully, asking a clear question, researching what is already known, forming a hypothesis, designing and carrying out an experiment, measuring and recording data, analysing the data, and drawing a conclusion based on experimental evidence (book pp. 5-7)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. What are the process skills you are using in your in investigating a phenomenon?",
+   "modelAnswer": "Book slip: 'in your in' is a misprint; the question asks which process skills you yourself use. Model answer: I observe the phenomenon, ask questions, measure quantities with instruments, record data in tables, look for patterns (e.g. a graph), compare with my hypothesis, and conclude from the evidence rather than from opinion."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. What are the career opportunities physics have?",
+   "modelAnswer": "Book slip: grammar - 'physics have' should be 'physics has / physicists have'. Careers named in the book: space and astronomy; healthcare (medical physics, radiology, radiation oncology, nuclear medicine); engineering; energy (renewable and oil/gas); technology (robotics, nanoscience, nanotechnology, computing and IT); geophysics and meteorology; research science (astrophysics, particle physics, biotechnology, atomic and laser physics, climate science); plus education, defence, materials, transport and telecommunications (book pp. 7-10)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. At the forefront in physics research, there are many countries collaborating. Why is that?",
+   "modelAnswer": "Frontier research is very expensive (billions of dollars), needs huge laboratories and instruments, and needs collaboration of scientists from many fields and many countries - for example CERN (Higgs boson, 2012), LIGO (gravitational waves, proved 2016), and the James Webb Space Telescope. No single country or team can easily do it alone (book pp. 12-14)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "According to the book, the Ethiopian Physical Society (EPS) was established to:",
+   "options": [
+    "build nuclear weapons",
+    "enhance physics research and education in Ethiopia",
+    "replace school physics clubs",
+    "sell laboratory equipment"
+   ],
+   "correct": "B",
+   "explanation": "The book (p. 3) says EPS was established by Ethiopian physics professionals to enhance physics research and education and contribute to the country's development."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which one is an objective of EPS listed in the book?",
+   "options": [
+    "To popularize physics so students develop interest in physics",
+    "To fix the price of textbooks",
+    "To employ all physics graduates",
+    "To ban other science societies"
+   ],
+   "correct": "A",
+   "explanation": "EPS objectives (book p. 4) include promoting physics education and research, organising conferences, popularizing physics, participation in curriculum design, and disseminating scientific information."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "EPSNA is best described as:",
+   "options": [
+    "a society promoting physics education and research among Ethiopians in Ethiopia and North America",
+    "a student club in one high school",
+    "a telescope in space",
+    "an African association of physics students only"
+   ],
+   "correct": "A",
+   "explanation": "EPSNA = Ethiopian Physics Society in North America; it promotes and supports education and training of Ethiopian physics professionals, donating materials and scholarships. The student association is 'aaps'."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In the scientific method example in the book, the hypothesis was that:",
+   "options": [
+    "water boils at 100 °C everywhere",
+    "boiling temperature of water differs at different altitudes because atmospheric pressure changes with altitude",
+    "mountain water is purer",
+    "thermometers are unreliable"
+   ],
+   "correct": "B",
+   "explanation": "Observation: water boiled at lower temperature in the mountains. Hypothesis: atmospheric pressure changes with altitude, so boiling temperature differs. The experiment confirmed it."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "From the book's data table, the boiling point of water at an altitude of 1524 m is about:",
+   "options": [
+    "100 °C",
+    "99.5 °C",
+    "98 °C",
+    "95 °C"
+   ],
+   "correct": "D",
+   "explanation": "The table (book p. 6) gives 100 °C at 0 m, 99.5 at 150 m, 99 at 305 m, 98 at 610 m and 95 °C at 1524 m: boiling point falls as altitude rises."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Knowledge that does not come from experience but from reason itself, such as mathematical truths, is called:",
+   "options": [
+    "a posteriori knowledge",
+    "sensory perception",
+    "a priori knowledge",
+    "testimony"
+   ],
+   "correct": "C",
+   "explanation": "The book calls experiential knowledge a posteriori and non-experiential knowledge from reason a priori (e.g. logic and mathematics)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of these is NOT one of the four main ways of acquiring experiential knowledge named in the book?",
+   "options": [
+    "Sensory perception",
+    "Introspection",
+    "Memory",
+    "Dreaming"
+   ],
+   "correct": "D",
+   "explanation": "The four are sensory perception, introspection, memory and testimony (book p. 5)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The mission of physics, as stated in the book, is to:",
+   "options": [
+    "advance science, engineering, and innovation throughout the world for the benefit of all and serving society",
+    "make weapons only",
+    "replace mathematics",
+    "study only the smallest particles"
+   ],
+   "correct": "A",
+   "explanation": "This is the book's exact statement of the mission of physics (p. 10)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair correctly matches a recent discovery with its field?",
+   "options": [
+    "Exoplanets - planets outside our solar system",
+    "Quantum cryptography - sending messages without secrecy",
+    "Black hole - a region from which light easily escapes",
+    "Global warming - a fall in Earth's temperature"
+   ],
+   "correct": "A",
+   "explanation": "An exoplanet is a planet outside our solar system. Quantum cryptography enhances secrecy, nothing (not even light) escapes a black hole, and global warming is an increase in Earth's temperature."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Michel Mayor and Didier Queloz won the Nobel Prize in Physics in 2019 for work on:",
+   "options": [
+    "gravitational waves",
+    "exoplanets",
+    "the Higgs boson",
+    "climate modelling"
+   ],
+   "correct": "B",
+   "explanation": "The book (p. 11) credits Mayor and Queloz with the 2019 Nobel Prize connected with exoplanets; by 1 October 2022 there were 5,197 confirmed exoplanets in 3,833 planetary systems."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The Higgs boson was discovered in 2012 by scientists working at:",
+   "options": [
+    "LIGO",
+    "CERN",
+    "the Ethiopian Science and Art Museum",
+    "a high school laboratory"
+   ],
+   "correct": "B",
+   "explanation": "CERN scientists discovered the Higgs boson on July 4, 2012 (book p. 12); the experiment took about 60 years to prove the particle's existence."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Gravitational waves, predicted by Einstein in 1916, were proved to exist in 2016 by:",
+   "options": [
+    "JWST",
+    "CERN",
+    "LIGO",
+    "EPS"
+   ],
+   "correct": "C",
+   "explanation": "The book states Einstein formulated the theory in 1916 and it was proved right in 2016 by LIGO; gravity waves travel at the speed of light, 3.00 x 10^8 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The James Webb Space Telescope (JWST) is mainly:",
+   "options": [
+    "an optical telescope on a mountain",
+    "an infrared telescope operating at about -223 °C, located 1,500,000 km beyond Earth's orbit",
+    "a radio telescope in Ethiopia",
+    "a satellite for weather forecasting only"
+   ],
+   "correct": "B",
+   "explanation": "The book (p. 13) describes JWST as an infrared telescope 1,500,000 km beyond Earth's orbit around the Sun, operating at (-223 °C), important for infrared detection of galaxies."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which set contains only medical applications of physics named in the book?",
+   "options": [
+    "Computer tomography, MRI, PET, ultrasonic imaging, laser surgery",
+    "Pulleys, levers, bar code scanners, GPS",
+    "Semiconductors, lasers, X-rays, radio transmitters",
+    "Automobiles, airplanes, space shuttles, weapons"
+   ],
+   "correct": "A",
+   "explanation": "The unit summary lists computer tomography, magnetic resonance imaging, positron emission tomography, ultrasonic imaging and laser surgery as medical applications."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The Ethiopian Science and Art Museum, inaugurated on 4 October 2022, is situated in:",
+   "options": [
+    "Bahir Dar",
+    "Addis Ababa",
+    "Adama",
+    "Mekelle"
+   ],
+   "correct": "B",
+   "explanation": "The book (p. 14) says the museum, inaugurated by PM Abiy Ahmed on 4 October 2022, is situated in Addis Ababa and includes a planetarium dome."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The number of significant digits in a quantity m = 7.10 × 10³⁰ kg is",
+   "options": [
+    "3",
+    "2",
+    "32",
+    "33"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Digits in coefficient 7.10 are significant: three.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The dimension of energy is",
+   "options": [
+    "ML²T⁻²",
+    "MLT⁻²",
+    "ML²T⁻³",
+    "MLT⁻³"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Work = force × distance: MLT⁻² × L = ML²T⁻².",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In the following choices, given that the symbols N, m, J, kg, stand for Newton, meter, Joule, and kilogram, respectively, then which one is the correct SI unit of torque?",
+   "options": [
+    "N",
+    "kg m²",
+    "N m = J",
+    "N m ≠ J"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Torque unit is N·m; joule reserved for energy/work by convention, so N·m ≠ J as unit name.",
+   "source": "Temari.et — Grade 12 Physics 2016 E.C. round 1 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-physics-2016-round-1",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which discovery-year pairing is correct according to the book?",
+   "options": [
+    "Higgs boson - 2016; gravitational waves proved - 2012",
+    "Higgs boson - 2012; gravitational waves proved - 2016",
+    "Exoplanet Nobel Prize - 2020; black hole Nobel Prize - 2019",
+    "Climate Nobel Prize (Manabe and Hasselmann) - 2019"
+   ],
+   "correct": "B",
+   "explanation": "Higgs boson: CERN, 2012. Gravitational waves: predicted 1916, proved by LIGO in 2016. Exoplanet Nobel was 2019, black hole Nobel 2020, and Manabe/Hasselmann won in 2021, so the other pairings swap the years."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student notices a pendulum swings slower on a mountain than at sea level, asks why, reads about gravity, predicts the period depends on g, then measures periods at both places. The prediction step is the:",
+   "options": [
+    "observation",
+    "hypothesis",
+    "conclusion",
+    "testimony"
+   ],
+   "correct": "B",
+   "explanation": "In the scientific method order (observation, question, research, hypothesis, experiment, analysis, conclusion), the testable prediction made before measuring is the hypothesis."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Using the book's boiling-point data (100 °C at 0 m; 95 °C at 1524 m), the boiling point falls by approximately:",
+   "options": [
+    "1 °C per 30 m",
+    "1 °C per 300 m",
+    "5 °C per 300 m",
+    "1 °C per 1500 m"
+   ],
+   "correct": "B",
+   "explanation": "Total fall 5 °C over 1524 m is about 1 °C per 305 m, i.e. roughly 1 °C per 300 m of altitude."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about physics communities is correct?",
+   "options": [
+    "They exist only inside one school",
+    "They are organised at national, continental and worldwide levels for scientific purposes",
+    "EPSNA is a telescope project",
+    "'aaps' is only for professors"
+   ],
+   "correct": "B",
+   "explanation": "The book defines physics communities as organised groups associated together for scientific purposes, established at national, continent and worldwide levels; 'aaps' is a student-run association open to all persons committed to physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Quantum cryptography is an application of quantum physics that:",
+   "options": [
+    "makes bank passwords public",
+    "enhances the security of information exchange",
+    "measures boiling points",
+    "predicts the weather"
+   ],
+   "correct": "B",
+   "explanation": "Cryptography sends information in secret; quantum cryptography enhances the security of the information exchange at a higher level (book p. 12)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Syukuro Manabe and Klaus Hasselmann won the Nobel Prize in Physics in 2021 for:",
+   "options": [
+    "discovering the Higgs boson",
+    "modelling Earth's climate and reliably predicting global warming",
+    "detecting gravitational waves",
+    "imaging a black hole"
+   ],
+   "correct": "B",
+   "explanation": "The book credits them with modelling Earth's climate and reliably predicting global warming."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A black hole is best defined, following the book, as:",
+   "options": [
+    "a planet outside our solar system",
+    "a region of space-time where gravity is so strong that nothing, not even light, can escape",
+    "a wave travelling at the speed of light",
+    "a telescope operating at -223 °C"
+   ],
+   "correct": "B",
+   "explanation": "That is the book's definition (p. 11); Penrose, Genzel and Ghez won the 2020 Nobel Prize for black hole work at the centre of the Milky Way."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which career pairing matches the book?",
+   "options": [
+    "Meteorologists - prediction of natural disasters only; geophysicists - daily weather",
+    "Geophysicists - more concerned with prediction of natural disasters; meteorologists - daily weather forecasting and long-term climate effects",
+    "Medical physicists - only surgery",
+    "Astronomers - only building roads"
+   ],
+   "correct": "B",
+   "explanation": "The book (p. 10) says geophysicists are more concerned with prediction of natural disasters, while meteorologists focus on daily weather forecasting and researching long-term effects of climate change."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Why is frontier physics research done by collaborations of many countries?",
+   "options": [
+    "Because physics is easy and cheap",
+    "Because it is very expensive, needs huge laboratories, and needs scientists from many fields",
+    "Because single scientists are not allowed to publish",
+    "Because results are kept secret"
+   ],
+   "correct": "B",
+   "explanation": "Research at the forefront costs billions of dollars, needs huge laboratories, and involves collaboration of scientists from many fields and many countries (book p. 14)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which one is an example of a posteriori (experiential) knowledge in the book's classification?",
+   "options": [
+    "2 + 2 = 4 from logic",
+    "Learning by seeing, hearing and touching (sensory perception)",
+    "A mathematical proof",
+    "A logical truth from reason itself"
+   ],
+   "correct": "B",
+   "explanation": "A posteriori knowledge comes through experience: sensory perception, introspection, memory and testimony. Logic and mathematics are a priori."
+  }
+ ],
+ "id": 31
+}

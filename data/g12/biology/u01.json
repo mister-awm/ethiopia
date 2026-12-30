@@ -1,0 +1,467 @@
+{
+ "title": "Applications of Biology",
+ "subject": "Biology",
+ "grade": "12",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 12 Unit 1",
+ "unitTitle": "Applications of Biology",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 12 Biology Student Textbook 2023 (ISBN 978-99990-0-011-6), Unit 1 review (book p.39), answered by pika; answers the book does not state are flagged inside the model answer. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Define genetic engineering.",
+   "modelAnswer": "Genetic engineering is the process of transferring DNA from one organism into another that results in a genetic modification; the production of a transgenic organism (book p.19). The gene moved is called a transgene; the organism that receives genetic material from a different species is transgenic."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Differentiate between gene cloning and gene therapy.",
+   "modelAnswer": "Gene cloning is making many identical copies of a particular gene in the laboratory: the gene is put into a vector (such as a plasmid) inside bacteria, and as the bacteria multiply the gene is copied with them. Gene therapy is treating a disease by putting a correct, working copy of a gene into a patient's own cells so the cells make the protein the patient is missing. Cloning copies a gene outside the patient; therapy puts a working gene into the patient. Note: the book names gene therapy (p.19) but never defines it; this is the correct standard definition."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List at least three different properties that have been acquired by crop plants via genetic engineering.",
+   "modelAnswer": "Any three (book p.35 gives six): (1) disease resistance, (2) herbicide resistance/tolerance, (3) pesticide resistance, (4) better nutritional value, (5) better shelf life, (6) drought tolerance."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is single-cell protein?",
+   "modelAnswer": "Single-cell protein (SCP) is a protein-rich food or feed material produced by the mass culture of microorganisms grown on waste materials such as molasses from sugar refining, petroleum by-products and agricultural wastes (book p.15). Examples: Pruteen (animal feed from the bacterium Methylophilus methylotrophus), mycoprotein (from the fungus Fusarium venenatum) and Spirulina (a cyanobacterium)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the different communities of anaerobic microbes involved in biogas Production?",
+   "modelAnswer": "Three communities work in stages (book pp.28-29): (1) first community (Eubacteria) converts raw organic waste into organic acids, alcohol, hydrogen and carbon dioxide; (2) second community (Eubacteria) uses the organic acids and alcohol to produce acetate, carbon dioxide and hydrogen; (3) third community (Archaea, called methanogens) produces methane, by reducing CO2 (CO2 + 4H2 -> CH4 + 2H2O) or splitting acetic acid (CH3COOH -> CH4 + CO2). The methane-makers are Archaea, not bacteria."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain some medical applications of DNA technology?",
+   "modelAnswer": "Book pp.20-23: (1) human drugs from transgenic bacteria - insulin for diabetics, growth hormone for pituitary dwarfism, tissue plasminogen activator for heart-attack victims; (2) antibiotics - penicillin from the mould fungus Penicillium (Fleming, 1928) and streptomycin from Streptomyces; (3) vaccines and toxoids by mass fermentation (e.g. against Bordetella pertussis, Salmonella typhi, Vibrio cholerae, Mycobacterium tuberculosis; toxoids of Corynebacterium diphtheriae and Clostridium tetani); (4) biosensors - microbes or their enzymes linked to electrodes to measure glucose, pollutants, pathogens and toxins; (5) forensic DNA analysis of blood, saliva and hair (PCR and gel electrophoresis of VNTR loci) to identify criminals and determine paternity."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Describe how bioremediation is helpful to humans?",
+   "modelAnswer": "Bioremediation is the use of living organisms or their products for the detoxification and degradation of environmental pollutants (book p.27). It cleans up pollution that would poison people: saprophytic microbes degrade pollutants (biodegradation); genetically engineered bacteria break toxic pollutants into harmless compounds; mercury-resistant bacteria turn metallic mercury, which damages the nervous system, into a nontoxic compound; microbial enzymes modify a pollutant's structure (biotransformation) into less toxic products."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain how the practical application of DNA- based biotechnology affect the human lives in many ways.",
+   "modelAnswer": "Six areas (book pp.15-37): (1) Food - single-cell protein, Spirulina, vitamins by fermentation, dairy products, bread, beer and wine. (2) Health - insulin, growth hormone and tissue plasminogen activator from transgenic bacteria; antibiotics; vaccines; biosensors; forensic DNA analysis. (3) Agriculture - livestock breeding, transgenic animals and plants, tissue culture for rapid production of uniform disease-free plants, biopesticides. (4) Environment - composting, wastewater treatment, bioremediation, biogas and biofuels. (5) Industry - commercial enzymes (proteases, lipases, pectinases, amylases) for washing powders, cheese, fruit juice and glucose. (6) Mining - biohydrometallurgy: microbes such as Thiobacillus ferrooxidans extract metals from low-grade ores. Book slip: the question prints 'affect'; the subject 'application' is singular, so 'affects' is correct grammar."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Why has the production of human insulin by recombinant DNA methods had significant medical advantages for diabetics?",
+   "modelAnswer": "Animal insulin from cow and pig pancreas is slightly different from human insulin, so some patients developed allergies or immune reactions, and supply was limited with uneven purity. Recombinant human insulin is identical to human insulin, so it works exactly like the body's own insulin with far fewer allergic reactions; it can be produced in unlimited amounts by fermentation; and it is pure and consistent. Note: the book (p.20) only says insulin is produced by fermentation of transgenic bacteria; the advantages are the correct standard explanation, not stated in the book."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How are the two fusion proteins used to make human insulin?",
+   "modelAnswer": "Insulin has two chains: A chain (21 amino acids) and B chain (30 amino acids), made separately as fusion proteins. The A-chain gene and the B-chain gene are each joined to the gene for the bacterial protein beta-galactosidase and put into E. coli, producing beta-galactosidase-A chain and beta-galactosidase-B chain fusion proteins. The fusion proteins are extracted, the beta-galactosidase part is cut off to free the two chains, and the A and B chains are joined by disulfide bonds to form complete, active human insulin. Note: fusion proteins are not mentioned in the book; this is the correct standard method."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the benefits of biofuels.",
+   "modelAnswer": "Biofuels, chiefly ethanol obtained by fermentation of plant material, reduce a country's dependence on fossil fuels, which is needed for both political and environmental reasons. Crop residues (cellulose and hemicellulose left after harvest) can be used as well as corn and could significantly boost biofuel yields (book p.28)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain how can plant biotechnology be used for enhancing the nutritive qualities of Foods.",
+   "modelAnswer": "Manipulating plant DNA to create transgenic plants can give crops better nutritional value / improved nutritional quality, one of the desirable traits the book lists (p.35): a gene for making, or making more of, a nutrient is put into the crop so the food itself carries the nutrient. Standard example: golden rice, given genes so its grains make beta-carotene, which the body turns into vitamin A, preventing vitamin A deficiency. Note: the book names the trait but gives no method or crop example; golden rice is the correct standard example."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain the strategies adopted for creating transgenic plants with the following traits: (a) Disease resistance (b) Herbicide tolerance (c) Insect resistance.",
+   "modelAnswer": "(a) Disease resistance: introduce a gene that fights the pathogen, e.g. a gene for chitinase (breaks down fungal cell walls), an antimicrobial protein, or a resistance gene that recognises the pathogen and switches on the plant's defences; deliver it usually with the Ti plasmid of Agrobacterium tumefaciens and grow on only the plants that took it up. (The book lists the trait, p.35, but gives no strategy; this is the standard method.) (b) Herbicide tolerance (book pp.32-33): a gene for an enzyme that breaks down glyphosate is inserted into the Ti plasmid of Agrobacterium tumefaciens with an antibiotic-resistance marker; leaf cells are exposed to the bacterium; cells are cultured on antibiotic so only transformed cells grow; they form a callus, sprout shoots and roots, and grow into glyphosate-resistant plants, so herbicide kills only the weeds. (c) Insect resistance (book p.36): the toxin gene from Bacillus thuringiensis (Bt) is introduced into the plant using a bacterial vector; the plant produces the toxin itself and resists insect attack, e.g. maize against corn borer, Bt cotton against boll weevil, so less pesticide is sprayed."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the social and ethical problems associated with plant genetic engineering? How can these be addressed?",
+   "modelAnswer": "Problems: (1) safety - a new protein might cause allergies, and antibiotic-resistance marker genes might spread to gut bacteria; (2) environment - the added gene might spread by pollen to wild relatives or weeds, and insect-resistant crops might harm non-target insects; (3) ownership - patents give seed companies control, so farmers must buy new seed every year; (4) choice and belief - people want to know and choose what they eat, and some object to moving genes between species. Remedies: government regulation and safety testing before release, labelling of GM foods, contained field trials and ecological monitoring, removing antibiotic-resistance markers, and public information. Note: the book lists no social/ethical problems; it only says GMOs are closely monitored by government agencies and need extensive testing (p.35). This is the correct standard answer."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain the social, economical, and environmental implications of genetic engineering techniques.",
+   "modelAnswer": "Social: positive - more and better food, better health (insulin, vaccines, antibiotics), new biotechnology jobs; negative - public worry about GM food safety, control of the technology, and the right to choose. Economic: positive - crops modified to increase yields (p.15), Bt cotton giving significantly more production (p.34), tissue culture producing much food in little area (p.20), biogas much cheaper than LPG (p.29); negative - GM development is expensive, patents concentrate seed ownership, farmers may buy seed yearly. Environmental: positive - prevention and mitigation of contamination (p.15), bioremediation, wastewater treatment, less fossil-fuel dependence; negative - foreign genes can spread to other species, pests can evolve resistance, non-target insects can be harmed (pp.34-35). Book slip: do not use Figure 1.4 (p.14) for this question - it is about sustainable tourism, not genetic engineering."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "According to the book, biotechnology is best defined as:",
+   "options": [
+    "The study of living organisms under the microscope",
+    "The mass culture of microorganisms on waste materials",
+    "The application of technologies that involve the use of living organisms, or products from living organisms, for the development of products that benefit humans",
+    "The transfer of DNA from one organism into another"
+   ],
+   "correct": "C",
+   "explanation": "That is the book's definition (p.15). Transferring DNA defines genetic engineering, and mass culture on waste describes single-cell protein production - both are parts of biotechnology, not the whole."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A gene moved from one species into another is called a:",
+   "options": [
+    "Clone",
+    "Transgene",
+    "Vector",
+    "Plasmid"
+   ],
+   "correct": "B",
+   "explanation": "The moved gene is the transgene; the receiving organism is transgenic. A vector/plasmid is the carrier used to deliver it."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Pruteen, an animal feed, is produced by mass culture of:",
+   "options": [
+    "The cyanobacterium Spirulina",
+    "The fungus Fusarium venenatum",
+    "The mould Penicillium",
+    "The bacterium Methylophilus methylotrophus"
+   ],
+   "correct": "D",
+   "explanation": "Pruteen comes from Methylophilus methylotrophus. Fusarium venenatum makes mycoprotein; Spirulina is eaten as a nutrient source; Penicillium makes penicillin."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Mycoprotein, a possible meat substitute for humans, is made from:",
+   "options": [
+    "Fusarium venenatum",
+    "Saccharomyces cerevisiae",
+    "Streptomyces",
+    "Agrobacterium tumefaciens"
+   ],
+   "correct": "A",
+   "explanation": "The filamentous fungus Fusarium venenatum gives mycoprotein its meat-like texture (book p.15)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Penicillin was discovered by Sir Alexander Fleming in 1928 and is produced by:",
+   "options": [
+    "The mould fungus Penicillium",
+    "Transgenic E. coli",
+    "The yeast Saccharomyces cerevisiae",
+    "A bacterium, Streptomyces"
+   ],
+   "correct": "A",
+   "explanation": "Penicillin comes from the fungus Penicillium, not a bacterium. Streptomyces produces streptomycin."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Tissue plasminogen activator, produced by transgenic bacteria, is used for:",
+   "options": [
+    "Diabetics",
+    "Heart-attack victims",
+    "People with pituitary dwarfism",
+    "Lowering blood glucose in biosensors"
+   ],
+   "correct": "B",
+   "explanation": "Insulin is for diabetics and growth hormone for pituitary dwarfism; tissue plasminogen activator dissolves clots in heart-attack victims (book p.20)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In forensic DNA analysis, the book states the chance that two random people share the same DNA pattern is about:",
+   "options": [
+    "1 in 10 billion",
+    "1 in 1,000",
+    "1 in 100",
+    "1 in 1 million"
+   ],
+   "correct": "A",
+   "explanation": "PCR and gel electrophoresis of VNTR loci give a pattern so individual that the match chance is about 1 in 10 billion (book p.24)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Biosensors work by linking living microorganisms or their enzymes with:",
+   "options": [
+    "Plasmids",
+    "Fermenters",
+    "Ti plasmids",
+    "Electrodes"
+   ],
+   "correct": "D",
+   "explanation": "The electrode converts the biological reaction into an electrical current, used to measure glucose, pollutants, pathogens and toxins."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The Ti plasmid used to insert genes into plant cells comes from:",
+   "options": [
+    "Thiobacillus ferrooxidans",
+    "Escherichia coli",
+    "Bacillus thuringiensis",
+    "Agrobacterium tumefaciens"
+   ],
+   "correct": "D",
+   "explanation": "Agrobacterium tumefaciens delivers the gene into leaf cells via its Ti plasmid (book pp.32-33). Bt provides the insect-toxin gene; Thiobacillus is used in biomining."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bt cotton is protected against the boll weevil because the plant:",
+   "options": [
+    "Makes its own antibiotic",
+    "Has thicker cell walls",
+    "Produces a toxin from Bacillus thuringiensis itself",
+    "Breaks down glyphosate"
+   ],
+   "correct": "C",
+   "explanation": "The Bt toxin gene is introduced into the plant, so the plant produces the toxin and only insects that eat the crop are affected (book pp.34-36). Breaking down glyphosate is herbicide tolerance."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In the glyphosate-resistance method, transformed leaf cells are selected by culturing them on a plate containing:",
+   "options": [
+    "Glyphosate only",
+    "Beta-galactosidase",
+    "Agar with insulin",
+    "Antibiotic"
+   ],
+   "correct": "D",
+   "explanation": "The Ti plasmid carries an antibiotic-resistance marker gene, so only cells that took up the plasmid grow on the antibiotic plate (book pp.32-33)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Biohydrometallurgy uses microbes such as Thiobacillus ferrooxidans to:",
+   "options": [
+    "Produce ethanol from crop residues",
+    "Extract metals from low-grade ores",
+    "Make washing-powder enzymes",
+    "Clean up oil spills"
+   ],
+   "correct": "B",
+   "explanation": "Biomining microbes extract copper, iron, zinc, lead and uranium from low-grade ores. Ethanol is a biofuel; enzymes are industrial biotechnology."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Tissue culture is valuable in agriculture mainly because it produces:",
+   "options": [
+    "Transgenic animals",
+    "Methane from manure",
+    "Single-cell protein from waste",
+    "Many uniform, disease-free plants rapidly in a small area"
+   ],
+   "correct": "D",
+   "explanation": "Tissue culture gives large numbers of identical, disease-free plants (palm, orchid, banana, carrot) in little space (book p.20)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which enzyme group is used in biological washing powders to digest protein stains at lower temperatures?",
+   "options": [
+    "Lipases",
+    "Amylases",
+    "Proteases",
+    "Pectinases"
+   ],
+   "correct": "C",
+   "explanation": "Proteases digest proteins. Amylases act on starch, lipases on fats, pectinases are used in fruit juice."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Wastewater treatment by microbes helps humans mainly by:",
+   "options": [
+    "Increasing BOD",
+    "Producing single-cell protein",
+    "Reducing BOD and waterborne diseases such as cholera",
+    "Fixing nitrogen in soil"
+   ],
+   "correct": "C",
+   "explanation": "Microbes break down organic waste, lowering the biochemical oxygen demand (BOD) and reducing waterborne disease."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "One of the following renowned Ethiopian biologists has developed a vaccine for the rinderpest disease.",
+   "options": [
+    "Professor Sebsebe Demissew",
+    "Professor Yalemtshay Mekonnen",
+    "Professor Beyene Petros",
+    "Professor Tilahun Yilma"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Tilahun Yilma developed a recombinant vaccine against rinderpest.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 1 Applications of Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following renowned Ethiopian biologists is known for developing and growing locally adapted native seeds without the use of commercial fertilizers or chemicals?",
+   "options": [
+    "Professor Tilahun Yilma",
+    "Professor Gebisa Ejeta",
+    "Professor Sebebe Demissew",
+    "Dr. Melaku Worede"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Melaku Worede conserved and multiplied locally adapted native seed landraces through Ethiopia's gene bank.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 1 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-biology-2018-version-1",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 1 Applications of Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A farmer sprays glyphosate on a field of transgenic maize and only the weeds die. The maize survives because it carries a gene for an enzyme that:",
+   "options": [
+    "Breaks down glyphosate",
+    "Produces a Bt toxin",
+    "Fixes nitrogen",
+    "Makes beta-carotene"
+   ],
+   "correct": "A",
+   "explanation": "Herbicide-tolerant crops carry a gene whose enzyme breaks down glyphosate. Bt toxin gives insect resistance; beta-carotene is golden rice nutrition."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which of the following is NOT a medical application of DNA technology listed in the book?",
+   "options": [
+    "Human insulin from transgenic bacteria",
+    "Toxoids from Clostridium tetani toxin",
+    "Cloning a sheep from an udder cell",
+    "Biosensors to detect aflatoxin in food"
+   ],
+   "correct": "C",
+   "explanation": "Insulin, toxoids and biosensors are medical applications (pp.20-23). Sheep cloning is animal cloning, not a medical application."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A diabetic who was allergic to pig insulin is switched to recombinant insulin and the allergy disappears. The best explanation is that recombinant insulin:",
+   "options": [
+    "Is given in smaller doses",
+    "Is identical in structure to human insulin",
+    "Is made by the patient's own pancreas",
+    "Contains no protein"
+   ],
+   "correct": "B",
+   "explanation": "The human insulin gene in bacteria produces insulin identical to human insulin, so the immune system does not react to it as foreign."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Mercury-resistant bacteria are released into mercury-contaminated soil and the mercury becomes harmless. This is an example of:",
+   "options": [
+    "Biogas production",
+    "Bioremediation",
+    "Single-cell protein production",
+    "Biohydrometallurgy"
+   ],
+   "correct": "B",
+   "explanation": "Using living organisms to detoxify pollutants is bioremediation (book p.27). Biohydrometallurgy extracts metals from ores."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In biogas production, methane is finally produced by:",
+   "options": [
+    "Eubacteria making organic acids",
+    "Eubacteria making acetate",
+    "Fungi fermenting cellulose",
+    "Methanogens, which are Archaea"
+   ],
+   "correct": "D",
+   "explanation": "The third community, methanogens (Archaea), makes methane from CO2 + H2 or from acetic acid. The first two communities are Eubacteria and only prepare the substrates."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing of product and producing organism is correct?",
+   "options": [
+    "Pruteen - Spirulina",
+    "Streptomycin - Penicillium",
+    "Mycoprotein - Fusarium venenatum",
+    "Penicillin - Streptomyces"
+   ],
+   "correct": "C",
+   "explanation": "Mycoprotein comes from Fusarium venenatum. Penicillin is from Penicillium, streptomycin from Streptomyces, Pruteen from Methylophilus methylotrophus."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student says: 'Single-cell protein is a protein extracted from inside one cell.' The statement is wrong because SCP is:",
+   "options": [
+    "The whole mass-cultured microbes used as food or feed",
+    "An enzyme used in washing powder",
+    "A hormone produced by transgenic bacteria",
+    "A protein made only by plants"
+   ],
+   "correct": "A",
+   "explanation": "The 'single cell' is the microbe itself; the protein-rich microbial cells, grown in bulk on waste, are the food/feed."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Golden rice was engineered to prevent vitamin A deficiency. The added genes enable the grain to make:",
+   "options": [
+    "Glyphosate-breaking enzyme",
+    "Beta-carotene",
+    "Bt toxin",
+    "Insulin"
+   ],
+   "correct": "B",
+   "explanation": "Beta-carotene is converted by the body to vitamin A. The other options belong to medicine, herbicide tolerance and insect resistance."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which sequence correctly orders the book's five steps for making a glyphosate-resistant plant?",
+   "options": [
+    "Cut leaf -> expose to bacteria carrying the gene -> antibiotic plate -> callus sprouts shoots and roots -> transfer to soil",
+    "Antibiotic plate -> cut leaf -> expose to bacteria -> callus -> soil",
+    "Expose to bacteria -> transfer to soil -> antibiotic plate -> cut leaf -> callus",
+    "Callus -> cut leaf -> soil -> antibiotic plate -> expose to bacteria"
+   ],
+   "correct": "A",
+   "explanation": "Fig. 1.15 (pp.32-33): cut leaf, expose to Agrobacterium carrying the gene, select on antibiotic, callus sprouts shoots and roots, transfer whole plant to soil."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The main environmental risk of insect-resistant transgenic crops named in the book is:",
+   "options": [
+    "Evolution of resistance by insect pests and harm to non-target insects",
+    "They use more herbicide",
+    "They produce methane",
+    "They lower the nutritional value of food"
+   ],
+   "correct": "A",
+   "explanation": "Book p.34 lists evolution of pest resistance, damage to other insect species, and gene transfer to other plants as ecological risks."
+  }
+ ],
+ "id": 33
+}

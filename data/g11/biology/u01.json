@@ -1,0 +1,629 @@
+{
+ "title": "Biology and Technology",
+ "subject": "Biology",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 1",
+ "unitTitle": "Biology and Technology",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Biology Student Textbook 2023, Unit 1 review (book pp. 17-19), answered by pika. Part I true/false items converted to MCQ (True/False with two extra options). MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Humans started house building from swallows.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. The book says swallow nests inspired house-building design. It is not false, partly true or unstated. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Blending of biology and technology make biotechnology.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. The blend of biology and technology forms biotechnology. The other choices deny or weaken the book's definition. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: The East Gate Center building in Harare is designed by imitating termites mound.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. The book gives the East Gate Center in Harare as a building imitating termite-mound architecture, with chimneys keeping temperature and humidity constant. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Nature is a reliable source of knowledgeable ideas.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. The book states nature inspires scientists and engineers and is a reliable source of knowledge, ideas and concepts. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Modern technological instruments have learnt from nature by imitation.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. Many technologies imitate birds, bats, termites, spiders, bees, ants and parts of the human body. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Animals are sentient creatures with the capacity to feel pain.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. The book describes animals as sentient, with a nervous system, painful feelings and emotional stress. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Care for plants is unethical treatment of plant species.",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "B",
+   "explanation": "False. Care for plants is ethical treatment; unethical treatment includes unplanned cutting, burning forests and consuming all seeds without conservation. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "True or false: Replacing experimental animals with the use of biosynthetic tissues is an ethical treatment of research animals",
+   "options": [
+    "True",
+    "False",
+    "Partly true",
+    "Not stated in the book"
+   ],
+   "correct": "A",
+   "explanation": "True. This is Replacement, one of the three Rs, using alternatives such as cell cultures, biosynthesis and computer models instead of whole animals. (Book Part I true/false item, converted to MCQ.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Biotechnology is a technology that utilizes ____ to develop different products.",
+   "options": [
+    "Biotech",
+    "Biological systems",
+    "A and B",
+    "All"
+   ],
+   "correct": "B",
+   "explanation": "Biotechnology utilizes biological systems (organisms, cells or their parts) to develop products. 'Biotech' is only a short name for biotechnology itself, so A, and therefore C and D, are wrong. Book slip: options C and D overlap and are poorly set; answer B in the exam."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The system of manufacturing biological elements is ______.",
+   "options": [
+    "Synthetic biology",
+    "Plant biology",
+    "Environmental biology",
+    "Animal biology"
+   ],
+   "correct": "A",
+   "explanation": "Synthetic biology designs and manufactures biological elements and systems. Plant, environmental and animal biology study organisms or environments; they are not the manufacturing system named."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The device used to collect geographical data or information is _____.",
+   "options": [
+    "CIT scans",
+    "GPS",
+    "Microscope",
+    "X-ray"
+   ],
+   "correct": "B",
+   "explanation": "GPS collects geographical/biogeographical information for mapping landscapes, plants, animals and human movements. CT/CIT scans and X-rays image the body; a microscope magnifies small objects. Book slip: the book expands GPS as 'Geographical Position System'; the correct name is Global Positioning System."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The sum of techniques, skills and processes used in the production or delivery of services is",
+   "options": [
+    "Biology",
+    "Biochemistry",
+    "Technology",
+    "Genetic engineering"
+   ],
+   "correct": "C",
+   "explanation": "That is the book's definition of technology. Biology and biochemistry are sciences, and genetic engineering is only one application of technology."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The influences of biological and technological products against on society and nature are",
+   "options": [
+    "Benefits of biology and technology",
+    "The advantages of biology and technology",
+    "Development of biology and technology",
+    "Impacts of biology and technology"
+   ],
+   "correct": "D",
+   "explanation": "Influences, positive or negative, on society and nature are called impacts. Benefits/advantages name only the positive side, and development is the process, not the influence. Book slip: 'against on' is garbled wording; the intended meaning is influences on society and nature."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "An instrument used to measure human body temperature is ______.",
+   "options": [
+    "Microscope",
+    "Thermometer",
+    "Barometer",
+    "CT scan"
+   ],
+   "correct": "B",
+   "explanation": "A thermometer (for example a digital thermometer) measures body temperature. A microscope magnifies, a barometer measures air pressure and a CT scan images inside the body."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What are industrial wastes?",
+   "options": [
+    "Effluents",
+    "House wastes",
+    "Air pollution",
+    "Vehicle wastes"
+   ],
+   "correct": "A",
+   "explanation": "Industrial wastes discharged into water/environment are effluents; the book says industrial emissions and effluents pollute air and drinking water. House and vehicle wastes are not industrial, and air pollution is an effect, not the waste itself."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Soil fertilizers can cause __________.",
+   "options": [
+    "Toxicity",
+    "Biohazards",
+    "A and B",
+    "All"
+   ],
+   "correct": "C",
+   "explanation": "The book states biochemical agents, pesticides and fertilizers cause toxicity and biohazards, so both A and B. Book slip: option D 'All' overlaps with C and makes the item ambiguous; the intended answer is C, A and B."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Designing technologies from the nature is through",
+   "options": [
+    "Sketching",
+    "Imitation",
+    "Drawing",
+    "Photographing"
+   ],
+   "correct": "B",
+   "explanation": "Technologies are designed from nature through imitation of natural structures and mechanisms. Sketching, drawing and photographing may record a design but are not the learning-from-nature process."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Plants have",
+   "options": [
+    "Centralized function systems",
+    "Brain led functional systems",
+    "Decentralized function systems",
+    "All system units are not functioning"
+   ],
+   "correct": "C",
+   "explanation": "Trees/plants function in decentralized forms without a centralized brain-like unit. So A and B are the opposite, and D is false because their systems do function."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain what and how humans learn from nature.",
+   "modelAnswer": "Humans learn technologies from nature by imitating the structures, shapes, materials and functional mechanisms of organisms, which are well adapted to survive in their environment. Scientists and engineers study nature, sketch biological structures and design functional mechanisms from them at large and very small scales. Examples from the book: swallow nests inspired house building; spider webs inspired weaving; termite mounds inspired buildings such as the East Gate Center in Harare with constant temperature and humidity; birds and bats inspired aircraft wings and flight; the human eye inspired the camera; mosquito proboscis inspired the injection needle; spider silk inspired bulletproof vests; elephant trunk inspired the robotic arm; kingfisher beak inspired the bullet-train nose."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Describe the importance of biological systems to design technologies.",
+   "modelAnswer": "Biological systems give information, materials and working models that engineers copy to solve human problems. Biology is a source of materials and ideas for imitating, designing, adapting and developing modern technologies: medicinal-plant substances are copied to make artificial medicines; genes are imitated in gene engineering and biosynthetic materials to repair tissues; termite-mound architecture guides building design; and the kingfisher's beak guides bullet-train design. In short, understanding biological systems helps derive technological systems, working mechanisms and related products."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the ethical issues of biology?",
+   "modelAnswer": "Ethical issues in biology concern the rightness or wrongness of using biological discoveries, information, products and devices, especially where they affect human health, lifestyles, livelihoods, rights and other life forms. They include unethical, immoral, illegal, unequal and unjust acts and disrespect for the values and rights of others; commercialization and commodification of human organs; assisted reproduction techniques; manipulation of basic biological organ systems; selecting child sex; and unethical treatment of plants and animals during studies. For research animals the book gives the three Rs: Reduction (use fewer animals), Refinement (less invasive techniques, better care and living conditions) and Replacement (cell cultures, biosynthesis and computer models instead of whole animals)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair correctly matches a technology with the natural structure it imitates?",
+   "options": [
+    "Injection needle - mosquito proboscis",
+    "Camera - spider web",
+    "Bulletproof vest - elephant trunk",
+    "Robotic arm - kingfisher beak"
+   ],
+   "correct": "A",
+   "explanation": "The book copies the injection needle from the mosquito proboscis. Camera imitates the human eye, bulletproof vest imitates spider silk, and robotic arm imitates the elephant trunk."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The nose of a bullet train was designed by imitating:",
+   "options": [
+    "The mound of termites",
+    "The beak of a kingfisher diving into water",
+    "The nest of a swallow",
+    "The web of a spider"
+   ],
+   "correct": "B",
+   "explanation": "Engineers imitated the kingfisher's beak shape for bullet-train noses. Termites inspired buildings, swallows house building and spiders weaving."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following is a use of technology in biology rather than a benefit of biology to technology?",
+   "options": [
+    "Copying spider silk for bulletproof vests",
+    "Using a microscope to magnify cells",
+    "Imitating termite mounds in buildings",
+    "Copying medicinal-plant substances to make medicines"
+   ],
+   "correct": "B",
+   "explanation": "A microscope is a technological tool applied in biological study. The other three are biology giving models/materials to technology."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bioinformatics is best described as:",
+   "options": [
+    "Using computers to collect, store, analyse and disseminate biological data such as DNA sequences",
+    "Making medicines from plants",
+    "Collecting geographical data by satellite",
+    "Imaging cancer areas with radioactive tracers"
+   ],
+   "correct": "A",
+   "explanation": "That is the book's definition of bioinformatics. Satellite geographical data is GPS, and radioactive-tracer imaging is PET scan."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A pregnancy urine test works by detecting:",
+   "options": [
+    "Blood sugar level",
+    "The hormone human chorionic gonadotropin (HCG)",
+    "HIV infection",
+    "Body fat percentage"
+   ],
+   "correct": "B",
+   "explanation": "The test detects HCG produced in the placenta after fertilization; two lines confirm pregnancy. Blood sugar is the diabetic test and HIV has its own test."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which device uses a radioactive tracer to check areas with cancer in the body?",
+   "options": [
+    "CT scan",
+    "GPS",
+    "PET scan",
+    "Digital thermometer"
+   ],
+   "correct": "C",
+   "explanation": "PET scan uses a dye with radioactive tracers and measures metabolic changes. CT uses many X-ray pictures; GPS collects geographical data; thermometer measures temperature."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which is a negative impact of technology on the natural world?",
+   "options": [
+    "Ensuring food security",
+    "Creating antibiotics",
+    "Industrial effluents polluting drinking water",
+    "Improved health and longevity"
+   ],
+   "correct": "C",
+   "explanation": "Industrial emissions and effluents pollute air and water, a negative impact. Food security, antibiotics and longevity are positive impacts of biology."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Practising a predetermined limit to have only boys (XY) and avoid girls (XX) is given in the book as:",
+   "options": [
+    "A benefit of biology to technology",
+    "An impact/ethical problem affecting society",
+    "A use of GPS in biology",
+    "An example of refinement"
+   ],
+   "correct": "B",
+   "explanation": "Sex selection is listed among impacts and ethical concerns because it affects society and can lead to loss of females. It is not a benefit, GPS use or refinement."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which action is unethical treatment of plants?",
+   "options": [
+    "Planting trees",
+    "Caring for plant species",
+    "Unplanned cutting of trees (deforestation)",
+    "Conserving seeds for the future"
+   ],
+   "correct": "C",
+   "explanation": "Unplanned cutting/deforestation, burning forests and consuming all seeds without conservation are unethical. Planting, caring and conserving are ethical."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In the three Rs, Refinement means:",
+   "options": [
+    "Using fewer animals in experiments",
+    "Replacing animals with computer models",
+    "Reducing suffering by less invasive techniques, better medical care and better living conditions",
+    "Repeating the experiment many times"
+   ],
+   "correct": "C",
+   "explanation": "Refinement cleans up experiments to reduce suffering. Using fewer animals is Reduction; alternatives instead of animals is Replacement."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A researcher replaces whole-animal tests with cell cultures. This is an example of:",
+   "options": [
+    "Reduction",
+    "Refinement",
+    "Replacement",
+    "Imitation"
+   ],
+   "correct": "C",
+   "explanation": "Substituting cell cultures, biosynthesis or computer models for whole animals is Replacement. Reduction is fewer animals; Refinement is less suffering."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Yeasts used to produce bread and beer are an example of:",
+   "options": [
+    "Biotechnology using biological systems to make products",
+    "Synthetic biology manufacturing elements only",
+    "A negative impact of technology",
+    "Ethical treatment of animals"
+   ],
+   "correct": "A",
+   "explanation": "The book uses yeast in bread and beer as biotechnology: using organisms/biological systems to develop useful products."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which study uses physical devices to gather biological information at molecular, organism and population scales?",
+   "options": [
+    "Biochemical studies",
+    "Biophysical studies",
+    "Biogeographical studies",
+    "Environmental studies"
+   ],
+   "correct": "B",
+   "explanation": "Biophysical studies use physical devices across scales of organisation. Biochemical studies investigate carbohydrates, proteins, lipids and nucleic acids; biogeography studies species distribution."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Ceramics in the book are an imitation of:",
+   "options": [
+    "The sharp teeth of animals",
+    "The crack-resistant exoskeleton of shellfish",
+    "The movement of kangaroos",
+    "Biological neurons"
+   ],
+   "correct": "B",
+   "explanation": "Ceramics imitate crack-resistant shellfish exoskeleton. Sharp teeth inspired cutting saws, kangaroo movement bio-robots and neurons sensors."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which statement best shows biology and technology depend on each other?",
+   "options": [
+    "Biology needs technological devices for study, and technology copies biological information and structures from nature",
+    "Biology and technology have no relationship",
+    "Technology replaced biology completely",
+    "Biology is only about plants and technology only about machines"
+   ],
+   "correct": "A",
+   "explanation": "The book stresses mutual dependence: biology uses devices, technology identifies and imitates biological information from nature; blended, they form biotechnology."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following sentences explains the traditional use of biotechnology? Production of",
+   "options": [
+    "insulin using transgenic bacteria",
+    "dairy products at household level",
+    "myco-proteins under a laboratory",
+    "vinegar using industrial fermenter"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Household dairy production (yoghurt/cheese by fermentation) is traditional biotechnology; transgenic insulin is modern.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 1 Biology and Technology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Industries in the medicine sector use glucose oxidase in clinistix strips for",
+   "options": [
+    "restoring blood supply to area of heart muscle.",
+    "detecting toxic metabolites in the blood.",
+    "easy diagnosis of diabetes by examining a urine sample.",
+    "reducing the viscosity of mucus."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Glucose oxidase strips detect glucose in urine, used in diabetes diagnosis.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 1 Biology and Technology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An engineer designs a building with chimneys that keep indoor temperature and humidity nearly constant without air conditioning. The design most directly imitates:",
+   "options": [
+    "Spider webs",
+    "Termite mounds",
+    "Swallow nests",
+    "Elephant trunks"
+   ],
+   "correct": "B",
+   "explanation": "Termite mounds have chimneys with constant temperature and humidity, copied in buildings such as the East Gate Center. The other structures inspired weaving, house building and robotic arms."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A hospital wants to (i) measure a patient's temperature, (ii) image internal organs with many X-ray pictures, and (iii) map the movement of animals in a reserve. The correct device order is:",
+   "options": [
+    "Thermometer, CT scan, GPS",
+    "GPS, thermometer, CT scan",
+    "CT scan, GPS, thermometer",
+    "Thermometer, GPS, CT scan"
+   ],
+   "correct": "A",
+   "explanation": "Thermometer measures temperature, CT scan takes many X-ray pictures to detect disease, and GPS collects geographical data on animal movements."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which sequence correctly moves from a benefit of biology to technology to a use of technology in biology?",
+   "options": [
+    "Medicinal plants copied for artificial medicines -> microscope used to study cells",
+    "Microscope used to study cells -> medicinal plants copied for artificial medicines",
+    "GPS mapping -> bullet train nose design",
+    "CT scan -> spider-silk vest"
+   ],
+   "correct": "A",
+   "explanation": "Copying plant substances is biology helping technology; using a microscope is technology applied in biology. The other options reverse or mix the categories."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A drug company tests a new medicine first on biosynthetic tissues and computer models, then uses very few animals with painless procedures and good housing. Which three-R principles are applied, in order?",
+   "options": [
+    "Reduction, Replacement, Refinement",
+    "Replacement, Reduction and Refinement",
+    "Refinement, Replacement, Reduction",
+    "Only Reduction"
+   ],
+   "correct": "B",
+   "explanation": "Biosynthetic tissues/computer models = Replacement; very few animals = Reduction; painless procedures and good housing = Refinement."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which of the following is NOT listed as an ethical issue in biology?",
+   "options": [
+    "Commercialization of human organs",
+    "Assisted reproduction techniques",
+    "Manipulation of basic biological organ systems",
+    "Using a thermometer to measure body temperature"
+   ],
+   "correct": "D",
+   "explanation": "Organ commercialization, assisted reproduction and manipulating organ systems raise right/wrong questions. Measuring temperature with a thermometer is a normal technological use, not an ethical issue."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If fertilizers and pesticides from farms repeatedly enter a river and harm aquatic organisms, the book would classify this mainly as:",
+   "options": [
+    "Toxicity and biohazards from biochemical agents",
+    "A benefit of biology to technology",
+    "Replacement in animal research",
+    "Learning from nature by imitation"
+   ],
+   "correct": "A",
+   "explanation": "The book states biochemical agents, pesticides and fertilizers cause toxicity and biohazards. It is a negative impact, not a benefit, replacement or imitation."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student says: 'Plants must have a brain because they respond in an organised way.' Based on the unit, the best correction is:",
+   "options": [
+    "Correct, plants have centralized brain-led systems",
+    "Wrong: plants function in decentralized forms without a centralized brain-like unit",
+    "Correct, because plants are sentient like animals",
+    "Wrong: plant systems do not function at all"
+   ],
+   "correct": "B",
+   "explanation": "The book says trees/plants properly function in decentralized forms without any centralized order-providing unit (brain)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pair is correctly matched?",
+   "options": [
+    "Sensors of electrical devices - biological neurons",
+    "Cutting saw - mosquito proboscis",
+    "Bio-robots movement - elephant trunk",
+    "Weaving technology - termite mound"
+   ],
+   "correct": "A",
+   "explanation": "Sensors imitate biological neurons. Cutting saw imitates sharp animal teeth, bio-robot movement kangaroo movement, and weaving spider webs."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A conservation team uses satellite data to map plant and animal distribution across landscapes over time. This combines which two areas from the unit?",
+   "options": [
+    "GPS/biogeographical information and environmental study",
+    "PET scan and bioinformatics only",
+    "Synthetic biology and refinement",
+    "Thermometer use and ethical treatment of plants"
+   ],
+   "correct": "A",
+   "explanation": "GPS collects biogeographical data on landscape, plants and animals; distribution across ecosystems is biogeographical/environmental study. The others do not map distribution."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which conclusion is best supported by the whole unit?",
+   "options": [
+    "Biology and technology are separate and should not mix",
+    "Blending biology and technology forms biotechnology, which can solve human problems but must be judged for impacts and ethics",
+    "Nature has nothing useful for engineers",
+    "Ethical issues apply only to plants, not animals or humans"
+   ],
+   "correct": "B",
+   "explanation": "The unit's main line: biology and technology blend into biotechnology, with positive and negative impacts and ethical issues for humans, plants and animals."
+  }
+ ],
+ "id": 26
+}

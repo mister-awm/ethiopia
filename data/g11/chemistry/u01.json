@@ -1,0 +1,745 @@
+{
+ "title": "Atomic Structure and Periodic Properties of the Elements",
+ "subject": "Chemistry",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 1",
+ "unitTitle": "Atomic Structure and Periodic Properties of the Elements",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Chemistry Student Textbook 2023, Unit 1 review (book pp. 63-65), answered by pika. Part II fill-in-the-blank questions (11-17) are presented as short-answer questions. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following scientists did not contribute to determining the structure of the atom?",
+   "options": [
+    "Thomson",
+    "Rutherford",
+    "Becquerel",
+    "Dalton"
+   ],
+   "correct": "D",
+   "explanation": "Dalton proposed an atomic theory of indivisible atoms but did not experimentally determine the internal structure of the atom. Thomson discovered the electron, Rutherford established the nucleus, and Becquerel discovered radioactivity, which helped reveal atomic structure."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What is the frequency in Hz of the gamma radiation from a radioactive cobalt-60 source if its wave length is 1.0 x 10^-9 nm?",
+   "options": [
+    "3.3 x 10^-27 Hz",
+    "3.3 x 10^-8 Hz",
+    "3.0 x 10^18 Hz",
+    "3.0 x 10^-26 Hz"
+   ],
+   "correct": "C",
+   "explanation": "Book slip: as printed, 1.0 x 10^-9 nm = 1.0 x 10^-18 m, so f = c/lambda = 3.0 x 10^8 / 1.0 x 10^-18 = 3.0 x 10^26 Hz, which is not among the options. Option C (3.0 x 10^18 Hz) would be correct for lambda = 1.0 x 10^-10 m = 0.10 nm, so C is the intended answer; the wavelength/unit in the question is misprinted. The other options come from inverting or mishandling powers of ten."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What is the energy of the electronic transition associated with the sodium-D line having a wavelength of 589 nm?",
+   "options": [
+    "6.63 x 10^-34 J",
+    "1.13 x 10^-27 J",
+    "3.38 x 10^-19 J",
+    "5.82 x 10^2 J"
+   ],
+   "correct": "C",
+   "explanation": "E = hc/lambda = (6.63 x 10^-34 x 3.00 x 10^8) / (589 x 10^-9) = 3.38 x 10^-19 J. Option A is Planck's constant itself, not an energy here; B and D come from wrong powers of ten / not converting nm to m."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Among the following, which colour corresponds to light of the highest frequency?",
+   "options": [
+    "Green",
+    "Red",
+    "Yellow",
+    "Blue"
+   ],
+   "correct": "D",
+   "explanation": "Frequency increases red < yellow < green < blue (wavelength decreases in that order), so blue has the highest frequency of the four."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following orbital designations does not exist?",
+   "options": [
+    "1s",
+    "2d",
+    "3p",
+    "4f"
+   ],
+   "correct": "B",
+   "explanation": "For n = 2, l can only be 0 or 1 (s or p), so 2d does not exist. 1s (l=0), 3p (l=1, n=3) and 4f (l=3, n=4) are all allowed."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following sets of quantum numbers are not allowed in the hydrogen atom?",
+   "options": [
+    "n = 3, l = 2, ml = 2",
+    "n = 1, l = 0, ml = 0",
+    "n = 4, l = 3, ml = 4",
+    "n = 2, l = 1, ml = -1"
+   ],
+   "correct": "C",
+   "explanation": "ml ranges from -l to +l, so for l = 3, ml can be -3,-2,-1,0,1,2,3 but not 4. The other sets all satisfy l < n and -l <= ml <= +l."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The species that has the same number of electrons as 32S is:",
+   "options": [
+    "32Cl",
+    "33P+",
+    "34S+",
+    "28Si2-"
+   ],
+   "correct": "D",
+   "explanation": "Sulfur (Z = 16) has 16 electrons. Si (Z = 14) with a 2- charge has 14 + 2 = 16 electrons. Cl has 17, P+ has 15 - 1 = 14, and S+ has 16 - 1 = 15. The mass numbers (32, 33, 34, 28) do not change the electron count."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following has the lowest electronegativity?",
+   "options": [
+    "Carbon",
+    "Magnesium",
+    "Beryllium",
+    "Boron"
+   ],
+   "correct": "B",
+   "explanation": "Electronegativity increases across a period and decreases down a group. Magnesium (period 3, group 2, about 1.31) is lower than beryllium (about 1.57), boron (about 2.04) and carbon (about 2.55)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "How many unpaired electrons are there in the Cr3+ ion?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "D",
+   "explanation": "Cr is [Ar] 3d5 4s1. Removing 3 electrons (4s first, then 3d) gives Cr3+ = [Ar] 3d3, with one electron in each of three d orbitals by Hund's rule: 3 unpaired electrons."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following species would require the highest energy for the removal of one electron?",
+   "options": [
+    "Mg2+",
+    "Na+",
+    "Ne",
+    "F-"
+   ],
+   "correct": "A",
+   "explanation": "All four are isoelectronic (10 electrons, neon configuration). The species with the most protons holds its electrons tightest: Mg2+ has 12 protons, against Na+ 11, Ne 10 and F- 9, so removing an electron from Mg2+ needs the most energy."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The atomic number gives the number of _______ in the nucleus.",
+   "modelAnswer": "Protons. The atomic number Z is the number of protons in the nucleus (and, in a neutral atom, also the number of electrons)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "In an atom, the number of electrons is equal to the number of _______.",
+   "modelAnswer": "Protons. A neutral atom has equal numbers of electrons and protons, so its net charge is zero."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "When n = 2, the values of l could be _________ and _____",
+   "modelAnswer": "0 and 1. l ranges from 0 to n - 1, so for n = 2, l = 0 (s) and l = 1 (p)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "When l = 1, the values of ml could be _______, ________ and _______ as well as the subshell has the letter label _____.",
+   "modelAnswer": "-1, 0 and +1; the letter label is p."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "When l = 1, the subshell is called a _____ subshell with _______ total orbitals.",
+   "modelAnswer": "p subshell with 3 total orbitals (ml = -1, 0, +1)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "When the subshell is labeled p, there are ______ values of ml and _______ orbitals occur within the subshell.",
+   "modelAnswer": "3 values of ml (-1, 0, +1) and 3 orbitals."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "When the subshell is labeled f, there are ______ values of ml and _______ orbitals occur within the subshell.",
+   "modelAnswer": "7 values of ml (-3, -2, -1, 0, +1, +2, +3) and 7 orbitals."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "For the following atoms, determine the number of protons, neutrons, and electrons: a. 114/48 Cd  b. 98/43 Tc  c. 199/79 Au  d. 222/86 Rn",
+   "modelAnswer": "Protons = atomic number Z; neutrons = mass number A - Z; electrons = Z in a neutral atom. a. Cd-114: 48 protons, 114 - 48 = 66 neutrons, 48 electrons. b. Tc-98: 43 protons, 98 - 43 = 55 neutrons, 43 electrons. c. Au-199: 79 protons, 199 - 79 = 120 neutrons, 79 electrons. d. Rn-222: 86 protons, 222 - 86 = 136 neutrons, 86 electrons."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Iridium has two naturally occurring isotopes. 191Ir and 193Ir have atomic masses of 190.9609 amu and 192.9633 amu, respectively. The average atomic mass for iridium is 192.22 amu. What is the percent natural abundance for each isotope?",
+   "modelAnswer": "Let x = fraction of Ir-191, so (1 - x) = fraction of Ir-193. 190.9609x + 192.9633(1 - x) = 192.22. 192.9633 - 2.0024x = 192.22, so 2.0024x = 0.7433 and x = 0.371. Ir-191 is about 37.1% abundant and Ir-193 is about 62.9% abundant. Check: 0.371 x 190.9609 + 0.629 x 192.9633 = 192.22 amu."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The following are representative wavelengths in the IR, UV and X-ray regions of the electromagnetic spectrum, 1.0 x 10^-6 m, 1.0 x 10^-8 m and 1.0 x 10^-10 m, respectively. a. What is the energy of a photon from each transition? b. Which of them has the highest energy per photon?",
+   "modelAnswer": "E = hc/lambda, with h = 6.63 x 10^-34 J.s and c = 3.00 x 10^8 m/s, so hc = 1.99 x 10^-25 J.m. a. IR (1.0 x 10^-6 m): E = 1.99 x 10^-25 / 1.0 x 10^-6 = 1.99 x 10^-19 J. UV (1.0 x 10^-8 m): E = 1.99 x 10^-17 J. X-ray (1.0 x 10^-10 m): E = 1.99 x 10^-15 J. b. The X-ray photon has the highest energy, because energy is inversely proportional to wavelength and it has the shortest wavelength. (The book prints 'form' for 'from'.)"
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the wavelength of a beam of protons having a velocity of 1.38 x 10^7 cm/s? The mass of a proton is 1.76 x 10^-24 kg.",
+   "modelAnswer": "Book slip: the proton mass is about 1.67 x 10^-27 kg (1.67 x 10^-24 g), not 1.76 x 10^-24 kg. Using de Broglie lambda = h/(mv): v = 1.38 x 10^7 cm/s = 1.38 x 10^5 m/s. lambda = 6.63 x 10^-34 / (1.67 x 10^-27 x 1.38 x 10^5) = 6.63 x 10^-34 / 2.30 x 10^-22 = about 2.9 x 10^-12 m. If the printed mass is used literally, lambda = about 2.7 x 10^-15 m, which is not physically correct for a proton."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The photon emitted by a cyclotron has a velocity of 1.50 x 10^3 m/s. What is the wavelength of this photon? The mass of photon = 1.676 x 10^-27 kg and Planck's constant = 6.62 x 10^-34 J.s",
+   "modelAnswer": "Book slip: a photon has no rest mass and travels at c = 3.00 x 10^8 m/s, not 1.50 x 10^3 m/s; 1.676 x 10^-27 kg is about the mass of a neutron/proton, so this is really a de Broglie wavelength question for a particle. lambda = h/(mv) = 6.62 x 10^-34 / (1.676 x 10^-27 x 1.50 x 10^3) = 6.62 x 10^-34 / 2.514 x 10^-24 = about 2.63 x 10^-10 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Calculate the wavelength of the light emitted when an electron falls from n = 3 to the n = 1 state in hydrogen atom.",
+   "modelAnswer": "Use the Rydberg formula: 1/lambda = R(1/n1^2 - 1/n2^2) with R = 1.097 x 10^7 m^-1, n1 = 1, n2 = 3. 1/lambda = 1.097 x 10^7 x (1 - 1/9) = 1.097 x 10^7 x 8/9 = 9.75 x 10^6 m^-1. lambda = 1 / 9.75 x 10^6 = about 1.03 x 10^-7 m = 103 nm (ultraviolet, Lyman series)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the number and the letter for the orbital that corresponds to the following pairs of n and l quantum numbers: a. n = 3, l = 1  b. n = 4, l = 0  c. n = 3, l = 2  d. n = 5, l = 3",
+   "modelAnswer": "l = 0 is s, 1 is p, 2 is d, 3 is f. a. 3p. b. 4s. c. 3d. d. 5f."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What type of orbital (i.e. 3s, 4p, ...) is designated by these quantum numbers? a. n = 5, l = 1, ml = 0  b. n = 4, l = 2, ml = -2  c. n = 2, l = 0, ml = 0  d. n = 4, l = 3, ml = -3",
+   "modelAnswer": "n gives the number and l gives the letter (0=s, 1=p, 2=d, 3=f); ml only picks which orbital of the subshell. a. 5p. b. 4d. c. 2s. d. 4f."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the ground-state electron configurations for the following elements: a. Br (Z = 35)  b. Mo (Z = 42)  c. W (Z = 74)",
+   "modelAnswer": "a. Br (35): 1s2 2s2 2p6 3s2 3p6 3d10 4s2 4p5, or [Ar] 3d10 4s2 4p5. b. Mo (42) is an exception like Cr: [Kr] 4d5 5s1 (not 4d4 5s2), because a half-filled 4d subshell is extra stable. c. W (74): [Xe] 4f14 5d4 6s2."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the period number for each of the following and state if they are metal, non-metal or metalloid: a. P  b. Ge  c. F  d. W",
+   "modelAnswer": "a. P: period 3, non-metal. b. Ge: period 4, metalloid. c. F: period 2, non-metal. d. W: period 6, metal (transition metal)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In Thomson's cathode-ray experiments, the rays were deflected towards the positive plate. This showed that cathode rays are:",
+   "options": [
+    "positively charged particles",
+    "negatively charged particles",
+    "uncharged waves only",
+    "protons"
+   ],
+   "correct": "B",
+   "explanation": "Deflection towards the positive plate means the particles carry negative charge: electrons. Protons are positive and would deflect the other way; uncharged waves would not deflect in an electric field."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Rutherford's gold-foil experiment led mainly to the conclusion that:",
+   "options": [
+    "electrons move in fixed circular orbits",
+    "the atom is mostly empty space with a small, dense, positive nucleus",
+    "neutrons are in the nucleus",
+    "atoms are indivisible solid spheres"
+   ],
+   "correct": "B",
+   "explanation": "Most alpha particles passed straight through, but a few bounced back, showing a tiny dense positive nucleus in mostly empty space. Fixed orbits came from Bohr, the neutron from Chadwick, and indivisible spheres from Dalton."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An atom of 56/26 Fe contains how many neutrons?",
+   "options": [
+    "26",
+    "30",
+    "56",
+    "82"
+   ],
+   "correct": "B",
+   "explanation": "Neutrons = mass number - atomic number = 56 - 26 = 30. 26 is the proton (and electron) number; 56 is the mass number."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An element has isotopes of mass 10 amu (20% abundance) and 11 amu (80% abundance). Its average atomic mass is:",
+   "options": [
+    "10.2 amu",
+    "10.5 amu",
+    "10.8 amu",
+    "11.0 amu"
+   ],
+   "correct": "C",
+   "explanation": "Average = 0.20 x 10 + 0.80 x 11 = 2.0 + 8.8 = 10.8 amu. It must lie closer to 11 because that isotope is more abundant."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which type of electromagnetic radiation has the longest wavelength?",
+   "options": [
+    "Ultraviolet",
+    "Visible light",
+    "Infrared",
+    "X-rays"
+   ],
+   "correct": "C",
+   "explanation": "Wavelength order: X-rays < ultraviolet < visible < infrared. Longer wavelength means lower frequency and lower photon energy."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In the Bohr model, an electron moving from n = 2 to n = 4:",
+   "options": [
+    "emits a photon",
+    "absorbs a photon",
+    "loses a proton",
+    "becomes a neutron"
+   ],
+   "correct": "B",
+   "explanation": "Moving to a higher energy level requires energy input, so a photon is absorbed. Emission happens when the electron falls to a lower level."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Heisenberg's uncertainty principle states that it is impossible to know simultaneously and exactly an electron's:",
+   "options": [
+    "mass and charge",
+    "position and momentum",
+    "spin and charge",
+    "energy and mass"
+   ],
+   "correct": "B",
+   "explanation": "The principle concerns position and momentum (velocity): measuring one precisely makes the other uncertain. This is why orbitals give probability regions, not exact paths."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which set of quantum numbers is allowed?",
+   "options": [
+    "n = 2, l = 2, ml = 0, ms = +1/2",
+    "n = 3, l = 1, ml = -1, ms = +1/2",
+    "n = 1, l = 1, ml = 0, ms = -1/2",
+    "n = 4, l = 2, ml = 3, ms = +1/2"
+   ],
+   "correct": "B",
+   "explanation": "Rules: l must be less than n, and ml must lie between -l and +l. Only the second set obeys both. The first and third have l = n; the fourth has ml = 3 with l = 2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The shape of a p orbital is:",
+   "options": [
+    "spherical",
+    "dumbbell-shaped",
+    "cubic",
+    "ring-shaped"
+   ],
+   "correct": "B",
+   "explanation": "s orbitals are spherical; p orbitals are dumbbell-shaped along an axis. Cubic and ring are not standard orbital shapes in this unit."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The ground-state electron configuration of Fe (Z = 26) is:",
+   "options": [
+    "[Ar] 3d6 4s2",
+    "[Ar] 3d8",
+    "[Ar] 4s2 4p6",
+    "[Kr] 3d6"
+   ],
+   "correct": "A",
+   "explanation": "After argon (18 electrons), 8 remain: 4s fills before 3d, giving [Ar] 4s2 3d6, written [Ar] 3d6 4s2. [Kr] already has 36 electrons, too many for Fe."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Hund's rule says that electrons in degenerate orbitals:",
+   "options": [
+    "pair up in one orbital first",
+    "occupy separate orbitals with parallel spins before pairing",
+    "always have opposite spins in separate orbitals",
+    "fill the highest energy orbital first"
+   ],
+   "correct": "B",
+   "explanation": "Hund's rule: one electron in each equal-energy orbital, spins parallel, before any pairing. Pairing first would increase repulsion and is not the ground state."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Across a period from left to right, atomic radius generally:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays the same",
+    "first increases then decreases sharply"
+   ],
+   "correct": "B",
+   "explanation": "Nuclear charge increases while electrons are added to the same shell, so the pull on the outer electrons strengthens and the atom shrinks across a period. Radius increases down a group instead."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which element has the highest first ionization energy?",
+   "options": [
+    "Na",
+    "Mg",
+    "Al",
+    "Si"
+   ],
+   "correct": "D",
+   "explanation": "First ionization energy generally increases across period 3, so Si is highest of these four. Na is lowest; Mg and Al are in between (Al is slightly below Mg, but still below Si)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Electronegativity generally increases:",
+   "options": [
+    "down a group and right across a period",
+    "up a group and right across a period",
+    "down a group and left across a period",
+    "up a group and left across a period"
+   ],
+   "correct": "B",
+   "explanation": "Electronegativity is highest at the top right of the table (fluorine), so it increases going up a group and going right across a period."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For the isoelectronic species O2-, F-, Na+ and Mg2+, the order of increasing ionic radius is:",
+   "options": [
+    "Mg2+ < Na+ < F- < O2-",
+    "O2- < F- < Na+ < Mg2+",
+    "Na+ < Mg2+ < O2- < F-",
+    "F- < O2- < Mg2+ < Na+"
+   ],
+   "correct": "A",
+   "explanation": "All have 10 electrons. More protons pull the same electron cloud in tighter, so Mg2+ (12 protons) is smallest and O2- (8 protons) is largest."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The atomic mass of element A is 91 atomic mass unit. The only naturally occurring isotopes of element A are A-90 and A-94. The percent abundance in naturally occurring sample of element A are",
+   "options": [
+    "31% A-90 and 69% A-94",
+    "75% A-90 and 25% A-94",
+    "69% A-94 and 31% A-90",
+    "20% A-94 and 80% A-90"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). 90x + 94(1-x) = 91 gives x = 0.75, so 75% A-90 and 25% A-94. The average 91 is closer to 90, so the light isotope dominates.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements best explains the relationship between electrons' energy levels and the emission spectra of atoms?",
+   "options": [
+    "Electrons absorb energy on jumping from lower to higher energy level",
+    "Electron emit energy on revolving around the nucleus",
+    "Electron absorb energy on revolving around the nucleus",
+    "The emission spectra are unrelated to electron transitions but depend on atomic size."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Electrons absorb energy jumping up and emit photons falling back; fixed level gaps give line spectra. Stable orbits do not radiate.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following sets of quantum numbers could be those of the distinguishing (last) electron of Cr at s-orbital?",
+   "options": [
+    "n = 3, l = 0, m_l = 0, m_s = +1/2",
+    "n = 3, l = 2, m_l = -1, m_s = +1/2",
+    "n = 4, l = 1, m_l = 3, m_s = -1/2",
+    "n = 4, l = 0, m_l = 0, m_s = -1/2"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Cr is [Ar] 3d5 4s1; the s electron is 4s, so n=4, l=0, m_l=0. Option C is impossible because m_l cannot exceed l.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A radio station broadcasts at a frequency of 100 MHz. What is the wavelength of the radio waves? (Speed of light, c = 3.00 x 10^8 m/s)",
+   "options": [
+    "3.0 x 10^-3 m",
+    "3.0 m",
+    "3.0 x 10^6 m",
+    "3.0 x 10^-3 m"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). 100 MHz = 1.00 x 10^8 Hz; wavelength = c/f = 3.00 x 10^8 / 1.00 x 10^8 = 3.0 m. Note options A and D are printed identically in the source.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A mineral absorbs purple light of frequency 7.11 x 10^14 Hz. What is the wavelength (in nm) of the absorbed light? (c = 3.00 x 10^8 m/s)",
+   "options": [
+    "314.5 nm",
+    "421.9 nm",
+    "237.5 nm",
+    "184.4 nm"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Wavelength = c/f = 3.00 x 10^8 / 7.11 x 10^14 = 4.219 x 10^-7 m = 421.9 nm.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Why do atoms absorb energy when their electrons undergo transitions from a lower energy to a higher energy level? This is because",
+   "options": [
+    "The electrons of the atoms absorb energy when they go from higher to lower energy.",
+    "The electrons of the atoms do not have allowable energy levels.",
+    "The electrons of the atoms move from one orbit of higher radius to another one having lower radius.",
+    "The electrons of the atoms move from one orbit of lower radius to another one having larger radius."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Higher levels are farther from the nucleus and higher in energy, so moving out requires absorbing energy; falling inward releases it.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What are the quantum numbers for the 5s orbital?",
+   "options": [
+    "n=5, l=0, m_l=0, m_s=+/-1/2",
+    "n=5, l=2, m_l=-2, m_s=+/-1/2",
+    "n=5, l=1, m_l=-2, m_s=+/-1/2",
+    "n=5, l=0, m_l=-1, m_s=+/-1/2"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). For any s orbital l=0 and m_l=0; here n=5. l=1 is p and l=2 is d.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is CORRECT about the set of quantum numbers assigned to the two electrons of the helium atom?",
+   "options": [
+    "The magnetic quantum numbers of both electrons are different.",
+    "The second electron occupies the same orbital as the first with the opposite spin quantum number.",
+    "The second electron occupies the same orbital as the first with the same spin quantum number.",
+    "Both electrons have the same four quantum numbers."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Both He electrons are in 1s (same n, l, m_l) but must have opposite spins by the Pauli exclusion principle.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Scandium (Sc) has the electron configuration [Ar] 4s2 3d1. To which group of elements does it belong to?",
+   "options": [
+    "Transition elements",
+    "Representative elements",
+    "Nonmetals",
+    "Inner transition elements"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Sc has an incompletely filled d subshell, so it is a transition element, not a representative (s/p-block) element.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements CORRECTLY describes the relationship among wavelength, frequency and speed in electromagnetic radiation?",
+   "options": [
+    "As the wavelength decreases, the frequency increases.",
+    "As the wavelength increases, the frequency increases.",
+    "As the frequency increases, the speed of light decreases.",
+    "As the wavelength decreases, the speed of light increases."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). c = wavelength x frequency with c constant, so wavelength and frequency are inversely related.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The number of unpaired electrons in Fe2+ (Z of Fe = 26) is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct": "C",
+   "explanation": "Fe is [Ar] 3d6 4s2. Fe2+ loses the 4s electrons first: [Ar] 3d6. In five d orbitals, 6 electrons give one pair and four single electrons, so 4 unpaired."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A photon has wavelength 400 nm. Its energy is closest to: (h = 6.63 x 10^-34 J.s, c = 3.00 x 10^8 m/s)",
+   "options": [
+    "4.97 x 10^-19 J",
+    "2.65 x 10^-28 J",
+    "1.66 x 10^-18 J",
+    "7.50 x 10^14 J"
+   ],
+   "correct": "A",
+   "explanation": "E = hc/lambda = (6.63 x 10^-34 x 3.00 x 10^8)/(400 x 10^-9) = 1.989 x 10^-25 / 4.00 x 10^-7 = 4.97 x 10^-19 J. 7.50 x 10^14 is the frequency in Hz, not the energy."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which electron configuration belongs to an element in group 16, period 3?",
+   "options": [
+    "[Ne] 3s2 3p4",
+    "[Ne] 3s2 3p2",
+    "[Ar] 4s2 4p4",
+    "[Ne] 3s2"
+   ],
+   "correct": "A",
+   "explanation": "Period 3 means the outer shell is n = 3; group 16 means 6 valence electrons: 3s2 3p4 (sulfur). 3s2 3p2 is group 14, the [Ar] one is period 4, and 3s2 alone is group 2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In the photoelectric effect, increasing the intensity of light above the threshold frequency mainly increases:",
+   "options": [
+    "the kinetic energy of each emitted electron",
+    "the number of electrons emitted per second",
+    "the threshold frequency",
+    "the mass of the electrons"
+   ],
+   "correct": "B",
+   "explanation": "Intensity means more photons, so more electrons are ejected per second. The kinetic energy of each electron depends on frequency above the threshold, not on intensity."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which ordering of atomic radius is correct?",
+   "options": [
+    "Li > Na > K",
+    "K > Na > Li",
+    "Na > K > Li",
+    "Li > K > Na"
+   ],
+   "correct": "B",
+   "explanation": "Atomic radius increases down a group as new shells are added: K (period 4) > Na (period 3) > Li (period 2)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Copper (Z = 29) has the ground-state configuration [Ar] 3d10 4s1 rather than [Ar] 3d9 4s2 mainly because:",
+   "options": [
+    "4s is always lower than 3d",
+    "a completely filled 3d subshell is extra stable",
+    "copper has no 4s orbital",
+    "the octet rule requires it"
+   ],
+   "correct": "B",
+   "explanation": "Filled (and half-filled) d subshells have extra stability, so one 4s electron moves into 3d to complete it. The octet rule applies to valence shells in bonding, not to this d-subshell exception."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The total number of orbitals in the n = 4 shell is:",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "correct": "C",
+   "explanation": "Number of orbitals in shell n is n^2 = 16 (1 s + 3 p + 5 d + 7 f). 32 is the maximum number of electrons (2n^2), not orbitals."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Chlorine consists of Cl-35 (75%) and Cl-37 (25%). The average atomic mass of chlorine is about:",
+   "options": [
+    "35.0 amu",
+    "35.5 amu",
+    "36.0 amu",
+    "36.5 amu"
+   ],
+   "correct": "B",
+   "explanation": "0.75 x 35 + 0.25 x 37 = 26.25 + 9.25 = 35.5 amu."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An element with configuration [Ne] 3s2 3p5 will most likely:",
+   "options": [
+    "lose 5 electrons",
+    "gain 1 electron",
+    "lose 1 electron",
+    "gain 5 electrons"
+   ],
+   "correct": "B",
+   "explanation": "It has 7 valence electrons (like chlorine), one short of an octet, so it gains one electron to form a 1- ion rather than losing seven."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "When an electron in hydrogen falls from n = 4 to n = 2, the emitted light is in the:",
+   "options": [
+    "Lyman series (ultraviolet)",
+    "Balmer series (visible)",
+    "Paschen series (infrared)",
+    "radio region"
+   ],
+   "correct": "B",
+   "explanation": "Transitions ending at n = 2 form the Balmer series, which lies in the visible region. Ending at n = 1 is Lyman (UV); ending at n = 3 is Paschen (IR)."
+  }
+ ],
+ "id": 28
+}

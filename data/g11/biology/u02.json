@@ -1,0 +1,753 @@
+{
+ "title": "Animals",
+ "subject": "Biology",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 2",
+ "unitTitle": "Animals",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Biology Student Textbook 2023, Unit 2 review (book pp. 69-72), answered by pika. No conversions; book slips in Q2, Q13 and Q16 are flagged in their explanations. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not a characteristic of animals?",
+   "options": [
+    "Autotrophs",
+    "Reproduce",
+    "Multicellular",
+    "Heterotrophs"
+   ],
+   "correct": "A",
+   "explanation": "Animals are heterotrophic, multicellular and reproduce; they are not autotrophs (they cannot make their own food like plants)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "In the body organization patter of an animal, if the left and right sides of the body are mirror images of each other, it is called:",
+   "options": [
+    "Radial symmetry",
+    "Asymmetry",
+    "Bilateral symmetry",
+    "All of the above"
+   ],
+   "correct": "C",
+   "explanation": "Mirror-image left and right sides is bilateral symmetry. Radial symmetry is parts arranged around a centre, and asymmetry is no symmetry. Book slip: 'patter' should be 'pattern'."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following developmental processes develop into germ layers?",
+   "options": [
+    "Cleavage",
+    "Blastula",
+    "Gastrula",
+    "A and B"
+   ],
+   "correct": "C",
+   "explanation": "During gastrulation the embryo (gastrula) forms the germ layers. Cleavage is early cell division and the blastula is the hollow ball stage before germ layers form."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which one of the following is a common characteristic of all vertebrates?",
+   "options": [
+    "The division of the body into a head, neck, trunk and tail",
+    "Their bodies are covered with an exoskeleton",
+    "The possession of two pairs of functional appendages",
+    "The presence of a well-developed skull."
+   ],
+   "correct": "D",
+   "explanation": "All vertebrates have a well-developed skull (cranium) protecting the brain. Not all have a neck/tail division or two pairs of functional appendages (for example snakes), and exoskeleton belongs to many invertebrates."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Why is sexual reproduction useful?",
+   "options": [
+    "It completes in a very short period of time",
+    "It results in the rapid production of many offspring",
+    "It increases genetic diversity, allowing organisms to survive in an unpredictable environment",
+    "It needs less energy and leads to genetic variation in the offspring"
+   ],
+   "correct": "C",
+   "explanation": "Sexual reproduction mixes genetic material from two parents, increasing diversity and survival chances in changing environments. It is generally slower and needs more energy than asexual reproduction, so A, B and D describe asexual advantages or are false."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The phenomenon by which a female gamete develops into a new organism without fertilization is called__________.",
+   "options": [
+    "Syngamy",
+    "Parthenogenesis",
+    "Gametogenesis",
+    "Embryogenesis"
+   ],
+   "correct": "B",
+   "explanation": "Parthenogenesis is development from an unfertilized egg. Syngamy is fusion of gametes (fertilization), gametogenesis is gamete formation and embryogenesis is embryo development."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Metamorphosis of insects is regulated through hormone",
+   "options": [
+    "Pheromone",
+    "Thyroxine",
+    "Ecdysone",
+    "All of the above"
+   ],
+   "correct": "C",
+   "explanation": "Ecdysone (moulting hormone) regulates insect metamorphosis/moulting. Pheromones are communication chemicals and thyroxine is a vertebrate thyroid hormone, so D is wrong."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Animals that have external fertilization produce a large number of gametes. What is the reason?",
+   "options": [
+    "They are small in size and want to produce more offspring.",
+    "To increase chance of fertilization in water.",
+    "Sufficient food is available in water to feed offspring.",
+    "Water promotes production of large number of gametes"
+   ],
+   "correct": "B",
+   "explanation": "In water many gametes are lost or eaten, so producing many increases the chance that some meet and fertilize. Food supply and body size are not the reason, and water does not itself promote gamete production."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which mating system involves a male mating with multiple females during a reproductive season?",
+   "options": [
+    "Androgeny",
+    "Monogamy",
+    "Polygamy",
+    "Polygyny"
+   ],
+   "correct": "D",
+   "explanation": "One male with multiple females is polygyny. Monogamy is one male-one female; polygamy is the general term for multiple mates (including polyandry), so the specific term asked is polygyny."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The site of fertilization in the chicken is",
+   "options": [
+    "Uterus",
+    "Magnum",
+    "Infundibulum",
+    "Ovary"
+   ],
+   "correct": "C",
+   "explanation": "Fertilization occurs in the infundibulum, the funnel-shaped upper oviduct. The magnum adds albumen, the uterus/shell gland forms shell, and the ovary releases the ovum."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is called the resting and inactive stage in the insect life cycle?",
+   "options": [
+    "The egg stage",
+    "The larva stage",
+    "The pupa stage",
+    "The adult stage"
+   ],
+   "correct": "C",
+   "explanation": "In complete metamorphosis the pupa is the resting, inactive stage where the body is reorganised. Larva feeds actively and adult reproduces."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Insects are considered to be beneficial because they/are",
+   "options": [
+    "Effective pollinators",
+    "Sources of useful products and potential protein",
+    "Biological control agents",
+    "All of above"
+   ],
+   "correct": "D",
+   "explanation": "Insects pollinate crops, provide honey, wax, silk and protein, and control pests biologically; all three benefits are in the unit."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "When laying eggs, a female insect returns to her larval host plant, even though she has not fed upon this plant during her adult life. This is an example of:",
+   "options": [
+    "Conditioning",
+    "Habituation",
+    "Instrumental learning",
+    "A and C"
+   ],
+   "correct": "A",
+   "explanation": "Book slip: the options are imperfect. Returning to the larval host plant is mainly innate host-selection behaviour, which is not listed; of the given options the intended answer is conditioning, because experience during larval life influences adult choice. Habituation is decreased response to a repeated harmless stimulus, and instrumental/operant learning is reward-based, so B, C and D do not fit. In an exam using this book's options, choose A."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Behavior patterns that change drastically over the lifetime of an insect are probably:",
+   "options": [
+    "Learned",
+    "Innate",
+    "Afferent",
+    "None of the above"
+   ],
+   "correct": "A",
+   "explanation": "Behaviour that changes greatly with experience over life is learned/acquired. Innate behaviour is inborn and relatively fixed; afferent refers to sensory pathways, not a behaviour type here."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "A certain insect usually becomes active each day at dusk. If kept in the dark all day, it will still become active around sunset even though it cannot see the sun. This behavior is an example of:",
+   "options": [
+    "Transverse orientation",
+    "A circadian rhythm",
+    "Diurnal behavior",
+    "Exogenous entrainment"
+   ],
+   "correct": "B",
+   "explanation": "Activity repeating on an internal roughly 24-hour clock even without light cues is a circadian rhythm (biological clock). It is active at dusk, not diurnal (day-active), and persistence in darkness shows it is not simply driven by external cues."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Given these terms related to negative feedback: 1. control center, 2. effector, 3. receptor, 4. response, 5. stimulus, arrange the terms in the correct order as they operate to maintain homeostasis.",
+   "options": [
+    "1, 2, 3, 4, 5",
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 5, 4",
+    "5, 3, 1, 2,"
+   ],
+   "correct": "D",
+   "explanation": "Correct order: stimulus (5) is detected by receptor (3), control centre (1) decides, effector (2) acts, response (4) follows: 5,3,1,2,4. Book slip: option D is printed truncated as '5, 3, 1, 2,' with the final 4 missing; D is still the intended answer."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The mechanism of regulation of solutes and the loss and gain of water in human is known as _____________.",
+   "options": [
+    "Homeostasis",
+    "Thermoregulation",
+    "Osmoregulation",
+    "Poikilotherms"
+   ],
+   "correct": "C",
+   "explanation": "Regulating water and solutes/electrolytes is osmoregulation, mainly by the kidney with ADH control. Thermoregulation is temperature control; homeostasis is the general process; poikilotherms are animals, not a mechanism."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What does glucagon promote in the liver?",
+   "options": [
+    "Hydrolysis of glycogen",
+    "Hydrolysis of glucose",
+    "Glycogen production",
+    "Release of insulin"
+   ],
+   "correct": "A",
+   "explanation": "Glucagon promotes breakdown (hydrolysis) of glycogen to glucose when blood sugar is low. Insulin promotes glycogen production/storage; glucose is not hydrolysed in this step."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What is the reason why smaller mammals have higher metabolic rates?",
+   "options": [
+    "Higher SA:V ratios",
+    "Lower SA:V ratios",
+    "Lower Lifespans",
+    "More Frequent Exposure to Predators"
+   ],
+   "correct": "A",
+   "explanation": "Smaller mammals have higher surface-area-to-volume ratios, lose heat faster per unit mass, and need higher metabolic rate to replace heat. Lower SA:V is for larger animals."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What happens when blood sugar levels become too high?",
+   "options": [
+    "Insulin is secreted, causing the conversion of glucose to glycogen",
+    "Glucagon is secreted, causing the conversion of glucose to glycogen",
+    "Insulin is secreted, causing the conversion of glycogen to glucose",
+    "All of the above"
+   ],
+   "correct": "A",
+   "explanation": "High blood glucose triggers insulin release; insulin promotes conversion of glucose to glycogen in the liver, lowering blood sugar. Glucagon does the reverse when sugar is low."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Why do the hairs on our skin sometimes stand up when we are cold?",
+   "options": [
+    "to know when we are frightened",
+    "to trap air under them in order to keep us warmer",
+    "to release air order to cool us down",
+    "to trap air under them to keep us cooler"
+   ],
+   "correct": "B",
+   "explanation": "Raised hairs trap a layer of air next to the skin, insulating and reducing heat loss. It is a warming response, not cooling."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What happens if the core body temperature is too high?",
+   "options": [
+    "the blood vessels supplying the capillaries constrict",
+    "the body decreases sweating",
+    "the blood vessels supplying the capillaries dilate",
+    "the body shivers to produce heat"
+   ],
+   "correct": "C",
+   "explanation": "When too hot, skin blood vessels dilate (vasodilation) bringing more blood/heat to the surface for loss, and sweating increases. Constriction, less sweating and shivering are cold responses."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "When an animal is placed in a hot environment, it loses heat through sweating whereas when to cold environment, it increases muscular activity to produce more heat. The animal in this thought is:",
+   "options": [
+    "Homeothermic",
+    "Poikilothermic",
+    "Ectothermic",
+    "None of these"
+   ],
+   "correct": "A",
+   "explanation": "An animal regulating its own constant body temperature by sweating in heat and muscular activity/shivering in cold is homeothermic (endothermic). Poikilothermic/ectothermic animals' temperature follows the environment."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "An increase in blood sugar level causes the pancreas to release of the hormone insulin; insulin lowers blood sugar level, restoring the body to its original blood glucose level by converting glucose to glycogen. This is an example of",
+   "options": [
+    "Positive feedback",
+    "Negative feedback",
+    "Homeostatic imbalance",
+    "None of these"
+   ],
+   "correct": "B",
+   "explanation": "The response reverses the original change (high sugar -> insulin -> sugar falls), which is negative feedback maintaining homeostasis. Positive feedback would amplify the change."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How does reproduction differ in rats, birds and crocodilians?",
+   "modelAnswer": "All three reproduce sexually with internal fertilization, but development differs. Rats are mammals: embryos develop inside the female uterus, nourished through the placenta during gestation (about 22-24 days in brown rats), then live young (pups) are born and fed on mother's milk until weaned. Birds lay hard-shelled eggs: fertilization is in the infundibulum, albumen and shell are added in the oviduct/uterus, eggs are laid in a nest and incubated with body heat until hatching (chick uses an egg tooth), with parental care varying by species. Crocodilians also lay eggs on land after internal fertilization; the female lays eggs in a nest/mound and guards them, embryos develop inside the egg using yolk, and hatchlings emerge without a placenta or milk feeding. So: rat = internal development + live birth + milk; birds and crocodilians = egg-laying (oviparous), with birds incubating with body heat and crocodilians relying on nest environment/guarding."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the difference between vertebrates and invertebrates",
+   "modelAnswer": "Vertebrates have a backbone/vertebral column and a well-defined internal skeleton (endoskeleton) with a skull; examples include fish, amphibians, reptiles, birds and mammals. Invertebrates lack a backbone/vertebral column; many have exoskeletons or soft bodies, such as insects, spiders, crustaceans, worms and molluscs. Vertebrates are further divided in the book into homeothermic (mammals and birds) and poikilothermic groups, while invertebrates include groups such as crustacea, spiders, insects and many-legs."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the difference between poikilothermic and homoeothermic animals?",
+   "modelAnswer": "Homeothermic (endothermic, warm-blooded) animals such as mammals and birds generate internal heat and maintain a fairly constant body temperature regardless of environmental temperature, using responses like sweating, vasodilation, vasoconstriction and shivering. Poikilothermic (ectothermic, cold-blooded) animals lack strong internal temperature control; their body temperature is close to the environment and varies with it, so they rely more on behaviour and external heat sources."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain why mammals living in the tropics as compared to similar species living in the polar regions have generally large protruding structures?",
+   "modelAnswer": "Large protruding structures such as big ears increase surface area relative to volume, allowing more heat loss to the hot tropical environment and helping prevent overheating. In polar regions the opposite is favoured: smaller ears/limbs and compact bodies reduce surface area and heat loss, conserving warmth. This is the surface-area-to-volume principle applied to temperature regulation."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How surface area to volume ratio is related with temperature regulation and metabolism?",
+   "modelAnswer": "As an animal gets larger, volume increases faster than surface area, so surface-area-to-volume (SA:V) ratio decreases. Small animals have high SA:V, lose heat rapidly through their relatively large surface, and therefore need higher metabolic rates to generate heat and maintain temperature. Large animals have low SA:V, lose heat more slowly per unit mass, retain heat better and generally have lower mass-specific metabolic rates. SA:V therefore links body size to heat loss/gain, temperature regulation and metabolic demand."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which set lists only general characteristics of animals from the unit?",
+   "options": [
+    "Eukaryotic, multicellular, heterotrophic, sensitive to stimuli",
+    "Autotrophic, unicellular, photosynthetic",
+    "Prokaryotic, sessile, autotrophic",
+    "Cell wall present, chloroplasts present, heterotrophic"
+   ],
+   "correct": "A",
+   "explanation": "Animals are eukaryotic, multicellular, heterotrophic and sensitive, and they move, respire, excrete, grow and reproduce. Autotrophy/photosynthesis and prokaryotic cells are not animal characteristics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Complete metamorphosis in insects such as honeybees has the stages:",
+   "options": [
+    "Egg - nymph - adult",
+    "Egg - larva - pupa - adult",
+    "Egg - tadpole - adult",
+    "Larva - egg - pupa - adult"
+   ],
+   "correct": "B",
+   "explanation": "Complete metamorphosis has four stages: egg, larva, pupa, adult. Egg-nymph-adult is incomplete metamorphosis; tadpole is frog development."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In incomplete metamorphosis, as in grasshoppers, the young stage that resembles a small adult is the:",
+   "options": [
+    "Pupa",
+    "Larva",
+    "Nymph",
+    "Tadpole"
+   ],
+   "correct": "C",
+   "explanation": "Incomplete metamorphosis: egg, nymph, adult; nymphs resemble adults and moult as they grow. There is no pupa stage."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Frogs differ from crocodiles in reproduction mainly because frogs have:",
+   "options": [
+    "Internal fertilization and shelled eggs on land",
+    "External fertilization in water and a tadpole larval stage",
+    "Live birth with placenta",
+    "Parthenogenesis only"
+   ],
+   "correct": "B",
+   "explanation": "Frogs fertilize externally in water and develop through a tadpole stage. Crocodiles fertilize internally and lay shelled eggs on land; placenta/live birth is mammalian."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which structure in the bird oviduct secretes most of the albumen (egg white)?",
+   "options": [
+    "Infundibulum",
+    "Magnum",
+    "Uterus (shell gland)",
+    "Ovary"
+   ],
+   "correct": "B",
+   "explanation": "The magnum deposits albumen. Infundibulum is the fertilization site, uterus forms shell membranes/shell, ovary releases the ovum."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The main economic harm of Anopheles mosquitoes and tsetse flies is that they:",
+   "options": [
+    "Pollinate crops",
+    "Transmit diseases to humans and animals",
+    "Produce honey and wax",
+    "Act as biological control agents"
+   ],
+   "correct": "B",
+   "explanation": "Anopheles transmits malaria and tsetse transmits sleeping sickness/trypanosomiasis. Pollination, honey/wax and biological control are beneficial insect roles."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Silk, honey, wax and shellac are examples of insects':",
+   "options": [
+    "Harmful effects on crops",
+    "Useful commercial products",
+    "Role as disease vectors",
+    "Innate behaviour"
+   ],
+   "correct": "B",
+   "explanation": "The unit lists honey, wax, dyes, silk and shellac as useful products from insects."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A dog salivates to a bell after the bell has repeatedly been paired with food. This is:",
+   "options": [
+    "Habituation",
+    "Classical conditioning",
+    "Circadian rhythm",
+    "Territorial behaviour"
+   ],
+   "correct": "B",
+   "explanation": "Classical (Pavlovian) conditioning links a neutral stimulus (bell) with an unconditioned stimulus (food). Habituation is reduced response to repeated harmless stimulus."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An animal stops responding to a repeated harmless noise that brings neither reward nor punishment. This learned behaviour is:",
+   "options": [
+    "Operant conditioning",
+    "Habituation",
+    "Insight learning",
+    "Courtship behaviour"
+   ],
+   "correct": "B",
+   "explanation": "Habituation is learning to ignore a repeated stimulus with no consequence. Operant conditioning depends on reward/punishment for actions."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Seasonal migration and sleep-wake cycles are examples of:",
+   "options": [
+    "Behavioural cycles/patterns",
+    "Osmoregulation",
+    "Parthenogenesis",
+    "Negative feedback"
+   ],
+   "correct": "A",
+   "explanation": "The unit groups seasonal migration and circadian sleep-wake rhythms under patterns/cycles of behaviour."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The control centre for thermoregulation and osmoregulation responses in humans is mainly the:",
+   "options": [
+    "Pancreas",
+    "Hypothalamus",
+    "Liver",
+    "Kidney"
+   ],
+   "correct": "B",
+   "explanation": "The hypothalamus detects changes and coordinates responses; pancreas secretes insulin/glucagon, liver stores glycogen and kidney excretes urine as effectors/organs."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "When body water is low, the kidney produces:",
+   "options": [
+    "Large amount of dilute (hypotonic) urine",
+    "Small amount of concentrated (hypertonic) urine",
+    "No urine at all permanently",
+    "Urine with extra glucose"
+   ],
+   "correct": "B",
+   "explanation": "To conserve water the kidney retains water and produces a small volume of concentrated urine, under ADH control. Excess water gives large dilute urine."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "ADH (antidiuretic hormone) helps osmoregulation by:",
+   "options": [
+    "Increasing water reabsorption in the kidney",
+    "Converting glucose to glycogen",
+    "Causing shivering",
+    "Dilating skin blood vessels"
+   ],
+   "correct": "A",
+   "explanation": "ADH from the pituitary increases kidney water reabsorption, reducing urine water loss. Glucose-glycogen is insulin/glucagon; shivering and vasodilation are temperature responses."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which response helps a homeotherm lose heat in a hot environment?",
+   "options": [
+    "Vasoconstriction of skin vessels",
+    "Shivering",
+    "Vasodilation and sweating",
+    "Raising hairs to trap air"
+   ],
+   "correct": "C",
+   "explanation": "Vasodilation brings blood to the surface and sweating evaporates to cool. Vasoconstriction, shivering and raised hairs conserve/produce heat in cold."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A rat litter is born hairless with sealed eyelids and is fed by the mother. This shows rats have:",
+   "options": [
+    "External development in eggs",
+    "Internal development, live birth and milk feeding (mammalian reproduction)",
+    "Incomplete metamorphosis",
+    "External fertilization"
+   ],
+   "correct": "B",
+   "explanation": "Rats gestate embryos internally with placenta, give live birth and suckle pups until weaned, unlike egg-laying birds/crocodiles or metamorphosing insects/frogs."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following phyla is characterized by a flexible cartilaginous rod-like structure, that runs along the dorsal side of the body?",
+   "options": [
+    "Phylum Mollusca",
+    "Phylum Chordata",
+    "Phylum Arthropoda",
+    "Phylum Annelida"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Chordates have a notochord (dorsal rod) at some life stage.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following groups of organisms is correctly matched with its phylum?",
+   "options": [
+    "Starfish-Phylum Echinodermata",
+    "Fish- Phylum Arthropoda",
+    "Snail - Phylum Annelida",
+    "Earthworm - Phylum Mollusca"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Starfish are echinoderms; fish are chordates, snails molluscs and earthworms annelids.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "All of the following are examples of innate behaviours EXCEPT",
+   "options": [
+    "training killer whales at marine parks.",
+    "increasing breathing rate during exercise.",
+    "producing tears when dust gets into the eyes.",
+    "a fly moving its maggot into more humid environment."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Training is learned behaviour; reflexes and instinctive responses are innate.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is an example of territorial behaviour of animals?",
+   "options": [
+    "A male robin threatening an intruder",
+    "Fixed action of zebra fish to find a mate",
+    "Penguins huddling to reduce heat loss",
+    "Honeybees nesting in a tree"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Threatening an intruder defends a territory; huddling is thermoregulation.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A mammal moves from a cold highland to a hot lowland. Which combination of responses will help it avoid overheating?",
+   "options": [
+    "Vasoconstriction, shivering, raised hairs",
+    "Vasodilation, sweating, seeking shade",
+    "Reduced sweating, vasoconstriction, hibernation",
+    "Increased metabolic heat production only"
+   ],
+   "correct": "B",
+   "explanation": "Heat loss needs vasodilation, sweating/evaporation and behaviour such as shade-seeking. The other combinations conserve or produce heat."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Blood glucose falls after long exercise. The correct hormonal response is:",
+   "options": [
+    "More insulin, glucose converted to glycogen",
+    "More glucagon, glycogen hydrolysed to glucose in the liver",
+    "Less glucagon, glycogen stored",
+    "Insulin released to hydrolyse glycogen"
+   ],
+   "correct": "B",
+   "explanation": "Low glucose stimulates glucagon, which promotes glycogen breakdown to glucose. Insulin acts when glucose is high and promotes storage."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two mammals have the same shape but one is much smaller. Compared with the larger, the smaller will generally have:",
+   "options": [
+    "Lower SA:V and lower metabolic rate per gram",
+    "Higher SA:V, faster heat loss and higher metabolic rate per gram",
+    "Same SA:V and same heat loss",
+    "Higher SA:V but slower heat loss"
+   ],
+   "correct": "B",
+   "explanation": "Smaller size means higher surface-area-to-volume ratio, faster heat loss per mass and higher mass-specific metabolic rate to replace heat."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An insect life cycle is egg -> larva -> pupa -> adult, and moulting is controlled by ecdysone. If ecdysone action is blocked, the most likely result is:",
+   "options": [
+    "Normal metamorphosis continues faster",
+    "Moulting/metamorphosis is disrupted and development stalls",
+    "The insect becomes homeothermic",
+    "Fertilization becomes external"
+   ],
+   "correct": "B",
+   "explanation": "Ecdysone regulates moulting and metamorphosis, so blocking it disrupts stage changes. It does not change temperature regulation or fertilization type."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which comparison of reproduction is correct?",
+   "options": [
+    "Frog: internal fertilization, shelled egg; Bird: external fertilization",
+    "Rat: placenta and live birth; Crocodile: internal fertilization and eggs laid on land",
+    "Bird: tadpole stage; Rat: egg-laying",
+    "Crocodile: milk feeding; Frog: incubation of shelled eggs"
+   ],
+   "correct": "B",
+   "explanation": "Rats are placental live-bearers; crocodiles fertilize internally and lay eggs. Frogs fertilize externally with tadpoles; birds lay/incubate shelled eggs and do not have tadpoles."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A female insect lays eggs only on one plant species without learning as an adult, while a bird learns to avoid a bitter-tasting insect after one experience. These are respectively:",
+   "options": [
+    "Both innate",
+    "Innate behaviour and learned behaviour",
+    "Both learned",
+    "Habituation and circadian rhythm"
+   ],
+   "correct": "B",
+   "explanation": "Unlearned, gene-determined host choice is innate/instinctive; avoiding after experience is learned. Habituation and circadian rhythm describe different patterns."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In negative feedback control of body temperature, the correct order is:",
+   "options": [
+    "Effector -> stimulus -> receptor -> control centre -> response",
+    "Stimulus -> receptor -> control centre (hypothalamus) -> effector -> response",
+    "Control centre -> stimulus -> effector -> receptor -> response",
+    "Response -> effector -> stimulus -> receptor -> control centre"
+   ],
+   "correct": "B",
+   "explanation": "Change (stimulus) is sensed by receptors, hypothalamus coordinates, effectors such as sweat glands/muscles/blood vessels respond and reverse the change."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which animal is correctly matched with its group and temperature regulation?",
+   "options": [
+    "Bird - vertebrate - homeothermic",
+    "Grasshopper - vertebrate - homeothermic",
+    "Frog - invertebrate - poikilothermic",
+    "Rat - invertebrate - ectothermic"
+   ],
+   "correct": "A",
+   "explanation": "Birds are vertebrates and homeothermic like mammals. Grasshoppers are invertebrates, frogs are vertebrates but poikilothermic, rats are vertebrate homeotherms."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A farmer protects bees and ladybird beetles but controls locusts and Anopheles mosquitoes. The biological basis is that insects can be:",
+   "options": [
+    "Only harmful",
+    "Beneficial as pollinators/biological control agents and harmful as crop pests/disease vectors",
+    "Beneficial only as food",
+    "Harmful only in the tropics"
+   ],
+   "correct": "B",
+   "explanation": "The unit stresses both sides: pollination, products and biological control versus crop destruction and disease transmission."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Chicken egg formation is disrupted so albumen is almost absent but shell forms normally. The oviduct region most likely affected is the:",
+   "options": [
+    "Infundibulum",
+    "Magnum",
+    "Uterus/shell gland",
+    "Ovary"
+   ],
+   "correct": "B",
+   "explanation": "Magnum secretes albumen. Infundibulum is fertilization site, uterus forms shell, ovary releases ovum; normal shell points away from uterus."
+  }
+ ],
+ "id": 27
+}

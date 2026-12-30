@@ -1,0 +1,567 @@
+{
+ "title": "Motion in One and Two Dimensions",
+ "subject": "Physics",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 3",
+ "unitTitle": "Motion in One and Two Dimensions",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Physics Student Textbook 2023 (ISBN 978-99990-0-034-5), Unit 3 End of Unit Questions (book pp. 92-94), answered by pika; the velocity-time graph in Q13 is described in words with its values, and sketch parts are answered by describing the sketch/graph. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "1. Which one of the following pairs of concepts cannot both simultaneously be constant and non-zero for a body?",
+   "options": [
+    "The speed and velocity",
+    "Magnitude of acceleration and acceleration",
+    "Total distance and displacement",
+    "Velocity and acceleration"
+   ],
+   "correct": "D",
+   "explanation": "If acceleration is constant and non-zero, velocity changes every second, so velocity cannot also be constant. Speed and velocity can both be constant (straight-line uniform motion), and acceleration and its magnitude can both be constant (uniformly accelerated motion)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. Can an object can have variable speed but constant velocity? Explain.",
+   "modelAnswer": "No. Speed is the magnitude of velocity. If velocity is constant, its magnitude is fixed, so the speed cannot vary. Book slip: 'Can an object can have' has a repeated 'can'."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. Can an object can have constant speed but variable velocity? Explain.",
+   "modelAnswer": "Yes. Velocity includes direction. In uniform circular motion the speed is constant but the direction changes continuously, so the velocity changes. Book slip: repeated 'can' as in Q2."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. What do you mean by motion in one and two dimensions? Give examples of each type.",
+   "modelAnswer": "Motion in one dimension is motion along a straight line, described by one coordinate: e.g. a car on a straight road, a freely falling stone. Motion in two dimensions is motion in a plane, needing two coordinates: e.g. a body moving in a circular path, a boat crossing a river, an object moving on a curved track."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. Can the displacement be greater than the distance travelled by an object? Give reason.",
+   "modelAnswer": "No. Displacement is the straight-line change of position from start to finish, the shortest path between the two points. Distance travelled is the actual path length, which is equal to the displacement magnitude only for straight motion without turning back, and greater otherwise."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. Can the direction of velocity of an object change, while its acceleration is constant? Explain with example.",
+   "modelAnswer": "Yes. Example: a stone thrown vertically upward. Acceleration is constant (g downward) the whole time, but velocity points up while rising, is zero at the top, and points down while falling - its direction reverses."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. Is it possible for a body to be accelerated without speeding up or slowing down? If so, give an example.",
+   "modelAnswer": "Yes. In uniform circular motion the speed is constant, but the direction of velocity changes continuously, so there is centripetal acceleration a_c = v^2/r directed toward the centre. The body accelerates without its speed changing."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. To get to school, a girl walks 1 km North in 15 minutes. She then walks 200 m South-west in 160 seconds. What is the girl's average velocity for her walk to school?",
+   "modelAnswer": "Resolve the second walk: 200 m south-west has components 200 cos45 = 141 m south and 141 m west. Net displacement: north component = 1000 - 141 = 859 m north; west component = 141 m. Magnitude = sqrt(859^2 + 141^2) = 870 m, at angle arctan(141/859) = 9.4 degrees west of north. Total time = 15 x 60 + 160 = 1060 s. Average velocity = displacement/time = 870/1060 = 0.82 m/s at 9.4 degrees west of north."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. Very large magnitude of acceleration can be achieved in some devices such as in a gun. A bullet in a gun is accelerated from the firing chamber to the end of the barrel at an average rate of 6.20 x 10^5 m/s^2 for 8.10 x 10^-4 s. What is its muzzle velocity (that is, its final velocity)?",
+   "modelAnswer": "Starting from rest, v = u + at = 0 + (6.20 x 10^5)(8.10 x 10^-4) = 502 m/s. Book slip: the two numbers are overprinted in bold in the book and hard to read; they are 6.20 x 10^5 m/s^2 and 8.10 x 10^-4 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "10. It is very common for drivers when they enter the express road, they increase their speed. While entering to the express road on its travel from Addis Ababa to Adama, a car accelerates from rest at a rate of 2.40 m/s^2 for 12.0 s. (a) Draw a sketch of the situation. (b) List the knowns in this problem. (c) How far does the car travel in those 12.0 s? (d) What is the car's final velocity?",
+   "modelAnswer": "(a) Sketch: car at rest at the toll/entry point, arrow in direction of travel growing longer as it speeds up along the straight express road. (b) Knowns: u = 0, a = 2.40 m/s^2, t = 12.0 s. (c) s = ut + (1/2)at^2 = 0 + 0.5 x 2.40 x (12.0)^2 = 173 m. (d) v = u + at = 0 + 2.40 x 12.0 = 28.8 m/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. A particle moving at 25 m/s in a straight line slows uniformly at a rate of 2 m/s every second. In an interval of 10 s, find: (a) the acceleration, (b) the final velocity, (c) the distance moved.",
+   "modelAnswer": "(a) Slowing by 2 m/s each second means a = -2 m/s^2 (deceleration of 2 m/s^2). (b) v = u + at = 25 - 2 x 10 = 5 m/s. (c) s = ut + (1/2)at^2 = 25 x 10 - 0.5 x 2 x 100 = 250 - 100 = 150 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "12. At the instant the traffic light turns green, an automobile starts moving with a constant acceleration of 5.0 m/s^2. At the same instant a truck, travelling with a constant speed of 10 m/s, overtakes and passes the automobile. (a) How far beyond the traffic signal will the automobile overtake the truck? (b) How fast will the automobile be at that instant?",
+   "modelAnswer": "Let t be the time until they meet again. Automobile: s = (1/2)(5.0)t^2 = 2.5t^2. Truck: s = 10t. Equal distances: 2.5t^2 = 10t, so t = 4.0 s. (a) s = 10 x 4.0 = 40 m beyond the signal. (b) v = u + at = 0 + 5.0 x 4.0 = 20 m/s (twice the truck's speed)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "13. Describe the motion in each interval of the velocity-time graph shown in the figures below. [Figure 3.22: velocity in m/min against time in min. The graph rises in a straight line from 0 at t = 0 to 60 m/min at t = 10 min, stays at 60 until t = 15 min, falls in a straight line crossing zero at t = 30 min and reaching -40 m/min at t = 40 min, then rises in a straight line back to 0 at about t = 55 min.]",
+   "modelAnswer": "0-10 min: velocity increases uniformly from 0 to 60 m/min - uniform acceleration in the positive direction. 10-15 min: velocity constant at 60 m/min - uniform motion, zero acceleration. 15-30 min: velocity decreases uniformly to zero - uniform deceleration, still moving forward. 30-40 min: velocity becomes negative and grows in magnitude to -40 m/min - the object moves in the reverse direction, speeding up backwards (same acceleration as before). 40-55 min: velocity rises from -40 to 0 - still moving backwards but slowing down, coming to rest at about 55 min. The slope of each part gives the acceleration; the area under the graph gives displacement."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "14. On its way along a straight line, a car starts from rest and accelerated at a rate of 2.5 m/s^2 for 10 s. It maintained its speed for further 5 s and decelerated by 0.5 m/s^2 to come to rest. What is the time taken for the entire motion? How far did it travel? Draw the position vs time, and velocity vs time graph of the motion of the car.",
+   "modelAnswer": "Stage 1 (accelerating): v = 0 + 2.5 x 10 = 25 m/s; s1 = 0.5 x 2.5 x 100 = 125 m. Stage 2 (constant speed): s2 = 25 x 5 = 125 m. Stage 3 (decelerating at 0.5 m/s^2 from 25 m/s): time = 25/0.5 = 50 s; s3 = v^2/(2a) = 625/1 = 625 m. Total time = 10 + 5 + 50 = 65 s. Total distance = 125 + 125 + 625 = 875 m. Graphs: velocity-time rises in a straight line to 25 m/s at 10 s, flat to 15 s, then falls in a straight line to zero at 65 s; position-time curves upward (steepening) to 10 s, straight line 10-15 s, then curves flattening to 875 m at 65 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "15. On a user's manual of a motorbike you see a specification labeled as 'the bike can accelerate to 100 km/h from rest in 4 seconds.' A) what can you say about the maximum average acceleration of the bike? B) How far does it travel in this time?",
+   "modelAnswer": "100 km/h = 100/3.6 = 27.8 m/s. A) Average acceleration a = (v - u)/t = 27.8/4 = 6.94 m/s^2, about 0.71g - very large for a road vehicle. B) Assuming uniform acceleration, s = average velocity x t = (0 + 27.8)/2 x 4 = 55.6 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "16. The head quarter of Commercial Bank of Ethiopia having a height of 198 m is the tallest building in Ethiopia and one of the top ten tallest buildings in Africa. If the engineer's helmet is suddenly dropped from the roof during the final topping, A) How long does it take for the helmet to reach the ground? B) If someone needs to throw the helmet up to the top, what minimum initial velocity is needed? Can this initial velocity be achieved by a human being? (neglect air resistance in all cases)",
+   "modelAnswer": "Take g = 9.8 m/s^2. A) h = (1/2)gt^2 gives t = sqrt(2h/g) = sqrt(2 x 198/9.8) = 6.36 s. B) To just reach 198 m, v^2 = 2gh, so v = sqrt(2 x 9.8 x 198) = 62.3 m/s = 224 km/h. No human can throw at 224 km/h (the fastest human throws are under about 45 m/s), so it cannot be achieved by a human being. Book slip: the photograph is also labelled Figure 3.22, the same number as the graph in Q13."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "17. A stone strikes the ground with a speed of 25 m/s. (a) From what height was it released? (b) How long was it falling? (c) If the stone is thrown down with a speed of 10 m/s from the same height, then what will be its speed just before hitting the ground?",
+   "modelAnswer": "Take g = 9.8 m/s^2, released from rest. (a) v^2 = 2gh gives h = 25^2/(2 x 9.8) = 31.9 m. (b) t = v/g = 25/9.8 = 2.55 s. (c) v^2 = u^2 + 2gh = 10^2 + 25^2 = 725, so v = 26.9 m/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "18. Calculate the height of a building if it takes 4.0 s for a ball to reach to the ground when it is thrown straight up from the top of the building with an initial velocity of 8.0 m/s. (Sketch the motion diagram.)",
+   "modelAnswer": "Take upward as positive, g = 9.8 m/s^2. Displacement in 4.0 s: y = ut - (1/2)gt^2 = 8.0 x 4.0 - 0.5 x 9.8 x 16 = 32 - 78.4 = -46.4 m. The negative sign means the ball ends 46.4 m below the starting point, so the building is 46.4 m high. Motion diagram: ball rises slowing down, stops momentarily, falls back past the roof speeding up, hits the ground at 4.0 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "19. A kangaroo can vertically jump over an object 2.5 m high. A. What is its initial vertical speed to reach this height? B. How long will it stay in the air if it is jumping on a level ground?",
+   "modelAnswer": "Take g = 9.8 m/s^2. A) v^2 = u^2 - 2gh with v = 0 at the top: u = sqrt(2gh) = sqrt(2 x 9.8 x 2.5) = 7.0 m/s. B) Time up = u/g = 7.0/9.8 = 0.71 s; total air time = 2 x 0.71 = 1.43 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "20. Calculate the magnitude of the acceleration of a particle moving in a circle of radius r = 0.5 m with a constant speed of 10 m/s.",
+   "modelAnswer": "Centripetal acceleration a_c = v^2/r = 10^2/0.5 = 200 m/s^2, directed toward the centre of the circle."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "21. A 0.525 kg ball is attached to a 1.25 m string and swings in a circular path, making 2.00 revolutions per second. The angle of the string is nearly horizontal. Find the tension in the string.",
+   "modelAnswer": "Frequency f = 2.00 rev/s, so angular velocity omega = 2 pi f = 4 pi rad/s. Centripetal acceleration a_c = omega^2 r = (4 pi)^2 x 1.25 = 197 m/s^2. The tension provides the centripetal force: T = m a_c = 0.525 x 197 = 104 N."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "22. A 0.525 kg ball is attached to a 1.25 m string and swings in a circular path. The angle of the string away from vertical is 30.0 degrees. Find the centripetal force acting on the ball and the speed of the ball.",
+   "modelAnswer": "Conical pendulum: tan(theta) = a_c/g, so a_c = g tan30 = 9.8 x 0.577 = 5.66 m/s^2. Centripetal force F_c = m a_c = 0.525 x 5.66 = 2.97 N (equivalently mg tan30). Radius of circle r = L sin30 = 1.25 x 0.5 = 0.625 m. Speed v = sqrt(a_c r) = sqrt(5.66 x 0.625) = 1.88 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Average acceleration is defined as:",
+   "options": [
+    "distance divided by time",
+    "change in velocity divided by time interval",
+    "velocity divided by distance",
+    "speed divided by mass"
+   ],
+   "correct": "B",
+   "explanation": "a_av = (v_f - v_i)/Delta t. Distance/time is average speed; the others are not acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Instantaneous acceleration is found by taking the time interval Delta t:",
+   "options": [
+    "very large",
+    "approaching zero",
+    "equal to one second",
+    "equal to the period"
+   ],
+   "correct": "B",
+   "explanation": "a_ins = limit of Delta v/Delta t as Delta t approaches zero - the acceleration at one specific instant."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A car accelerates uniformly from rest at 3 m/s^2. Its velocity after 4 s is:",
+   "options": [
+    "7 m/s",
+    "12 m/s",
+    "24 m/s",
+    "1.33 m/s"
+   ],
+   "correct": "B",
+   "explanation": "v = u + at = 0 + 3 x 4 = 12 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The slope of a displacement-time graph gives:",
+   "options": [
+    "acceleration",
+    "velocity",
+    "distance",
+    "force"
+   ],
+   "correct": "B",
+   "explanation": "Slope = change in displacement / change in time = velocity. Slope of a velocity-time graph gives acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The area between a velocity-time graph and the time axis gives:",
+   "options": [
+    "acceleration",
+    "speed",
+    "displacement",
+    "momentum"
+   ],
+   "correct": "C",
+   "explanation": "Area = velocity x time summed over the interval = displacement (areas below the axis count negative)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A stone is dropped from rest. Neglecting air resistance, after 2 s its speed is about (g = 9.8 m/s^2):",
+   "options": [
+    "4.9 m/s",
+    "9.8 m/s",
+    "19.6 m/s",
+    "39.2 m/s"
+   ],
+   "correct": "C",
+   "explanation": "v = gt = 9.8 x 2 = 19.6 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Terminal velocity means the falling object:",
+   "options": [
+    "has maximum acceleration",
+    "no longer speeds up; its acceleration is zero",
+    "is at rest",
+    "moves upward"
+   ],
+   "correct": "B",
+   "explanation": "At terminal velocity air resistance balances weight, net force and acceleration are zero, and velocity stays constant."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In uniform circular motion, the direction of the centripetal acceleration is:",
+   "options": [
+    "along the tangent",
+    "away from the centre",
+    "toward the centre",
+    "along the velocity"
+   ],
+   "correct": "C",
+   "explanation": "Centripetal means centre-seeking: a_c = v^2/r always points toward the centre, perpendicular to the tangential velocity."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A wheel makes 5 revolutions per second. Its angular velocity is:",
+   "options": [
+    "5 rad/s",
+    "10 pi rad/s",
+    "2 pi rad/s",
+    "25 rad/s"
+   ],
+   "correct": "B",
+   "explanation": "omega = 2 pi f = 2 pi x 5 = 10 pi rad/s (about 31.4 rad/s)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A point on a rim of radius 0.5 m moves with angular velocity 4 rad/s. Its tangential speed is:",
+   "options": [
+    "8 m/s",
+    "2 m/s",
+    "0.5 m/s",
+    "4 m/s"
+   ],
+   "correct": "B",
+   "explanation": "v = omega r = 4 x 0.5 = 2 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For a car on a banked road without friction, tan(theta) equals:",
+   "options": [
+    "rg/v^2",
+    "v^2/(rg)",
+    "v/(rg)",
+    "mg/v^2"
+   ],
+   "correct": "B",
+   "explanation": "Resolving the normal reaction: N sin(theta) = mv^2/r and N cos(theta) = mg; dividing gives tan(theta) = v^2/(rg)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Stopping distance of a car is:",
+   "options": [
+    "reaction distance only",
+    "braking distance only",
+    "reaction distance + braking distance",
+    "velocity x acceleration"
+   ],
+   "correct": "C",
+   "explanation": "Stopping distance = reaction distance (vt while the driver reacts) + braking distance (v^2/(2 mu g))."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which equation is correct for uniformly accelerated motion?",
+   "options": [
+    "v^2 = u^2 + 2as",
+    "s = vt + at",
+    "v = u + s/t",
+    "a = v x t"
+   ],
+   "correct": "A",
+   "explanation": "v^2 = u^2 + 2as is one of the equations of motion; it is the one without time."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A ball thrown vertically upward reaches its highest point. At that instant its:",
+   "options": [
+    "velocity and acceleration are both zero",
+    "velocity is zero but acceleration is g downward",
+    "acceleration is zero but velocity is maximum",
+    "velocity is g downward"
+   ],
+   "correct": "B",
+   "explanation": "At the top v = 0 momentarily, but gravity still acts, so acceleration remains g downward throughout the flight."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Angular displacement theta, arc length s and radius r are related by:",
+   "options": [
+    "theta = r/s",
+    "theta = s/r",
+    "s = theta/r",
+    "r = s theta"
+   ],
+   "correct": "B",
+   "explanation": "Theta in radians = arc length divided by radius: theta = s/r, so s = r theta."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Given A = ai + bj + 2k and B = 4i + 2j - 4k. What must be the value of 'a' and 'b', respectively, for the two vectors to be parallel?",
+   "options": [
+    "-2 and -1",
+    "2 and 1",
+    "-1 and -2",
+    "1 and 2"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). a/4=b/2=2/(-4)=-1/2, so a=-2, b=-1.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "For what value of 'a' are the two vectors A = ai + 2j + 5k and B = (1/2)i + 6j + 2k orthogonal to each other?",
+   "options": [
+    "1",
+    "-44",
+    "-1",
+    "4"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Dot product a/2+12+10=0 gives a=-44.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the area of a parallelogram formed by vectors A = 2i - j + k and B = 3i + 2j - 3k?",
+   "options": [
+    "√111",
+    "√121",
+    "√131",
+    "√141"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). A×B=i+9j+7k, magnitude √(1+81+49)=√131.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the magnitude of A·(A×B) if θ is the angle between vector A and vector B?",
+   "options": [
+    "BA sinθ",
+    "BA² sinθ",
+    "B²A sinθ",
+    "zero"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). A×B is perpendicular to A, so dot product is zero.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following vector properties is WRONG?",
+   "options": [
+    "Scalar product is commutative.",
+    "Vector addition is associative.",
+    "Both scalar and vector products are distributive over addition & subtraction.",
+    "The magnitudes of A×B and B×A are different."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). A×B and B×A have equal magnitude, opposite direction, so D is false.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A particle starts from rest, accelerates at 2 m/s^2 for 5 s, then moves at constant velocity for 5 s. The total distance travelled is:",
+   "options": [
+    "50 m",
+    "75 m",
+    "100 m",
+    "25 m"
+   ],
+   "correct": "B",
+   "explanation": "Stage 1: s = 0.5 x 2 x 25 = 25 m, reaching v = 10 m/s. Stage 2: s = 10 x 5 = 50 m. Total = 75 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A stone thrown vertically upward at 20 m/s returns to the thrower's hand after about (g = 10 m/s^2):",
+   "options": [
+    "1 s",
+    "2 s",
+    "4 s",
+    "8 s"
+   ],
+   "correct": "C",
+   "explanation": "Time to top = u/g = 2 s; total time up and down = 4 s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A car moving at 20 m/s brakes with deceleration 5 m/s^2. Its braking distance is:",
+   "options": [
+    "20 m",
+    "40 m",
+    "80 m",
+    "4 m"
+   ],
+   "correct": "B",
+   "explanation": "s = v^2/(2a) = 400/10 = 40 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two points on a rotating disc are at radii r and 2r. The ratio of their centripetal accelerations (inner : outer) is:",
+   "options": [
+    "1 : 2",
+    "2 : 1",
+    "1 : 4",
+    "1 : 1"
+   ],
+   "correct": "A",
+   "explanation": "Both share the same omega; a_c = omega^2 r, so acceleration is proportional to radius: outer point has twice the acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A body in uniform circular motion of radius 2 m has period 4 s. Its speed is:",
+   "options": [
+    "pi m/s",
+    "2 pi m/s",
+    "4 pi m/s",
+    "0.5 pi m/s"
+   ],
+   "correct": "A",
+   "explanation": "v = 2 pi r/T = 2 pi x 2/4 = pi m/s (about 3.14 m/s)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The velocity-time graph of an object is a straight line from (0, 10 m/s) to (5 s, 30 m/s). The displacement in 5 s is:",
+   "options": [
+    "100 m",
+    "150 m",
+    "50 m",
+    "200 m"
+   ],
+   "correct": "A",
+   "explanation": "Area under graph = average velocity x time = (10 + 30)/2 x 5 = 100 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A ball is dropped from a height of 45 m. Taking g = 10 m/s^2, it hits the ground after:",
+   "options": [
+    "2 s",
+    "3 s",
+    "4.5 s",
+    "9 s"
+   ],
+   "correct": "B",
+   "explanation": "h = 0.5 g t^2 gives 45 = 5t^2, t^2 = 9, t = 3 s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "For a conical pendulum, as the angle with the vertical increases, the speed of the ball:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct": "B",
+   "explanation": "tan(theta) = v^2/(rg) with r also growing with theta; larger angle needs larger centripetal acceleration, so speed increases."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An object moves with constant acceleration. Which statement is always true?",
+   "options": [
+    "Its speed changes by equal amounts in equal times",
+    "Its velocity changes by equal amounts in equal times",
+    "Its displacement is proportional to time",
+    "Its direction never changes"
+   ],
+   "correct": "B",
+   "explanation": "Constant acceleration means equal changes of velocity (vector) in equal times. Speed need not change uniformly (e.g. circular or vertical motion), and direction can change."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A train accelerates uniformly from 10 m/s to 30 m/s in 10 s. The distance covered is:",
+   "options": [
+    "200 m",
+    "300 m",
+    "400 m",
+    "100 m"
+   ],
+   "correct": "A",
+   "explanation": "s = average velocity x t = (10 + 30)/2 x 10 = 200 m."
+  }
+ ],
+ "id": 32
+}

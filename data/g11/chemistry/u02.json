@@ -1,0 +1,694 @@
+{
+ "title": "Chemical Bonding",
+ "subject": "Chemistry",
+ "grade": "11",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 11 Unit 2",
+ "unitTitle": "Chemical Bonding",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 11 Chemistry Student Textbook 2023, Unit 2 review (book pp. 142-143), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not a property of ionic bonds?",
+   "options": [
+    "loss of electrons",
+    "gain of electrons",
+    "sharing of electrons",
+    "transfering of electrons"
+   ],
+   "correct": "C",
+   "explanation": "Ionic bonding involves transfer of electrons: one atom loses electrons and the other gains them. Sharing of electrons is covalent bonding, not ionic. (The book spells it 'transfering'.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which one of the following does not comply with the octet rule?",
+   "options": [
+    "PCl3",
+    "CBr4",
+    "NF3",
+    "AsF5"
+   ],
+   "correct": "D",
+   "explanation": "In AsF5 arsenic has 5 bonds = 10 electrons around it, an expanded octet. In PCl3, CBr4 and NF3 the central atom has exactly 8 electrons (P and N also carry a lone pair)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "A pi bond is the result of the:",
+   "options": [
+    "overlap of two s orbitals",
+    "overlap of an s and a p orbital",
+    "overlap of two p orbitals along their axes",
+    "sidewise overlap of two parallel p orbitals"
+   ],
+   "correct": "D",
+   "explanation": "A pi bond forms by sidewise (lateral) overlap of parallel p orbitals, with electron density above and below the bond axis. Head-on overlap along the axis, including s-s, s-p and p-p along the axis, gives sigma bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The maximum number of hydrogen bonds that a molecule of water can have is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": "D",
+   "explanation": "A water molecule can donate 2 hydrogen bonds through its two H atoms and accept 2 through the two lone pairs on oxygen: 4 in total, as in ice."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is planar?",
+   "options": [
+    "NO3-",
+    "H3O+",
+    "SO3^2-",
+    "PF3"
+   ],
+   "correct": "A",
+   "explanation": "NO3- has 3 bonding domains and no lone pair on N: trigonal planar. H3O+, SO3^2- and PF3 each have a lone pair on the central atom, giving trigonal pyramidal (non-planar) shapes."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Among the following mixtures dipole-dipole as the major interaction is present in:",
+   "options": [
+    "benzene and ethanol",
+    "acetonitrile and acetone",
+    "KCl and water",
+    "benzene and carbon tetrachloride"
+   ],
+   "correct": "B",
+   "explanation": "Acetonitrile and acetone are both polar molecules with no O-H/N-H hydrogen bonding between them, so dipole-dipole attraction dominates. KCl in water is ion-dipole; benzene with CCl4 is London dispersion; ethanol mixtures are dominated by hydrogen bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The main axis of a diatomic molecule is Z. Atomic orbitals px and py overlap to form which of the following orbital?",
+   "options": [
+    "pi-molecular orbital",
+    "sigma-molecular orbital",
+    "delta-molecular orbital",
+    "no bond will form"
+   ],
+   "correct": "A",
+   "explanation": "With the bond axis as Z, px and py are perpendicular to the axis, so their sidewise overlap gives a pi molecular orbital. A sigma orbital needs head-on overlap along Z (for example pz with pz); delta orbitals need d orbitals."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The structure of IF7 is:",
+   "options": [
+    "pentagonal bipyramid",
+    "square pyramid",
+    "trigonal bipyramid",
+    "octahedral"
+   ],
+   "correct": "A",
+   "explanation": "IF7 has 7 bonding pairs and no lone pair on iodine, so VSEPR gives a pentagonal bipyramidal shape (5 F around the middle, 1 above, 1 below). Square pyramidal is 5 bonds + 1 lone pair; trigonal bipyramidal is 5 domains; octahedral is 6."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "In which of the following molecule is a co-ordinate covalent bond present?",
+   "options": [
+    "F2",
+    "O3",
+    "NH3",
+    "CCl4"
+   ],
+   "correct": "B",
+   "explanation": "In the Lewis structure of ozone, O3, one O-O bond is drawn as a coordinate (dative) bond, with both electrons supplied by the central oxygen. F2, NH3 and CCl4 are drawn with ordinary shared pairs only."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "In which of the following compounds are 8 valence electrons present in every atom?",
+   "options": [
+    "IF7",
+    "C2H4",
+    "SiF4",
+    "KH"
+   ],
+   "correct": "C",
+   "explanation": "In SiF4 silicon has 4 bonds (8 electrons) and each fluorine has 1 bond + 3 lone pairs (8 electrons). In IF7 iodine has 14 electrons around it; in C2H4 and KH hydrogen has only 2 electrons (a duet, not an octet)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Molecules are held together in a crystal by:",
+   "options": [
+    "hydrogen bonds",
+    "electrostatic attraction",
+    "Van der Waal's attraction",
+    "dipole-dipole attraction"
+   ],
+   "correct": "C",
+   "explanation": "In a molecular crystal the molecules are held to each other by weak van der Waals attractions, while the strong covalent bonds are inside each molecule. Hydrogen bonds and dipole-dipole forces are specific kinds of intermolecular attraction, but the book's general answer for molecular crystals is van der Waals attraction; electrostatic attraction between ions holds ionic crystals together."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Find the molecule with the maximum dipole moment:",
+   "options": [
+    "CH4",
+    "NH3",
+    "CO2",
+    "NF3"
+   ],
+   "correct": "B",
+   "explanation": "NH3 is trigonal pyramidal and its bond dipoles add up to a large net dipole (about 1.47 D). CH4 (tetrahedral) and CO2 (linear) have zero net dipole by symmetry. In NF3 the N-F bond dipoles partly oppose the lone-pair effect, giving a much smaller dipole (about 0.24 D)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the molecules does not have a permanent dipole moment?",
+   "options": [
+    "SO3",
+    "SO2",
+    "H2S",
+    "CS2"
+   ],
+   "correct": "A",
+   "explanation": "Book slip: two options are correct. SO3 is trigonal planar, so its three S-O bond dipoles cancel and it has no permanent dipole - and CS2 is linear (S=C=S), so its bond dipoles also cancel and it too has no permanent dipole. SO2 (bent) and H2S (bent) are polar. Option A is marked here, but D is equally correct as printed."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The F-S-F bond angles in SF6 are ______.",
+   "options": [
+    "109 degrees 28'",
+    "120 degrees only",
+    "90 degrees and 120 degrees",
+    "90 degrees and 180 degrees"
+   ],
+   "correct": "D",
+   "explanation": "SF6 is octahedral: neighbouring F atoms are at 90 degrees to each other and opposite F atoms at 180 degrees. 109 degrees 28' is tetrahedral; 120 degrees belongs to trigonal planar / trigonal bipyramidal equatorial positions."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "A neutral molecule having the general formula AB3 has two unshared pair of electrons on A. What is the hybridization of A?",
+   "options": [
+    "sp",
+    "sp2",
+    "sp3",
+    "sp3d"
+   ],
+   "correct": "D",
+   "explanation": "A has 3 bonding pairs + 2 lone pairs = 5 electron domains, which needs 5 hybrid orbitals: sp3d (trigonal bipyramidal electron geometry, T-shaped molecule, like ClF3). sp = 2 domains, sp2 = 3, sp3 = 4."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write Lewis dot symbols for the following atoms and ions: Mg, Na, B, N, Br, Be, Li+, Cl-, O2-, Mg2+ and N3-",
+   "modelAnswer": "Dots = valence electrons. Mg: 2 dots. Na: 1 dot. B: 3 dots. N: 5 dots (one pair + three single). Br: 7 dots (three pairs + one single). Be: 2 dots. Li+: 0 dots (Li loses its one valence electron; symbol in brackets with + charge). Cl-: 8 dots (four pairs, octet, in brackets with - charge). O2-: 8 dots (octet, 2- charge). Mg2+: 0 dots (both valence electrons lost, 2+ charge). N3-: 8 dots (octet, 3- charge)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List four major difference between sigma and pi bonds.",
+   "modelAnswer": "1. Formation: sigma by head-on (axial) overlap; pi by sidewise (lateral) overlap of parallel p orbitals. 2. Electron density: sigma density is concentrated on the bond axis between the nuclei; pi density lies above and below the axis, with a nodal plane through the axis. 3. Strength: sigma bonds are generally stronger than pi bonds because head-on overlap is greater. 4. Rotation: free rotation is possible around a single sigma bond, but rotation is restricted where a pi bond is present (as in C=C), because twisting would break the sidewise overlap. Also, a sigma bond can exist alone (single bond), while a pi bond only occurs together with a sigma bond (double/triple bonds)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Which one is stronger: sigma-bond or pi-bond? Why?",
+   "modelAnswer": "The sigma bond is stronger. Head-on overlap puts the electron density directly between the two nuclei, where it is attracted by both and shields their repulsion best; sidewise pi overlap is smaller and its density is off the axis, so the pi bond is weaker and breaks first in reactions."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain why a BeH2 molecule has a zero dipole moment although the Be-H bonds are polar?",
+   "modelAnswer": "BeH2 is linear (H-Be-H, 180 degrees). The two Be-H bond dipoles are equal in size and point in exactly opposite directions, so they cancel as vectors. The molecule as a whole has zero net dipole moment even though each bond is polar."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How can one non-polar molecule induce a dipole in a nearby non-polar molecule?",
+   "modelAnswer": "At any instant the electron cloud of a non-polar molecule is unevenly distributed, giving a temporary (instantaneous) dipole. This temporary dipole distorts (polarises) the electron cloud of a neighbouring molecule, inducing a dipole in it, and the two attract. These are London dispersion forces; they act between all molecules and grow stronger with more electrons / larger molecules."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Describe the change in hybridization of an aluminum atom (if any) during the reaction: AlCl3 + Cl- -> AlCl4-",
+   "modelAnswer": "In AlCl3 aluminium has 3 bonding domains and no lone pair: sp2 hybridised, trigonal planar, with an empty p orbital. It accepts a lone pair from Cl- (coordinate bond) to form AlCl4-, which has 4 bonding domains: sp3 hybridised, tetrahedral. So the hybridisation changes from sp2 to sp3."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Apart from tetrahedral geometry, another possible geometry for CH4 is square planar with the four H atoms at the corners of the square and C atom at its center. Explain why CH4 is not square planar?",
+   "modelAnswer": "The four bonding pairs around carbon repel each other and take the arrangement that keeps them farthest apart. In a tetrahedron all H-C-H angles are 109.5 degrees, while in square planar neighbouring angles would be only 90 degrees, bringing the pairs closer and increasing repulsion. VSEPR therefore predicts tetrahedral CH4, which is what is observed; carbon is sp3 hybridised with four equivalent bonds pointing to tetrahedron corners."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Sketch the bond moments and resultant dipole moments in the following molecules: H2O, PCl3, NH3, NF3",
+   "modelAnswer": "Described in words (arrows point from positive to negative end, towards the more electronegative atom): H2O is bent (about 104.5 degrees); both O-H bond moments point up towards O and add to a resultant pointing towards the oxygen/lone-pair side, so water is strongly polar. PCl3 is trigonal pyramidal; the three P-Cl moments point down towards the Cl base and add to a resultant along the pyramid axis towards the chlorines. NH3 is trigonal pyramidal; N-H moments point up towards N and the lone pair reinforces them, giving a large resultant towards nitrogen. NF3 is also trigonal pyramidal, but N-F moments point down towards the fluorines, opposing the lone-pair effect, so the resultant is very small."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the resonance structures for SO2, NO2 and NO3-.",
+   "modelAnswer": "SO2: two resonance forms; in one, S has a double bond to one O and a single bond to the other O (with formal charges), and in the second the double and single bonds swap sides; S keeps a lone pair and the molecule is bent. The real molecule is the average, with both S-O bonds equal. NO2: two resonance forms with the double bond to one O and single bond to the other, swapping sides; nitrogen carries the unpaired electron, and the molecule is bent. NO3-: three resonance forms; in each, N has one double bond to one O and single bonds to the other two O atoms, and the double bond rotates among the three oxygens. The real ion is trigonal planar with all three N-O bonds equal. (The book prints a stray 'S' after this question.)"
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair of elements is most likely to form an ionic compound?",
+   "options": [
+    "Carbon and oxygen",
+    "Sodium and chlorine",
+    "Nitrogen and hydrogen",
+    "Sulfur and oxygen"
+   ],
+   "correct": "B",
+   "explanation": "A metal (sodium) with a non-metal (chlorine) gives electron transfer and an ionic compound, NaCl. The other pairs are non-metal + non-metal, forming covalent compounds."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Lattice energy of an ionic compound generally increases when:",
+   "options": [
+    "ion charges decrease and ion sizes increase",
+    "ion charges increase and ion sizes decrease",
+    "the compound melts",
+    "ions are farther apart"
+   ],
+   "correct": "B",
+   "explanation": "Lattice energy grows with the product of the ion charges and shrinks as the distance between ion centres grows, so higher charges and smaller ions give a larger lattice energy."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which molecule has an incomplete octet on the central atom?",
+   "options": [
+    "CH4",
+    "NH3",
+    "BF3",
+    "H2O"
+   ],
+   "correct": "C",
+   "explanation": "In BF3 boron has only 3 bonds = 6 electrons around it, an incomplete octet, which is why BF3 accepts a lone pair. C in CH4, N in NH3 and O in H2O all have octets (counting lone pairs)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The shape of the NH4+ ion is:",
+   "options": [
+    "trigonal pyramidal",
+    "tetrahedral",
+    "square planar",
+    "trigonal planar"
+   ],
+   "correct": "B",
+   "explanation": "NH4+ has 4 bonding pairs and no lone pair on nitrogen, so it is tetrahedral with 109.5 degree angles. NH3 is trigonal pyramidal because it has a lone pair; NH4+ does not."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which molecule is non-polar although it contains polar bonds?",
+   "options": [
+    "H2O",
+    "NH3",
+    "CO2",
+    "HCl"
+   ],
+   "correct": "C",
+   "explanation": "CO2 is linear, so its two C=O bond dipoles cancel. H2O and NH3 are bent/pyramidal so their dipoles add; HCl is a single polar bond, so the molecule is polar."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The hybridisation of carbon in ethyne, C2H2, is:",
+   "options": [
+    "sp3",
+    "sp2",
+    "sp",
+    "sp3d"
+   ],
+   "correct": "C",
+   "explanation": "Each carbon in C2H2 has 2 electron domains (one triple bond counts as one domain, plus one C-H bond), so it is sp hybridised and the molecule is linear."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "How many sigma and pi bonds are in a molecule of ethene, C2H4?",
+   "options": [
+    "5 sigma, 1 pi",
+    "4 sigma, 2 pi",
+    "6 sigma, 0 pi",
+    "3 sigma, 3 pi"
+   ],
+   "correct": "A",
+   "explanation": "C2H4 has 4 C-H sigma bonds and the C=C double bond is 1 sigma + 1 pi, giving 5 sigma and 1 pi in total."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which substance has hydrogen bonding as a major intermolecular force?",
+   "options": [
+    "CH4",
+    "HCl",
+    "HF",
+    "H2S"
+   ],
+   "correct": "C",
+   "explanation": "Hydrogen bonding needs H attached to N, O or F. HF qualifies. CH4 has only dispersion forces; HCl and H2S have dipole-dipole forces but Cl and S are not electronegative/small enough for hydrogen bonding of this type."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Hydrogen bonds form when hydrogen is bonded to:",
+   "options": [
+    "any halogen",
+    "nitrogen, oxygen or fluorine",
+    "carbon or silicon",
+    "a metal"
+   ],
+   "correct": "B",
+   "explanation": "Only the small, highly electronegative N, O and F atoms polarise the H enough and provide a lone pair for hydrogen bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Metals conduct electricity in the solid state because:",
+   "options": [
+    "their ions move freely",
+    "delocalised electrons move through the lattice",
+    "they contain covalent molecules",
+    "their atoms are neutral and stationary"
+   ],
+   "correct": "B",
+   "explanation": "In metallic bonding the valence electrons are delocalised in a 'sea' around the metal cations and can move under a voltage. Ions in a solid ionic lattice cannot move, which is why ionic solids do not conduct."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A coordinate (dative) covalent bond is present in:",
+   "options": [
+    "CH4",
+    "NH4+",
+    "Cl2",
+    "CO2"
+   ],
+   "correct": "B",
+   "explanation": "In NH4+ the fourth N-H bond forms when NH3 donates its lone pair to H+, a coordinate bond (after formation all four bonds are identical). The others are ordinary shared-pair bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Resonance in the carbonate ion, CO3^2-, means that:",
+   "options": [
+    "the ion flips rapidly between three different structures",
+    "all three C-O bonds are equal and intermediate between single and double",
+    "one C-O bond is always double and shorter",
+    "carbon has an incomplete octet"
+   ],
+   "correct": "B",
+   "explanation": "The three resonance forms average out: experimentally all C-O bonds in CO3^2- are the same length, between single and double. The ion does not physically flip between structures."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "According to molecular orbital theory, the bond order of O2 is:",
+   "options": [
+    "1",
+    "1.5",
+    "2",
+    "3"
+   ],
+   "correct": "C",
+   "explanation": "O2 has 10 bonding and 6 antibonding valence electrons in MO theory: bond order = (10 - 6)/2 = 2, matching the double bond. The two unpaired antibonding electrons also explain why O2 is paramagnetic."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which crystal type typically has high melting point, is hard and brittle, and conducts electricity only when molten or dissolved?",
+   "options": [
+    "Molecular crystal",
+    "Ionic crystal",
+    "Metallic crystal",
+    "Covalent network crystal"
+   ],
+   "correct": "B",
+   "explanation": "These are the classic properties of ionic crystals such as NaCl: strong lattice forces, brittleness from like-charge repulsion when layers shift, and conduction only when ions become mobile."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which bond is the shortest and strongest?",
+   "options": [
+    "C-C single bond",
+    "C=C double bond",
+    "C triple bond C",
+    "All are equal"
+   ],
+   "correct": "C",
+   "explanation": "More shared pairs pull the nuclei closer and hold them more strongly: triple bonds are shorter and stronger than double, which are shorter and stronger than single bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which statement below CORRECTLY describes dipole-dipole forces? It is the force that exists",
+   "options": [
+    "between polar and non-polar molecules.",
+    "between non-polar molecules.",
+    "between polar molecules.",
+    "in all"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Dipole-dipole attractions act between polar molecules; non-polar molecules have only dispersion forces.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Comparing the forces between molecules of similar molar masses, which one of the following produces the weakest force?",
+   "options": [
+    "Van der Waals forces.",
+    "Ionic forces.",
+    "Hydrogen bonding.",
+    "Covalent bonds"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Weak van der Waals/dispersion forces are far weaker than hydrogen bonding, ionic forces or covalent bonds.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following organic compounds has the highest boiling point?",
+   "options": [
+    "Ethene",
+    "Ethanol",
+    "Ethane",
+    "Ethanal"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Ethanol hydrogen-bonds through its -OH group, giving it a much higher boiling point than the hydrocarbons or ethanal.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the cause of unusual high boiling points of HF, H2O and NH3?",
+   "options": [
+    "Induced dipole forces",
+    "Dipole-Dipole forces",
+    "Ion-dipole forces",
+    "Hydrogen bonding"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). H bonded to F, O or N forms strong hydrogen bonds between molecules, raising boiling points.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The molecule of BF3 has both bonding and lone pair of electrons. Based upon these electrons, which one is the CORRECT molecular geometry of the molecule of BF3?",
+   "options": [
+    "Square pyramidal",
+    "Square planar",
+    "Trigonal bipyramidal",
+    "Trigonal planar"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Boron in BF3 has three bonding pairs and no lone pair on B, so VSEPR gives trigonal planar geometry (120 degrees).",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which statement below CORRECTLY expresses hydrogen bonding? It is formed by bonding",
+   "options": [
+    "a hydrogen atom to an element such as oxygen.",
+    "a hydrogen atom to an element such as sodium.",
+    "two hydrogen atoms with unequal sharing of electrons.",
+    "two hydrogen atoms with equal sharing of electrons."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Hydrogen bonding involves H attached to a highly electronegative atom such as O, N or F interacting with a lone pair on another such atom.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "For the molecule XeF4, the shape and hybridisation of Xe are:",
+   "options": [
+    "tetrahedral, sp3",
+    "square planar, sp3d2",
+    "seesaw, sp3d",
+    "octahedral, sp3d2"
+   ],
+   "correct": "B",
+   "explanation": "XeF4 has 4 bonds + 2 lone pairs = 6 domains, sp3d2, octahedral electron geometry; the lone pairs go opposite each other, leaving a square planar molecule."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which has the largest dipole moment?",
+   "options": [
+    "BF3",
+    "CHCl3",
+    "CCl4",
+    "CO2"
+   ],
+   "correct": "B",
+   "explanation": "BF3 (trigonal planar), CCl4 (tetrahedral) and CO2 (linear) are symmetric, so their bond dipoles cancel. CHCl3 is tetrahedral but with different atoms, so the dipoles do not cancel and it is polar."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which ionic compound is expected to have the largest lattice energy?",
+   "options": [
+    "NaCl",
+    "KCl",
+    "MgO",
+    "CaS"
+   ],
+   "correct": "C",
+   "explanation": "Lattice energy rises with ion charge and falls with ion size. MgO has 2+/2- charges and small ions, beating NaCl and KCl (1+/1-) and CaS (2+/2- but larger ions)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The bond order and magnetic nature of O2+ are:",
+   "options": [
+    "2.5, paramagnetic",
+    "2, diamagnetic",
+    "1.5, paramagnetic",
+    "3, diamagnetic"
+   ],
+   "correct": "A",
+   "explanation": "O2 has bond order 2 with 2 unpaired antibonding electrons. Removing one antibonding electron to give O2+ raises the bond order to 2.5 and leaves 1 unpaired electron, so it is paramagnetic."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In CH3-CH=CH2 (propene), the numbers of sigma and pi bonds are:",
+   "options": [
+    "8 sigma, 1 pi",
+    "7 sigma, 2 pi",
+    "9 sigma, 0 pi",
+    "8 sigma, 2 pi"
+   ],
+   "correct": "A",
+   "explanation": "Propene: C-C single (1 sigma), C=C (1 sigma + 1 pi), and 6 C-H sigma bonds: total 8 sigma and 1 pi."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which species has an expanded octet and a see-saw shape?",
+   "options": [
+    "SF4",
+    "CH4",
+    "NH3",
+    "BF3"
+   ],
+   "correct": "A",
+   "explanation": "SF4 has 4 bonds + 1 lone pair on S (10 electrons, expanded octet), 5 domains, giving a see-saw shape. CH4 is tetrahedral, NH3 pyramidal, BF3 trigonal planar with an incomplete octet."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which liquid is expected to have the highest boiling point?",
+   "options": [
+    "CH4",
+    "HCl",
+    "H2O",
+    "H2S"
+   ],
+   "correct": "C",
+   "explanation": "Water has strong hydrogen bonding between molecules, needing much more energy to separate than the dipole-dipole forces in HCl/H2S or dispersion forces in CH4."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In the best Lewis structure of CO2, the formal charge on carbon is:",
+   "options": [
+    "+2",
+    "0",
+    "-2",
+    "-1"
+   ],
+   "correct": "B",
+   "explanation": "O=C=O: carbon has 4 valence electrons, 0 non-bonding and 4 bonds, so formal charge = 4 - (0 + 4) = 0. Each oxygen also has formal charge 0 in this structure."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The correct order of bond angles is:",
+   "options": [
+    "NH3 > CH4 > H2O",
+    "CH4 > NH3 > H2O",
+    "H2O > NH3 > CH4",
+    "CH4 > H2O > NH3"
+   ],
+   "correct": "B",
+   "explanation": "All are based on tetrahedral electron geometry. Lone pairs compress the angle: CH4 (no lone pair) 109.5 degrees > NH3 (one lone pair) about 107 degrees > H2O (two lone pairs) about 104.5 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A solid is soft, has a low melting point, does not conduct electricity in any state, and dissolves in benzene. It is most likely a:",
+   "options": [
+    "ionic crystal",
+    "metallic crystal",
+    "molecular crystal",
+    "covalent network crystal"
+   ],
+   "correct": "C",
+   "explanation": "Soft, low-melting, non-conducting and soluble in a non-polar solvent points to a molecular crystal held by weak van der Waals forces, like wax or iodine. Ionic and network crystals melt high; metals conduct as solids."
+  }
+ ],
+ "id": 29
+}

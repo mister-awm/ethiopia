@@ -3,8 +3,8 @@
  "source": "MoE 2023 curriculum structure via deep research report 2026-12-21; unit titles only, no textbook questions republished",
  "totalCourses": 42,
  "totalUnits": 328,
- "readyUnits": 18,
- "readyQuestions": 866,
+ "readyUnits": 27,
+ "readyQuestions": 1313,
  "categories": [
   "Review",
   "Exercise",
@@ -1417,9 +1417,11 @@
     {
      "n": 1,
      "title": "Relations and Functions",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 37,
+     "category": "Review",
+     "quizId": 30,
+     "path": "data/g11/maths/u01.json"
     },
     {
      "n": 2,
@@ -1481,9 +1483,11 @@
     {
      "n": 1,
      "title": "Physics and Human Society",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 37,
+     "category": "Review",
+     "quizId": 31,
+     "path": "data/g11/physics/u01.json"
     },
     {
      "n": 2,
@@ -1495,9 +1499,11 @@
     {
      "n": 3,
      "title": "Motion in One and Two Dimensions",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 52,
+     "category": "Review",
+     "quizId": 32,
+     "path": "data/g11/physics/u03.json"
     },
     {
      "n": 4,
@@ -1538,16 +1544,20 @@
     {
      "n": 1,
      "title": "Atomic Structure and Periodic Properties",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 62,
+     "category": "Review",
+     "quizId": 28,
+     "path": "data/g11/chemistry/u01.json"
     },
     {
      "n": 2,
      "title": "Chemical Bonding",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 55,
+     "category": "Review",
+     "quizId": 29,
+     "path": "data/g11/chemistry/u02.json"
     },
     {
      "n": 3,
@@ -1588,16 +1598,20 @@
     {
      "n": 1,
      "title": "Biology and Technology",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 48,
+     "category": "Review",
+     "quizId": 26,
+     "path": "data/g11/biology/u01.json"
     },
     {
      "n": 2,
      "title": "Animals",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 58,
+     "category": "Review",
+     "quizId": 27,
+     "path": "data/g11/biology/u02.json"
     },
     {
      "n": 3,
@@ -2207,16 +2221,20 @@
     {
      "n": 1,
      "title": "Application of Biology",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 42,
+     "category": "Review",
+     "quizId": 33,
+     "path": "data/g12/biology/u01.json"
     },
     {
      "n": 2,
      "title": "Microorganisms",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 56,
+     "category": "Review",
+     "quizId": 34,
+     "path": "data/g12/biology/u02.json"
     },
     {
      "n": 3,

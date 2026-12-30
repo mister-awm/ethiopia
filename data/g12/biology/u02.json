@@ -1,0 +1,637 @@
+{
+ "title": "Microorganisms",
+ "subject": "Biology",
+ "grade": "12",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 12 Unit 2",
+ "unitTitle": "Microorganisms",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 12 Biology Student Textbook 2023 (ISBN 978-99990-0-011-6), Unit 2 review (book pp.111-112), answered by pika. Conversions: MCQ 6 was select-all-that-apply with five options and is converted to single-answer; the 12 fill-in-the-blank questions are kept verbatim as short-answer with the blank shown. Book slips are flagged inside explanations. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is present in both gram-positive and gram negative cell walls?",
+   "options": [
+    "an outer membrane",
+    "peptidoglycan",
+    "teichoic acid",
+    "lipopolysaccharides"
+   ],
+   "correct": "B",
+   "explanation": "Table 2.1 (book p.49): Gram-positive walls have thick peptidoglycan plus teichoic acid; Gram-negative walls have thin peptidoglycan, lipopolysaccharide and an outer membrane. Peptidoglycan is the only component in both. Outer membrane and lipopolysaccharides are Gram-negative only; teichoic acid is Gram-positive only."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Bacterial endospore function in,",
+   "options": [
+    "Reproduction",
+    "protein synthesis",
+    "survival",
+    "storage"
+   ],
+   "correct": "C",
+   "explanation": "An endospore is a tough dormant survival structure formed when conditions turn bad; one cell makes one endospore and gets one cell back, so it is survival, not reproduction. Proteins are made by ribosomes; food is stored in inclusions. Book slip: option a is printed without its 'a.' label. The book never states the endospore's function; survival is the correct standard answer."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Bacterial arrangement in packets of eight cells is described as a----------------.",
+   "options": [
+    "micrococcus",
+    "tetrad",
+    "diplococcus",
+    "sarcina"
+   ],
+   "correct": "D",
+   "explanation": "Figure 2.4 (book p.48): 2 cells = diplococci, 4 in a square = tetrad, cubical packet of 8 = sarcina. A micrococcus is a single spherical cell."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Archaea differ from bacteria on the basis of,",
+   "options": [
+    "structure of envelope",
+    "size",
+    "the archaea having a nucleus",
+    "type of locomotor structures"
+   ],
+   "correct": "A",
+   "explanation": "Archaea lack true peptidoglycan in their walls and have branched hydrocarbon chains in membrane lipids (book pp.57-59) - the wall plus membrane is the cell envelope. Neither Archaea nor bacteria have a nucleus, so option c is backwards."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following terms refers to a prokaryotic cell that is comma shaped?",
+   "options": [
+    "Coccus",
+    "coccobacilli",
+    "vibrio",
+    "spirillum"
+   ],
+   "correct": "C",
+   "explanation": "Comma shape = vibrio, e.g. Vibrio cholerae (book p.47). Coccus is spherical, coccobacilli are short oval rods, spirillum is spiral/corkscrew-shaped."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which bacterial structures are important for adherence to surfaces? (Select all that apply.)",
+   "options": [
+    "endospores and flagella",
+    "fimbriae and capsules",
+    "cell walls and endospores",
+    "flagella and capsules"
+   ],
+   "correct": "B",
+   "explanation": "Converted from the book's select-all-that-apply format (options a-e) to single-answer. Fimbriae are short sticking hairs and capsules are sticky coats; together they attach the bacterium to surfaces. Endospores are for survival, flagella for swimming, and the wall gives shape and protection. The book names these structures (Fig. 2.2, p.45) but never states the adherence function; this is the correct standard answer."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: The bacterium that causes syphilis is called __________.",
+   "modelAnswer": "Treponema pallidum (Table 2.3, book p.56; a spirochete, transmitted sexually)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Bacteria in the genus Rhodospirillum that use hydrogen for oxidation and fix nitrogen are __________ bacteria.",
+   "modelAnswer": "photoorganoheterotroph (book p.53: purple nonsulfur bacteria are the book's example of photoorganoheterotrophs, the group that can grow with molecular hydrogen as electron donor). Note: the name Rhodospirillum itself never appears in the book; the term is established from the book's grouping."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Streptococcus is the __________ of bacteria that is responsible for many human diseases.",
+   "modelAnswer": "genus. Streptococcus is a genus (e.g. Streptococcus pyogenes, Streptococcus pneumoniae). The book never states this in a sentence; it is the standard taxonomic fact."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: The length of the branches of the evolutionary tree characterizes the evolutionary __________ between organisms.",
+   "modelAnswer": "distance. Longer branches mean more evolutionary change and more distantly related organisms. The book shows the trees (Figs. 2.1, 2.9) without stating this; it is the standard meaning."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: The deeply branching bacteria are thought to be the form of life closest to the last universal __________ __________.",
+   "modelAnswer": "common ancestor (LUCA - last universal common ancestor, Fig. 2.1, book p.43)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Nonseptate hyphae are also called __________.",
+   "modelAnswer": "coenocytic (hyphae) - hyphae with no cross-walls, one long tube with many nuclei in shared cytoplasm (book p.63). Book slip: the book prints 'nonsepatate'; correct spelling is nonseptate."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Unicellular fungi are called __________.",
+   "modelAnswer": "yeasts (book p.63). Most fungi are multicellular moulds; yeasts are the unicellular exception and reproduce by budding."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Some fungi have proven medically useful because they can be used to produce __________.",
+   "modelAnswer": "antibiotics (penicillin, griseofulvin) (book p.67). Cyclosporin in the same sentence is an immunosuppressive drug, not an antibiotic."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: A virus that infects a bacterium is called a/an __________.",
+   "modelAnswer": "bacteriophage (phage) (book p.85)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: A/an __________ virus possesses characteristics of both a polyhedral and helical virus",
+   "modelAnswer": "complex (book p.81: complex viruses fit neither helical nor polyhedral symmetry, e.g. pox virus; some bacteriophages have a polyhedral head with a tail). Note: the book never uses this exact wording; 'complex' is its own third category and the intended answer."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: A virus containing only nucleic acid and a capsid is called a/an __________ virus or __________ virus.",
+   "modelAnswer": "naked virus or non-enveloped virus (Fig. 2.24, book p.80; chart p.81 lists naked capsids e.g. poliovirus, adenovirus). Book slip: p.79 wrongly calls the protein coat an 'envelope' - the protein coat is the capsid; an envelope is an extra membrane outside it in some viruses."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Fill in the blank: Viruses can be diagnosed and observed using a(n) __________ microscope.",
+   "modelAnswer": "electron microscope (book p.78: most viruses can be seen only with the electron microscope; they are too small for a light microscope)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Which genera of fungi are common dermatophytes (fungi that cause skin infections)?",
+   "modelAnswer": "Trichophyton, Epidermophyton and Microsporum (book p.68, Table 2.4 p.70). They cause dermatophytosis, the tineas or ringworm infections."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is a dikaryotic cell?",
+   "modelAnswer": "A cell containing two genetically different nuclei coexisting in one common cytoplasm, not yet fused into a single diploid nucleus. Book slip: the book's definition (p.66) is circular - it uses 'dikaryotic' inside the definition and conflates heterokaryon with dikaryon. Learn the plain meaning: two different nuclei, one cytoplasm."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Discuss the geometric differences among helical, polyhedral, and complex viruses.",
+   "modelAnswer": "Helical: rod/filament-shaped, protein subunits assembled in a helix around the genome (e.g. tobacco mosaic virus). Polyhedral (icosahedral): roughly spherical capsid with 20 equilateral triangular faces and 12 vertices (e.g. adenovirus, poliovirus). Complex: fits neither shape - no clearly identifiable capsid (e.g. pox/vaccinia virus) or a capsid with other structures attached (e.g. bacteriophage head plus tail). (Book p.81.)"
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Briefly explain the various methods of culturing viruses.",
+   "modelAnswer": "Viruses cannot be grown on artificial cell-free media; they grow only in living host cells by three methods (book p.79): (1) in animals - in a living laboratory animal; (2) in eggs - in embryonated chicken eggs; (3) in tissue culture - in cells kept alive in a culture dish. This is because viruses are obligate intracellular parasites with no machinery of their own."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Does a prion replicate? Explain.",
+   "modelAnswer": "No. A prion has no nucleic acid (no DNA or RNA), so it cannot copy itself. It is a misfolded form of a normal host protein; when it meets a normal copy it forces that copy to misfold too, and the chain of conversion spreads the misfolded form. Amount grows by conversion, not replication. Note: the word 'prion' does not appear in the book; this is the correct standard explanation."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are kinetoplastids?",
+   "modelAnswer": "Flagellated protozoa with a kinetoplast - a large dense mass of DNA inside their single large mitochondrion, next to the base of the flagellum. Examples: Trypanosoma (African sleeping sickness) and Leishmania (leishmaniasis/kala-azar), both listed in the book's tables (pp.72-76). Note: the word 'kinetoplastid' does not appear in the book; this is the correct standard definition."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Aside from a risk of birth defects, what other effect might a toxoplasmosis infection have?",
+   "modelAnswer": "In immunosuppressed patients toxoplasmosis can cause severe disease: encephalitis (brain inflammation), chorioretinitis (eye), myocarditis, pneumonitis, hepatitis, splenomegaly, muscle inflammation and multisystem organ failure (Table 2.6, book p.76). Do not answer with blindness or mental retardation - those are the birth-defect effects the question excludes."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bacteria arranged in chains of spherical cells are called:",
+   "options": [
+    "Streptococci",
+    "Sarcina",
+    "Diplococci",
+    "Staphylococci"
+   ],
+   "correct": "A",
+   "explanation": "Chain = streptococci; cluster = staphylococci; pair = diplococci; packet of eight = sarcina (Fig. 2.4, p.48)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Rod-shaped bacteria are called:",
+   "options": [
+    "Bacilli",
+    "Vibrios",
+    "Cocci",
+    "Spirochetes"
+   ],
+   "correct": "A",
+   "explanation": "Round = cocci, rod = bacilli, comma = vibrios, spiral = spirochetes/spirilla."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In Gram staining, Gram-positive bacteria keep the primary stain because they have:",
+   "options": [
+    "An outer membrane",
+    "Teichoic acid only",
+    "Lipopolysaccharide",
+    "A thick peptidoglycan layer"
+   ],
+   "correct": "D",
+   "explanation": "The thick peptidoglycan layer retains the stain (book p.49). Gram-negative bacteria have thin peptidoglycan plus an outer membrane and take the counterstain."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which disease-organism pairing is correct?",
+   "options": [
+    "Cholera - Treponema pallidum",
+    "Tuberculosis - Mycobacterium tuberculosis",
+    "Syphilis - Vibrio cholerae",
+    "Meningitis - Streptococcus pyogenes"
+   ],
+   "correct": "B",
+   "explanation": "Table 2.3 (p.56): cholera is Vibrio cholerae, syphilis is Treponema pallidum, tuberculosis is Mycobacterium tuberculosis. Book slip: the table prints 'Vibro cholerae' and 'Neisseria meningtidis' - correct spellings are Vibrio cholerae and Neisseria meningitidis."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Methanogens, extreme halophiles and thermoacidophiles are major groups of:",
+   "options": [
+    "Archaea",
+    "Bacteria",
+    "Fungi",
+    "Protozoa"
+   ],
+   "correct": "A",
+   "explanation": "These are the archaeal groups (book pp.57-58). Archaea lack true peptidoglycan and have branched membrane lipids."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Thermus aquaticus, source of a heat-stable enzyme used in molecular biology, is actually a:",
+   "options": [
+    "Bacterium",
+    "Fungus",
+    "Archaeon",
+    "Virus"
+   ],
+   "correct": "A",
+   "explanation": "Book slip: p.60 calls it a 'thermophilic Archaea', but Thermus aquaticus is a bacterium (domain Bacteria). Answer bacterium."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In bacterial conjugation, the donor cell carrying the F plasmid is labelled:",
+   "options": [
+    "F- cell",
+    "F+ cell",
+    "Hfr spore",
+    "Endospore"
+   ],
+   "correct": "B",
+   "explanation": "Donor = F+, recipient = F- (Fig. 2.8, p.55). Book slip: the text on p.54 prints both as 'F cells' - the + and - were lost; the figure is correct."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Most yeasts reproduce asexually by:",
+   "options": [
+    "Binary fission",
+    "Budding",
+    "Conjugation",
+    "Spores in a fruiting body"
+   ],
+   "correct": "B",
+   "explanation": "Yeasts bud (book p.65). Binary fission is bacterial; conjugation is bacterial gene transfer."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Athlete's foot (tinea pedis) is caused by:",
+   "options": [
+    "Bacteriophages",
+    "Archaea",
+    "Kinetoplastids",
+    "Dermatophyte fungi"
+   ],
+   "correct": "D",
+   "explanation": "Tinea infections are dermatophytosis, caused by Trichophyton, Epidermophyton and Microsporum (book pp.68-69)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Plasmodium, the cause of malaria, belongs to which protozoan group in the book's classification?",
+   "options": [
+    "Amoebas",
+    "Ciliates",
+    "Flagellates",
+    "Sporozoans (apicomplexans)"
+   ],
+   "correct": "D",
+   "explanation": "Plasmodium is a sporozoan parasite transmitted by mosquitoes. Trypanosoma is a flagellate; Paramecium is a ciliate; Amoeba moves by pseudopodia."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "African sleeping sickness is caused by Trypanosoma and transmitted by:",
+   "options": [
+    "Sand fly",
+    "Mosquito",
+    "Domestic cat",
+    "Tsetse fly"
+   ],
+   "correct": "D",
+   "explanation": "Table 2.6: Trypanosoma brucei is carried by the tsetse fly. Sand fly carries Leishmania; cats are linked to Toxoplasma."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The protein coat surrounding a virus's nucleic acid is correctly called the:",
+   "options": [
+    "Plasmid",
+    "Capsid",
+    "Envelope",
+    "Capsule"
+   ],
+   "correct": "B",
+   "explanation": "The protein coat is the capsid; an envelope is an extra lipid membrane outside it in some viruses. Book slip: p.79 calls the coat an 'envelope' and then contradicts itself on the same page - answer capsid."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A bacteriophage with a polyhedral head and a tail is classified by shape as:",
+   "options": [
+    "Spherical",
+    "Complex",
+    "Helical",
+    "Polyhedral"
+   ],
+   "correct": "B",
+   "explanation": "A capsid with other structures attached (head plus tail) is a complex virus (book p.81)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Pasteurisation of milk does NOT kill bacterial:",
+   "options": [
+    "Endospores",
+    "Vegetative cells",
+    "Flagella",
+    "Capsules"
+   ],
+   "correct": "A",
+   "explanation": "Endospores survive boiling and pasteurisation (book pp.97-109); that is why they are survival structures."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Gut bacteria help humans by synthesising:",
+   "options": [
+    "Methane",
+    "Insulin",
+    "Penicillin",
+    "Vitamin K and some B vitamins"
+   ],
+   "correct": "D",
+   "explanation": "Normal microbiota synthesise vitamins such as biotin, vitamin K and folic acid (book p.100). Book slip: p.90 says 'reduction of vitamin K' - it should be production/synthesis."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "During culturing micro-organisms, all of the following activities are important EXCEPT",
+   "options": [
+    "tilting the lid of the Petri dish during inoculation.",
+    "adding distilled water to a sterilized agar",
+    "sterilizing the inoculating loops.",
+    "transferring target micro-organisms into an agar medium."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Sterilised agar already has correct water content; adding water floods it. Tilting the lid, flaming loops and inoculating are aseptic essentials.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following diseases can be caused by more than one type of microorganisms?",
+   "options": [
+    "Cholera",
+    "Gastroenteritis",
+    "Typhoid",
+    "Tuberculosis"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Gastroenteritis can be caused by various bacteria, viruses and protozoa; cholera, typhoid and TB each have one bacterial cause.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following characteristics of cells is found only in prokaryotic cell?",
+   "options": [
+    "Division of labor within the cell",
+    "Continuous loop of DNA",
+    "10 -100 micrometres long",
+    "Higher level of complexity"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Prokaryotes have a single circular (loop) chromosome free in the cytoplasm; eukaryotes are larger and more complex.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Order the steps when HIV infects its host cell: (1) RNA to DNA & incorporation; (2) transcription & protein production; (3) assembly of new particles; (4) gp120 binds CD4; (5) fusion with plasma membrane; (6) release of RNA & reverse transcriptase. The logical order is:",
+   "options": [
+    "4, 5, 6, 1, 2, 3.",
+    "4, 2, 5, 6, 1, 3.",
+    "4, 6, 5, 2, 1, 3.",
+    "4, 1, 2, 5, 6, 3."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Binding (4), fusion (5), release of RNA/RT (6), reverse transcription and integration (1), transcription/proteins (2), assembly (3).",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following bacteria produces ammonium ion by forming a symbiotic association with peas and beans?",
+   "options": [
+    "Klebsiella",
+    "Azotobacter",
+    "Pseudomonas",
+    "Rhizobium"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Rhizobium in legume root nodules fixes nitrogen symbiotically; Azotobacter/Klebsiella are free-living fixers.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In Gram staining, if some bacteria retain the crystal violet after counter staining, then the bacteria is",
+   "options": [
+    "Gram positive.",
+    "Gram negative.",
+    "Gram intermediate.",
+    "Gram variable."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Gram-positive bacteria retain crystal violet (purple); Gram-negative take the pink counterstain.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A bacterium is found to have a thin peptidoglycan layer, an outer membrane containing lipopolysaccharide, and it takes the pink counterstain. It is:",
+   "options": [
+    "A mycoplasma",
+    "An archaeon",
+    "Gram-negative",
+    "Gram-positive"
+   ],
+   "correct": "C",
+   "explanation": "Thin peptidoglycan plus outer membrane with lipopolysaccharide is the Gram-negative wall (Table 2.1, p.49); it loses the primary stain and takes the counterstain."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which of the following correctly distinguishes Archaea from bacteria?",
+   "options": [
+    "Archaea are multicellular, bacteria are unicellular",
+    "Archaea have a nucleus, bacteria do not",
+    "Archaea lack true peptidoglycan and have branched membrane lipids",
+    "Archaea reproduce by budding, bacteria by binary fission"
+   ],
+   "correct": "C",
+   "explanation": "Both are prokaryotic and unicellular with no nucleus. The envelope chemistry - no true peptidoglycan, branched lipids - is the distinguishing basis (pp.57-59)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Figure 2.11 in the book places 25 °C under psychrotrophs and the mesophile optimum near 37 °C. A microbe growing best at about 37 °C in the human body is therefore a:",
+   "options": [
+    "Psychrotroph",
+    "Psychrophile",
+    "Hyperthermophile",
+    "Mesophile"
+   ],
+   "correct": "D",
+   "explanation": "Answer the book's way: mesophile optimum is near 37 °C (body temperature). Book slip warning: the figure puts 25 °C under psychrotrophs without saying if values are optima or limits - in the exam, use the figure's labels."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A virus is described as having only RNA and a protein capsid, with no lipid membrane. It is a:",
+   "options": [
+    "Complex virus",
+    "Enveloped virus",
+    "Naked (non-enveloped) virus",
+    "Bacteriophage"
+   ],
+   "correct": "C",
+   "explanation": "Nucleic acid plus capsid only = naked/non-enveloped virus (Fig. 2.24, p.80). Enveloped viruses have an extra membrane outside the capsid."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about prions is correct?",
+   "options": [
+    "They have no nucleic acid and spread by converting normal protein to a misfolded form",
+    "They replicate inside bacteria like phages",
+    "They contain RNA but no DNA",
+    "They are unicellular fungi"
+   ],
+   "correct": "A",
+   "explanation": "Prions are misfolded proteins with no genetic material; they convert the host's normal protein. They do not replicate like viruses."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A patient has ringworm of the scalp (tinea capitis). The most likely cause is a:",
+   "options": [
+    "Dermatophyte fungus such as Microsporum canis",
+    "Kinetoplastid protozoan",
+    "Bacteriophage",
+    "Methanogen archaeon"
+   ],
+   "correct": "A",
+   "explanation": "Tinea capitis is caused by dermatophytes such as Trichophyton tonsurans and Microsporum canis (book pp.68-69)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "During conjugation, an F+ cell transfers a copy of its F plasmid to an F- cell through a sex pilus. After transfer, the recipient:",
+   "options": [
+    "Becomes a eukaryote",
+    "Forms an endospore",
+    "Becomes F+",
+    "Remains F-"
+   ],
+   "correct": "C",
+   "explanation": "The recipient gains the F plasmid and becomes F+ itself (Fig. 2.8, p.55). Conjugation is gene transfer, not reproduction - cell number does not increase by the transfer itself."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing of nutritional type and description matches the book's Table 2.2?",
+   "options": [
+    "Chemoorganoheterotroph - light energy, CO2 carbon source",
+    "Photoorganoheterotroph - light energy, organic carbon source",
+    "Photoautotroph - chemical energy, organic carbon source",
+    "Chemolithoautotroph - light energy, CO2 carbon source"
+   ],
+   "correct": "B",
+   "explanation": "Photo = light energy, organo = organic electron donor/carbon, heterotroph = organic carbon (book p.53). The other options swap the energy or carbon source."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A pregnant woman is warned about toxoplasmosis mainly because congenital infection can cause:",
+   "options": [
+    "Tuberculosis",
+    "Athlete's foot",
+    "Blindness and mental retardation in the child",
+    "African sleeping sickness"
+   ],
+   "correct": "C",
+   "explanation": "Table 2.6 (p.76): congenital toxoplasmosis causes blindness and mental retardation; severe organ disease occurs in immunosuppressed patients."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which of the following can be grown on artificial cell-free media?",
+   "options": [
+    "Influenza virus",
+    "Prions",
+    "Bacteria such as E. coli",
+    "Bacteriophage alone"
+   ],
+   "correct": "C",
+   "explanation": "Viruses grow only in animals, eggs or tissue culture (book p.79), and prions do not replicate at all. Bacteria grow on artificial media."
+  }
+ ],
+ "id": 34
+}
