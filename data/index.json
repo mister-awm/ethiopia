@@ -3,8 +3,8 @@
  "source": "MoE 2023 curriculum structure via deep research report 2026-12-21; unit titles only, no textbook questions republished",
  "totalCourses": 42,
  "totalUnits": 328,
- "readyUnits": 27,
- "readyQuestions": 1313,
+ "readyUnits": 29,
+ "readyQuestions": 1388,
  "categories": [
   "Review",
   "Exercise",
@@ -2135,16 +2135,20 @@
     {
      "n": 1,
      "title": "Application of Physics in Other Fields",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 34,
+     "category": "Review",
+     "quizId": 37,
+     "path": "data/g12/physics/u01.json"
     },
     {
      "n": 2,
      "title": "Two-dimensional Motion",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 41,
+     "category": "Review",
+     "quizId": 38,
+     "path": "data/g12/physics/u02.json"
     },
     {
      "n": 3,
@@ -2224,7 +2228,7 @@
      "status": "ready",
      "questions": 42,
      "category": "Review",
-     "quizId": 33,
+     "quizId": 35,
      "path": "data/g12/biology/u01.json"
     },
     {
@@ -2233,7 +2237,7 @@
      "status": "ready",
      "questions": 56,
      "category": "Review",
-     "quizId": 34,
+     "quizId": 36,
      "path": "data/g12/biology/u02.json"
     },
     {

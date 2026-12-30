@@ -1,0 +1,472 @@
+{
+ "title": "Two-Dimensional Motion",
+ "subject": "Physics",
+ "grade": "12",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 12 Unit 2",
+ "unitTitle": "Two-Dimensional Motion",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 12 Physics Student Textbook 2023, Unit 2 'End of unit Problems' (book pp. 65-68), answered by pika. All 13 are work-out problems in the book, kept as short-answer with working; Figure 2.24 values (3.30 km height, 9.40 km horizontal) and Figure 2.25 setup are described in words in the question text. Problem 1 has a book slip: no horizontal speed is given, flagged in its answer. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A ball is thrown horizontally from the top of a building 45 m high. Calculate: (a) the time taken to reach the ground. (b) the horizontal displacement from the foot of the building to the strike point. (c) The resultant velocity with which it strikes the ground.",
+   "modelAnswer": "Book slip: the book does not give the horizontal throwing speed, so (b) and (c) cannot be given as single numbers. (a) Vertical motion: 45 = (1/2) g t^2, so t = sqrt(2 x 45 / 9.8) = 3.03 s. (b) If the horizontal speed is u, horizontal displacement = u x t = 3.03u metres (u in m/s) — a number needs u. (c) Vertical component on striking: v_y = g t = 9.8 x 3.03 = 29.7 m/s downward; horizontal component stays u, so resultant speed = sqrt(u^2 + 29.7^2) m/s at angle arctan(29.7/u) below the horizontal."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A football is kicked at angle 30° with the horizontal with an initial velocity of 20 m/s. Calculate: (a) the horizontal and vertical component of initial velocity. (b) the time of flight (c) the range (d) the horizontal displacement at t = 1.5 s.",
+   "modelAnswer": "(a) u_x = 20 cos30° = 17.3 m/s; u_y = 20 sin30° = 10.0 m/s. (b) Time of flight T = 2 u_y / g = 2 x 10.0 / 9.8 = 2.04 s. (c) Range R = u_x T = 17.3 x 2.04 = 35.3 m (also R = u^2 sin(2θ)/g). (d) x = u_x t = 17.3 x 1.5 = 26.0 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The launching speed of a certain projectile is five times the speed it has at its maximum height. Calculate the elevation angle at launching.",
+   "modelAnswer": "At maximum height only the horizontal component remains: v_top = u cosθ. Given u = 5 v_top, cosθ = 1/5 = 0.20, so θ = arccos(0.20) = 78.5° above the horizontal."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "During volcanic eruptions, pieces of solid rock can be blasted out of a volcano; these projectiles are called volcanic bombs (Figure 2.24: the hole A is 3.30 km above the foot B, and B is 9.40 km horizontally from A). (a) At what initial speed would the bomb have to be ejected, at 35° to the horizontal, from the hole at A in order to fall at the foot of the volcano at B? (Ignore the effects of air resistance on the bomb's travel.) (b) What would be the time of flight?",
+   "modelAnswer": "Take x = 9400 m, y = -3300 m, θ = 35°. Trajectory: y = x tanθ - g x^2 / (2 u^2 cos^2θ). So -3300 = 9400 tan35° - 9.8 x 9400^2 / (2 u^2 cos^2 35°). Solving, u^2 = 6.53 x 10^4, u = 256 m/s. (b) t = x / (u cosθ) = 9400 / (256 x cos35°) = 44.9 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A firefighter, a distance d from a burning building, directs a stream of water from a fire hose at angle θ_i above the horizontal, as shown in Figure 2.25. If the initial speed of the stream is v_i, at what height h does the water strike the building?",
+   "modelAnswer": "Time to reach the building: t = d / (v_i cosθ_i). Height then: h = v_i sinθ_i t - (1/2) g t^2 = d tanθ_i - g d^2 / (2 v_i^2 cos^2θ_i)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A rotating fan completes 1200 revolutions every minute. Consider a point on the tip of a blade, at a radius of 0.15 m. (a) Through what linear distance does the point move in one revolution? (b) What is the linear speed of the point?",
+   "modelAnswer": "(a) One revolution distance = circumference = 2πr = 2π x 0.15 = 0.94 m. (b) Frequency f = 1200/60 = 20 rev/s, so v = 0.94 x 20 = 18.8 m/s (equivalently v = rω with ω = 40π rad/s)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A car traveling at 80 km/h has wheels with a 40 cm radius. If the car can be brought to stop within 30 revolutions, what is the angular acceleration of the wheels?",
+   "modelAnswer": "v = 80 km/h = 22.2 m/s, so initial ω_0 = v/r = 22.2/0.40 = 55.6 rad/s. Angular displacement Δθ = 30 x 2π = 188 rad. Using ω^2 = ω_0^2 + 2αΔθ with final ω = 0: α = -55.6^2 / (2 x 188) = -8.19 rad/s^2 (negative = slowing down)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The angular velocity of the belt of a grindstone is 40 rad/s. To what angle does the belt rotate in one minute. Given your answer a) in rad b) in rev and c) in degree.",
+   "modelAnswer": "a) Δθ = ωt = 40 x 60 = 2400 rad. b) Revolutions = 2400 / (2π) = 382 rev. c) Degrees = 2400 x 180/π = 1.38 x 10^5 degrees (137,510°)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A cyclist rides a bicycle with a wheel radius of 0.50 m across campus. If the wheel completes 320 rotations between her apartment and the cafeteria, how far has she traveled?",
+   "modelAnswer": "Distance = 320 circumferences = 320 x 2πr = 320 x 2π x 0.50 = 1005 m, about 1.01 km."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "A spinning wheel is slowed down by a brake, giving it a constant angular acceleration of -5.60 rad/s^2. During a 4.20 s time interval, the wheel rotates through 62.4 rad. What is the angular speed of the wheel at the end of the 4.20 s interval?",
+   "modelAnswer": "Δθ = ω_0 t + (1/2)αt^2 gives 62.4 = 4.20ω_0 + 0.5(-5.60)(4.20)^2 = 4.20ω_0 - 49.4, so ω_0 = 26.6 rad/s. Final ω = ω_0 + αt = 26.6 - 5.60 x 4.20 = 3.10 rad/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Titan, the largest moon of Saturn, has a mean orbital radius of 1.22x10^9 m. The orbital period of Titan is 15.95 days. Hyperion, another moon of Saturn, orbits at a mean radius of 1.48x10^9 m. Use Kepler's third law of planetary motion to predict the orbital period of Hyperion in days.",
+   "modelAnswer": "Kepler's third law: T^2 proportional to r^3, so T_H = T_T x (r_H/r_T)^(3/2) = 15.95 x (1.48/1.22)^(3/2) = 15.95 x 1.336 = 21.3 days."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "The planet Mercury travels around the Sun with a mean orbital radius of 5.8x10^10 m. The mass of the Sun is 1.99x10^30 kg. How long does it take Mercury to orbit the Sun. Give your answer in Earth days.",
+   "modelAnswer": "T = 2π sqrt(r^3/(G M)) = 2π sqrt((5.8x10^10)^3 / (6.67x10^-11 x 1.99x10^30)) = 7.62x10^6 s. In days: 7.62x10^6 / 86400 = 88.2 Earth days."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Two identical isolated particles, each of mass 2.00 kg, are separated by a distance of 30.0 cm. What is the magnitude of the gravitational force exerted by one particle on the other?",
+   "modelAnswer": "F = G m1 m2 / r^2 = 6.67x10^-11 x 2.00 x 2.00 / (0.300)^2 = 2.96x10^-9 N, attractive."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In projectile motion (no air resistance), the horizontal component of velocity:",
+   "options": [
+    "Decreases steadily",
+    "Increases steadily",
+    "Remains constant",
+    "Becomes zero at the top"
+   ],
+   "correct": "C",
+   "explanation": "No horizontal force acts, so u_x is constant. Only the vertical component changes under gravity and is zero at the top."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A projectile launched at 40 m/s at 60° to the horizontal reaches a maximum height of about (g = 9.8 m/s^2):",
+   "options": [
+    "20 m",
+    "41 m",
+    "61 m",
+    "82 m"
+   ],
+   "correct": "C",
+   "explanation": "H = (u sinθ)^2/(2g) = (40 x 0.866)^2/19.6 = 61 m. Using full u gives 82 m, the common error."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For a given launch speed, maximum range on level ground occurs at launch angle:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct": "B",
+   "explanation": "R = u^2 sin(2θ)/g is greatest when sin(2θ)=1, θ=45°. At 90° the range is zero."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A ball thrown horizontally from a 20 m cliff takes about how long to reach the ground? (g = 9.8 m/s^2)",
+   "options": [
+    "1.0 s",
+    "2.0 s",
+    "3.0 s",
+    "4.1 s"
+   ],
+   "correct": "B",
+   "explanation": "t = sqrt(2h/g) = sqrt(40/9.8) = 2.0 s, independent of horizontal speed."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A point moves on a circle of radius 2.0 m through angle 3.0 rad. The arc length is:",
+   "options": [
+    "1.5 m",
+    "5.0 m",
+    "6.0 m",
+    "9.0 m"
+   ],
+   "correct": "C",
+   "explanation": "s = rθ = 2.0 x 3.0 = 6.0 m. Dividing instead of multiplying gives 1.5 m."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "300 revolutions per minute equals an angular speed of about:",
+   "options": [
+    "5.0 rad/s",
+    "31 rad/s",
+    "300 rad/s",
+    "1885 rad/s"
+   ],
+   "correct": "B",
+   "explanation": "300/60 = 5 rev/s; ω = 2π x 5 = 31 rad/s. 5.0 is rev/s, not rad/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A wheel of radius 0.50 m rotates at 20 rad/s. Rim speed is:",
+   "options": [
+    "40 m/s",
+    "20 m/s",
+    "10 m/s",
+    "5 m/s"
+   ],
+   "correct": "C",
+   "explanation": "v = rω = 0.50 x 20 = 10 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Angular speed falls from 30 rad/s to 10 rad/s in 5.0 s at constant rate. Angular acceleration is:",
+   "options": [
+    "-4.0 rad/s^2",
+    "4.0 rad/s^2",
+    "-8.0 rad/s^2",
+    "-20 rad/s^2"
+   ],
+   "correct": "A",
+   "explanation": "α = Δω/Δt = (10-30)/5 = -4.0 rad/s^2; negative because it slows."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A 20 N force acts perpendicular to a lever arm of 0.50 m. Torque is:",
+   "options": [
+    "40 N m",
+    "20 N m",
+    "10 N m",
+    "0.025 N m"
+   ],
+   "correct": "C",
+   "explanation": "τ = Fr = 20 x 0.50 = 10 N m when perpendicular."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Moment of inertia of a 2.0 kg point mass at 3.0 m from the axis is:",
+   "options": [
+    "6.0 kg m^2",
+    "12 kg m^2",
+    "18 kg m^2",
+    "36 kg m^2"
+   ],
+   "correct": "C",
+   "explanation": "I = mr^2 = 2.0 x 9.0 = 18 kg m^2. Using mr gives the wrong 6.0."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Net torque needed to give I = 4.0 kg m^2 an angular acceleration of 3.0 rad/s^2 is:",
+   "options": [
+    "0.75 N m",
+    "7.0 N m",
+    "12 N m",
+    "48 N m"
+   ],
+   "correct": "C",
+   "explanation": "τ = Iα = 4.0 x 3.0 = 12 N m, the rotational form of F = ma."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Kepler's third law: if orbital radius increases 4 times, period increases:",
+   "options": [
+    "2 times",
+    "4 times",
+    "8 times",
+    "16 times"
+   ],
+   "correct": "C",
+   "explanation": "T proportional to r^(3/2); 4^(3/2) = 8."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Gravitational force between two masses when separation doubles becomes:",
+   "options": [
+    "Double",
+    "Half",
+    "One quarter",
+    "One eighth"
+   ],
+   "correct": "C",
+   "explanation": "F proportional to 1/r^2, so doubling r gives F/4."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A planet with Earth's mass but half Earth's radius has surface gravity:",
+   "options": [
+    "g/2",
+    "g",
+    "2g",
+    "4g"
+   ],
+   "correct": "D",
+   "explanation": "g = GM/R^2; halving R multiplies g by 4."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For a circular satellite orbit, orbital speed v = sqrt(GM/r). If r doubles, v becomes:",
+   "options": [
+    "Double",
+    "v/2",
+    "v/sqrt(2)",
+    "Unchanged"
+   ],
+   "correct": "C",
+   "explanation": "v proportional to 1/sqrt(r), so doubling r divides v by sqrt(2)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following statements is CORRECT about two dimensional motions?",
+   "options": [
+    "The acceleration in a uniformly circular motion is constant.",
+    "In a projectile motion the vertical and horizontal parts of its motion are independent of each other.",
+    "The maximum range of projectiles can be achieved at an angle of 90°.",
+    "The velocity of a vertical circular motion is maximum at the top of the vertical circle."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Horizontal and vertical projectile motions are independent. Circular acceleration changes direction; max range at 45°.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What should be the coefficient of static friction at the pavement of a flat road for a car moving with a maximum speed of 15 m/s in a circle of radius 45 m to make turns safely? (g = 10 m/s²)",
+   "options": [
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). μs g ≥ v²/R =225/45=5, so μs≥0.5.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following statements is correct about the difference between orbital and escape velocities of a satellite orbiting the Earth?",
+   "options": [
+    "Orbital velocity depends on the radius of the Earth, whereas escape velocity depends on the radius of the satellite's orbit.",
+    "Escape velocity depends on the radius of the Earth, whereas orbital velocity depends on the radius of the satellite's orbit.",
+    "Orbital velocity is inversely proportional to the radius of the Earth, whereas escape velocity is directly proportional to the radius of the Earth.",
+    "Orbital velocity depends on the mass of the earth, whereas escape velocity depends on the mass of the satellite."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). vesc=√(2GM/RE); vorb=√(GM/r_orbit). Printed 'scape' corrected to escape.",
+   "source": "Temari.et — Grade 12 Physics 2016 E.C. round 1 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-physics-2016-round-1",
+   "year": "2016 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Projectile launched at 50 m/s, 30° above horizontal, level ground. Range is about (g = 9.8 m/s^2):",
+   "options": [
+    "128 m",
+    "221 m",
+    "255 m",
+    "442 m"
+   ],
+   "correct": "B",
+   "explanation": "R = u^2 sin(60°)/g = 2500 x 0.866/9.8 = 221 m. Using sin30° instead of sin2θ gives about 128 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "At the highest point of projectile motion, acceleration is:",
+   "options": [
+    "Zero",
+    "g downward",
+    "g upward",
+    "Horizontal"
+   ],
+   "correct": "B",
+   "explanation": "Gravity acts throughout, including at the top; only vertical velocity is zero there."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Launch speed u at angle θ; speed at maximum height is:",
+   "options": [
+    "u sinθ",
+    "u cosθ",
+    "u tanθ",
+    "Zero"
+   ],
+   "correct": "B",
+   "explanation": "Only horizontal component u cosθ remains at the top."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Wheel starts at 20 rad/s, angular acceleration -2.0 rad/s^2 for 5.0 s. Angle turned is:",
+   "options": [
+    "50 rad",
+    "75 rad",
+    "100 rad",
+    "125 rad"
+   ],
+   "correct": "B",
+   "explanation": "Δθ = ω0t + (1/2)αt^2 = 100 - 25 = 75 rad. Ignoring deceleration gives 100 rad."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two point masses 1.0 kg at 2.0 m and 3.0 kg at 1.0 m from an axis: total moment of inertia is:",
+   "options": [
+    "5.0 kg m^2",
+    "7.0 kg m^2",
+    "10 kg m^2",
+    "13 kg m^2"
+   ],
+   "correct": "B",
+   "explanation": "I = 1x2^2 + 3x1^2 = 4 + 3 = 7.0 kg m^2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Kepler's second law implies a planet moves fastest at:",
+   "options": [
+    "Aphelion (farthest from Sun)",
+    "Perihelion (closest to Sun)",
+    "Same speed everywhere",
+    "Only at equinox"
+   ],
+   "correct": "B",
+   "explanation": "Equal areas in equal times means faster when closer to the Sun."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Each of two masses triples and separation doubles. Gravitational force changes by factor:",
+   "options": [
+    "3/2",
+    "9/4",
+    "9/2",
+    "3/4"
+   ],
+   "correct": "B",
+   "explanation": "F proportional to m1m2/r^2: factor = 9/4."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A disc I = 2.0 kg m^2 speeds from 3.0 to 8.0 rad/s under net torque 50 N m. Time taken is:",
+   "options": [
+    "0.10 s",
+    "0.20 s",
+    "0.32 s",
+    "2.0 s"
+   ],
+   "correct": "B",
+   "explanation": "α = τ/I = 25 rad/s^2; Δt = Δω/α = 5/25 = 0.20 s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Projectile ranges are equal for launch angles θ and:",
+   "options": [
+    "90° - θ",
+    "2θ",
+    "θ/2",
+    "180° - θ"
+   ],
+   "correct": "A",
+   "explanation": "sin(2θ) = sin(180°-2θ), so complementary angles give equal range on level ground."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Centripetal force keeping a planet in orbit is provided by:",
+   "options": [
+    "Normal reaction",
+    "Friction",
+    "Gravitational attraction of the Sun",
+    "Tension"
+   ],
+   "correct": "C",
+   "explanation": "The Sun's gravity pulls the planet toward the centre of its orbit; without it the planet would move straight."
+  }
+ ],
+ "id": 38
+}

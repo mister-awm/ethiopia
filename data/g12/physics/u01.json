@@ -1,0 +1,397 @@
+{
+ "title": "Application of Physics in Other Fields",
+ "subject": "Physics",
+ "grade": "12",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 12 Unit 1",
+ "unitTitle": "Application of Physics in Other Fields",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 12 Physics Student Textbook 2023, Unit 1 'End of unit questions' (book pp. 22-23), answered by pika. All 9 are short-answer in the book; Question 1 keeps its five sub-questions in one item. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain the following biological process in terms of some physics knowledge. • How our brain receives information from the whole body and send information to other body? • Which part of our body tells us the temperature of our environment? What instrument is used to measure the exact value of our body temperature? What is the physics in this instrument? • What physics knowledge is needed to understand how a sound is created and transmitted to the listener? • What energy transformation occurs in human body? • What energy transformation occurs in photosynthesis?",
+   "modelAnswer": "Brain/body information: messages travel as electrical pulses along neurons (nerve cells) to and from the brain; electricity and the physics of nerve impulses explain the signalling and its speed. Temperature: temperature receptors in the skin sense the environment. Body temperature is measured with a clinical thermometer; in a liquid-in-glass thermometer the liquid expands when heated (thermal expansion), and in a digital thermometer an electrical sensor's resistance changes with temperature. Sound: vibration of the vocal cords (or another source) creates compressions and rarefactions in air — a longitudinal mechanical wave; wave physics (frequency, amplitude, speed, reflection) explains creation, transmission and hearing. Human body: chemical energy in food is transformed into kinetic/mechanical energy of movement, thermal energy (body heat), electrical energy in nerves and sound energy in speech. Photosynthesis: light (radiant) energy is transformed into chemical energy stored in glucose."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List as many concepts of physics that can be used in designing modern vehicles.",
+   "modelAnswer": "Mechanics and dynamics (acceleration, braking, momentum, collisions), friction and grip of tyres, circular motion and banking of curves, aerodynamics and air resistance, thermodynamics of engines and cooling, elasticity and strength of materials, electricity and electronics (battery, ignition, lights, sensors), electromagnetism in motors and generators, optics in mirrors and headlamps, acoustics for noise reduction, fluid flow for fuel and air intake, and energy transformation and efficiency."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How physics of light is important to study the astronomical objects?",
+   "modelAnswer": "Astronomical objects are too far to visit, so almost all information arrives as electromagnetic radiation. Optics explains telescopes that collect and focus light; spectroscopy of the light reveals chemical composition, temperature and motion (Doppler shift); brightness follows an inverse-square law, helping estimate distance and luminosity; radio, infrared and X-ray telescopes reveal objects invisible in visible light; Newtonian mechanics and gravitation explain the orbits observed."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "As physics is the basis for the development of many technologies, how technologies contribute for the development of science particularly physics?",
+   "modelAnswer": "Technology provides the instruments physics needs: telescopes, microscopes, particle accelerators, detectors, lasers, computers and satellites make new measurements and experiments possible. Better instruments reveal new phenomena, which lead to new theories, which lead to still better technology — physics and technology drive each other forward. Example: X-ray technology came from physics, then X-ray diffraction became a tool to discover crystal and DNA structure."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What major physics knowledge is used in defense radar system to detect the enemy target?",
+   "modelAnswer": "Electromagnetic waves: RADAR (Radio Detection And Ranging) transmits radio/microwave pulses, they reflect from the target, and the echo is received. From the time delay, distance = c x t / 2; from the direction of the antenna and the Doppler shift, position and speed are found. Reflection, wave speed and electromagnetic theory are the core physics."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List at least three modern medical devices and explain their working principles.",
+   "modelAnswer": "Any three, e.g.: (1) X-ray machine — X-rays pass through soft tissue but are absorbed more by bone, so bone appears white on the image; used for diagnosis. (2) MRI — hydrogen protons in body water behave like tiny magnets; in a strong magnetic field with radio-frequency pulses they absorb and re-emit signals that a computer turns into detailed images. (3) Ultrasound — high-frequency sound waves reflect from boundaries between tissues; echo times give distances and build an image, e.g. of a foetus. (4) CT scan — X-ray source and detectors rotate around the patient taking many projections, combined by computer into cross-section images. (5) Stethoscope — sound from heart/lungs travels through the tube to the ears (acoustics)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List as much physics knowledge and engineering as possible to build a modern building for residence.",
+   "modelAnswer": "Mechanics of forces, tension and compression in beams and columns; elasticity and tensile strength of materials; harmonic vibrations and oscillations (earthquake and wind response); thermodynamics for heating, cooling and insulation; fluid mechanics for water supply, drainage and ventilation; electricity and electromagnetism for wiring, lighting and lifts; acoustics for sound insulation; optics for natural lighting; heat transfer (conduction, convection, radiation); civil, mechanical, electrical and chemical engineering apply these."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Identify the difference between the diagnostic and therapeutic medical device.",
+   "modelAnswer": "A diagnostic device is used to detect or examine disease or injury without treating it — e.g. X-ray, MRI, CT scan, ultrasound, stethoscope. A therapeutic device is used to treat disease — e.g. radiation therapy machines (cobalt-60 or linear accelerator) that destroy cancer cells, or surgical lasers. Diagnosis finds the problem; therapy acts on it."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the possible applications of radar system?",
+   "modelAnswer": "Military: detecting and tracking enemy aircraft, ships and missiles, guiding weapons, air defence. Civilian: air-traffic control, weather forecasting (rain and storms), ship navigation, speed measurement of vehicles, mapping terrain and measuring distances/altitudes."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "MRI imaging is based mainly on the behaviour of which particles in body water?",
+   "options": [
+    "Electrons in oxygen atoms",
+    "Hydrogen protons acting as tiny magnets",
+    "Neutrons in carbon atoms",
+    "Calcium ions in bone"
+   ],
+   "correct": "B",
+   "explanation": "Hydrogen protons have magnetic moments; in the scanner's strong field plus radio-frequency pulses they absorb and re-emit signals. Electrons, neutrons and calcium ions are not the basis of MRI."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In an X-ray image, bone appears white because bone:",
+   "options": [
+    "Emits X-rays",
+    "Reflects visible light",
+    "Absorbs X-rays more strongly than soft tissue",
+    "Is magnetic"
+   ],
+   "correct": "C",
+   "explanation": "Dense bone absorbs more X-rays, so fewer reach the detector and the region appears white. Bone does not emit X-rays or act magnetically here."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A CT scan differs from a conventional X-ray mainly because it:",
+   "options": [
+    "Uses sound instead of X-rays",
+    "Takes X-ray projections from many angles to build cross-section images",
+    "Uses a magnetic field only",
+    "Needs no radiation at all"
+   ],
+   "correct": "B",
+   "explanation": "The source and detectors rotate around the patient and a computer combines projections into slices. It still uses X-rays, unlike ultrasound or MRI."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Ultrasound imaging uses:",
+   "options": [
+    "Radio waves reflected from bone",
+    "High-frequency sound echoes from tissue boundaries",
+    "X-rays absorbed by tissue",
+    "Infrared radiation from the body"
+   ],
+   "correct": "B",
+   "explanation": "Echo times of reflected high-frequency sound give distances to tissue boundaries. The other options describe radar-like, X-ray and thermal methods."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "RADAR determines the distance of a target from:",
+   "options": [
+    "The colour of the echo",
+    "The time delay of the reflected pulse, distance = c x t / 2",
+    "The loudness of a sound",
+    "The temperature of the target"
+   ],
+   "correct": "B",
+   "explanation": "The pulse travels to the target and back at light speed, hence the division by 2. Colour, sound loudness and temperature do not give radar range."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Infrared night-vision devices detect:",
+   "options": [
+    "Ultraviolet light reflected by objects",
+    "Heat radiation emitted by warm objects",
+    "Sound waves from movement",
+    "Magnetic fields of vehicles"
+   ],
+   "correct": "B",
+   "explanation": "Warm bodies emit infrared radiation, which the device converts to a visible image. It does not rely on reflected UV, sound or magnetism."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A ballistic missile differs from a cruise missile in that it:",
+   "options": [
+    "Is jet-propelled all the way and breathes air",
+    "Is rocket-powered, carries its own oxidiser, and follows a largely parabolic path",
+    "Cannot leave the ground",
+    "Uses no physics of motion"
+   ],
+   "correct": "B",
+   "explanation": "Ballistic missiles are rocket-powered with onboard oxidiser and then follow a projectile trajectory; cruise missiles are jet-propelled in the atmosphere. Both obey Newtonian mechanics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which physics is most directly used by a civil engineer designing a bridge?",
+   "options": [
+    "Forces, tension, elasticity and vibrations",
+    "Nuclear fission",
+    "Semiconductor doping",
+    "Spectroscopy of stars"
+   ],
+   "correct": "A",
+   "explanation": "Structures must withstand forces and stresses without excessive deformation or vibration. The others belong to nuclear, electronics and astronomy work."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Spectroscopy of starlight mainly tells astronomers a star's:",
+   "options": [
+    "Chemical composition and temperature",
+    "Exact age in years only",
+    "Surface gravity only",
+    "Distance with no other data"
+   ],
+   "correct": "A",
+   "explanation": "Spectral lines identify elements and their strengths indicate temperature; Doppler shifts show motion. Age and distance need additional information."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Seismic waves are used by geologists to study:",
+   "options": [
+    "The chemical bonds in molecules",
+    "The interior structure of the Earth and locate mineral/oil deposits",
+    "The temperature of stars",
+    "Blood flow in vessels"
+   ],
+   "correct": "B",
+   "explanation": "Reflected and refracted seismic waves reveal underground layers. The other options belong to chemistry, astronomy and medicine."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Messages in the nervous system travel as:",
+   "options": [
+    "Light pulses in optical fibres",
+    "Electrical pulses along neurons",
+    "Sound waves in blood",
+    "Heat conduction along bones"
+   ],
+   "correct": "B",
+   "explanation": "Neurons transmit electrical impulses. Optical fibres are technology, and sound/heat are not the nerve signal."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Optical fibre communication works by:",
+   "options": [
+    "Total internal reflection of light inside the fibre",
+    "Sound travelling through glass",
+    "Electrons flowing in copper",
+    "Radio waves in free space"
+   ],
+   "correct": "A",
+   "explanation": "Light is trapped by repeated total internal reflection. Copper-wire and free-space radio are the other communication types."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which is a therapeutic (treatment) medical application?",
+   "options": [
+    "Ultrasound scan of a foetus",
+    "Radiation therapy destroying cancer cells",
+    "Stethoscope listening to the heart",
+    "X-ray of a broken bone"
+   ],
+   "correct": "B",
+   "explanation": "Radiation therapy treats disease. Ultrasound, stethoscope and X-ray in these examples only diagnose."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The physics of chemical bonding is explained mainly by:",
+   "options": [
+    "Atomic and subatomic physics (electrons and their interactions)",
+    "Fluid mechanics",
+    "Acoustics",
+    "Geology"
+   ],
+   "correct": "A",
+   "explanation": "How atoms join into molecules depends on electrons and electromagnetic interaction. The other fields do not explain bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Wireless communication commonly uses:",
+   "options": [
+    "Only copper wires",
+    "Radio waves, microwaves and infrared waves",
+    "Only optical fibres",
+    "Water waves"
+   ],
+   "correct": "B",
+   "explanation": "Wireless systems use electromagnetic waves through space. Wires and fibres are wired communication."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A radar echo returns 200 microseconds after transmission. Taking c = 3.0 x 10^8 m/s, the target distance is:",
+   "options": [
+    "15 km",
+    "30 km",
+    "60 km",
+    "6 km"
+   ],
+   "correct": "B",
+   "explanation": "Distance = c x t / 2 = 3.0x10^8 x 200x10^-6 / 2 = 30,000 m = 30 km. Forgetting the return journey gives 60 km."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing is correct?",
+   "options": [
+    "MRI — ionising X-rays",
+    "CT scan — rotating X-ray projections",
+    "Ultrasound — magnetic resonance",
+    "Stethoscope — radio waves"
+   ],
+   "correct": "B",
+   "explanation": "CT combines X-ray projections from many angles. MRI uses magnetic fields and radio waves, ultrasound uses sound, stethoscope uses acoustics."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A star's spectral lines are shifted toward longer wavelengths. This indicates the star is:",
+   "options": [
+    "Moving toward Earth",
+    "Moving away from Earth",
+    "Stationary and cold",
+    "Rotating with no radial motion"
+   ],
+   "correct": "B",
+   "explanation": "Red shift means recession (Doppler effect). Approach gives blue shift; rotation alone does not shift all lines one way."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Apparent brightness of a star follows an inverse-square law. If its distance doubles, brightness becomes:",
+   "options": [
+    "One half",
+    "One quarter",
+    "Double",
+    "One eighth"
+   ],
+   "correct": "B",
+   "explanation": "Brightness is proportional to 1/d^2, so doubling d gives 1/4. One half would be a 1/d law."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which technology most directly depends on semiconductor physics?",
+   "options": [
+    "Electrical and electronic engineering devices",
+    "Civil bridge design",
+    "Seismic surveying",
+    "Stethoscope acoustics"
+   ],
+   "correct": "A",
+   "explanation": "Transistors and integrated circuits rest on semiconductor physics. The others use mechanics, waves in Earth, and sound."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Earthworms lacking a rigid skeleton move using:",
+   "options": [
+    "Pascal's principle — pressure in body fluid",
+    "Radar echoes",
+    "Photosynthesis",
+    "Magnetic resonance"
+   ],
+   "correct": "A",
+   "explanation": "Fluid pressure transmits force through the body (hydrostatic skeleton). The other options are unrelated mechanisms."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Visible light useful to the eye and photosynthesis lies roughly in the wavelength range:",
+   "options": [
+    "400-700 nm",
+    "1-10 nm",
+    "1-10 cm",
+    "700-1000 micrometres"
+   ],
+   "correct": "A",
+   "explanation": "The book gives about 400-700 nm for visible light. The others are X-ray, microwave and far-infrared ranges."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A medical device that forms images from echoes and is safe for monitoring pregnancy is:",
+   "options": [
+    "CT scanner",
+    "Ultrasound scanner",
+    "Cobalt-60 therapy unit",
+    "X-ray fluoroscope"
+   ],
+   "correct": "B",
+   "explanation": "Ultrasound uses non-ionising sound echoes. CT, cobalt-60 and fluoroscopy involve ionising radiation."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about physics and technology is correct?",
+   "options": [
+    "Technology never helps physics",
+    "New instruments from technology enable new physics discoveries, and physics enables new technology",
+    "Physics is only applied science with no theories",
+    "Engineering needs no physics"
+   ],
+   "correct": "B",
+   "explanation": "They reinforce each other: telescopes, accelerators and computers came from technology and opened new physics. The other statements are false."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In fibre-optic communication compared with copper wire, a major advantage is:",
+   "options": [
+    "It carries signals as light with high bandwidth and low loss",
+    "It works without any physics of light",
+    "It is slower than sound",
+    "It needs no transmitter"
+   ],
+   "correct": "A",
+   "explanation": "Light in fibres carries far more information with less attenuation and interference. It still needs transmitters and obeys optics."
+  }
+ ],
+ "id": 37
+}
