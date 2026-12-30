@@ -1,0 +1,450 @@
+{
+ "title": "Relations and Functions",
+ "subject": "Maths",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 1",
+ "unitTitle": "Relations and Functions",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Mathematics Student Textbook 2023, Unit 1 review (book pp. 64-66), answered by pika. Figure 1.44 in Q5 is described in words in the question text. Sketch questions are answered with the key points and a description of the graph. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. Which of the following sets of ordered pairs are functions? a. (1, 2), (2, 3), (3, 4), (4, 5)  b. (4, 3), (2, 2), (-3, 4), (-3, -3)  c. (1, 2), (2, 3), (1, 3), (4, 5)  d. (1, -1), (1, -6), (4, 2), (2, -3)",
+   "modelAnswer": "Only (a) is a function: each first component 1, 2, 3, 4 appears exactly once. In (b) the first component -3 has two images, 4 and -3. In (c) 1 has images 2 and 3. In (d) 1 has images -1 and -6. A function must give each input exactly one output; different inputs may share an output, but one input may not have two outputs."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. Let R = {(x, y): y is shorter than x}. a. Does (x, x) belong to the relation? Why? b. Is it true that if (x, y) belongs to R, then (y, x) belongs to R? c. If (x, y) and (y, z) belong to R, then is it true that (x, z) belongs to R?",
+   "modelAnswer": "a. No. (x, x) would mean x is shorter than itself, which is impossible. b. No. If (x, y) is in R then y is shorter than x, so x is taller than y; (y, x) would require x to be shorter than y, which is false. c. Yes. (x, y) means y is shorter than x and (y, z) means z is shorter than y, so z is shorter than x, i.e. (x, z) is in R. The relation is transitive."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. Find the domain and range of each of the following relations: a. R is the relation which contains the set of ordered pairs (x, y): y = -3x. b. R is the relation which contains the set of ordered pairs (x, y): x contains -2, -1, 0, 1, 3, 5 and y = 2 - x. c. R is the relation which contains the set of ordered pairs (x, y): y = sqrt(1 - x^2). d. The set of ordered pairs (x, y), where y is a sister of x. e. The set of ordered pairs (x, y), where a pupil in y's class is x.",
+   "modelAnswer": "a. Domain = all real numbers; range = all real numbers (as x runs over all reals, -3x also takes every real value). b. Domain = {-2, -1, 0, 1, 3, 5}; y = 2 - x gives 4, 3, 2, 1, -1, -3, so range = {-3, -1, 1, 2, 3, 4}. c. Need 1 - x^2 >= 0, so -1 <= x <= 1: domain = {x: -1 <= x <= 1}. y = sqrt(1 - x^2) is between 0 and 1: range = {y: 0 <= y <= 1} (the upper half of the unit circle). d. Domain = the set of all people who have at least one sister; range = the set of all females who are a sister of someone. e. Domain = the set of all pupils; range = the set of all teachers (people who have a class)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. Sketch the graph of each of the following relations and find the domain and range. a. y = x^3. b. y <= -x - 1. c. y > 3x - 1. d. y >= 2x - 3. e. y >= 2x and y < x + 1. f. y < -x + 2 and y > x - 3. (Each relation contains the set of ordered pairs (x, y) satisfying the condition.)",
+   "modelAnswer": "a. Cubic curve through the origin, rising from bottom-left to top-right, passing through (-1, -1), (0, 0), (1, 1). Domain = all real numbers; range = all real numbers. b. Solid line y = -x - 1 (through (0, -1) and (-1, 0)); shade on and below it. Domain = all real numbers; range = all real numbers. c. Dotted line y = 3x - 1 (through (0, -1) and (1/3, 0)); shade strictly above it. Domain = all real numbers; range = all real numbers. d. Solid line y = 2x - 3 (through (0, -3) and (3/2, 0)); shade on and above it. Domain = all real numbers; range = all real numbers. e. Solid line y = 2x with shading above it, and dotted line y = x + 1 with shading below it; the two lines meet at (1, 2) and the common region exists only for x < 1. Domain = {x: x < 1}; range = {y: y < 2}. f. Dotted line y = -x + 2 with shading below it, and dotted line y = x - 3 with shading above it; the lines meet at (5/2, -1/2) and the common region exists only for x < 5/2. Domain = {x: x < 5/2}; range = all real numbers."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. For the following graph (Figure 1.44), specify the relation and write down the domain and range. [Figure 1.44: the shaded region below the solid line through (0, -1) and (1, 0), and above the dotted line through (-1, -2) with negative slope.]",
+   "modelAnswer": "The solid boundary line through (0, -1) and (1, 0) is y = x - 1, and the shading is below it, so y <= x - 1. The dotted boundary line through (-1, -2) with slope -1 is y = -x - 3, and the shading is above it, so y > -x - 3 (dotted means the line itself is not included). Relation R = {(x, y): y <= x - 1 and y > -x - 3}. The two conditions can both hold only when -x - 3 < x - 1, i.e. x > -1, so domain = {x: x > -1}. Every real y occurs for a suitable large x, so range = all real numbers."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. Let f(x) = 2x^2 - 5x - 3 and g(x) = -2x^2 + x + 7. a. Find: i) f + g  ii) f - g  iii) (f + g)(-1)  iv) (2f - g)(3). b. Determine the domain of f - g.",
+   "modelAnswer": "a. i) (f + g)(x) = (2x^2 - 5x - 3) + (-2x^2 + x + 7) = -4x + 4. ii) (f - g)(x) = (2x^2 - 5x - 3) - (-2x^2 + x + 7) = 4x^2 - 6x - 10. iii) (f + g)(-1) = -4(-1) + 4 = 8. iv) (2f - g)(x) = 2(2x^2 - 5x - 3) - (-2x^2 + x + 7) = 6x^2 - 11x - 13, so (2f - g)(3) = 54 - 33 - 13 = 8. b. f - g is a polynomial, defined for every real x: domain = all real numbers."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. Let f(x) = 2x^2 - 1 and g(x) = x - 3, then a. Evaluate: i) fg  ii) f/g  iii) (fg)(2)  iv) (f/g)(5). b. Find the domain of f/g.",
+   "modelAnswer": "a. i) (fg)(x) = (2x^2 - 1)(x - 3) = 2x^3 - 6x^2 - x + 3. ii) (f/g)(x) = (2x^2 - 1)/(x - 3). iii) (fg)(2) = f(2)g(2) = 7 x (-1) = -7. iv) (f/g)(5) = f(5)/g(5) = 49/2. b. The denominator x - 3 must not be zero: domain = {x: x is real and x is not 3}."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. If f(x) = (2x - 3)/(x - 1) and g(x) = (x + 8)/x, then a. find: i) fg  ii) f/g  iii) domain of fg and f/g. b. evaluate: i) (fg)(-3)  ii) (f/g)(3)  iii) (3f - f/g)(-1).",
+   "modelAnswer": "a. i) (fg)(x) = [(2x - 3)(x + 8)]/[x(x - 1)]. ii) (f/g)(x) = [(2x - 3)/(x - 1)] / [(x + 8)/x] = x(2x - 3)/[(x - 1)(x + 8)]. iii) fg needs x not 0 and x not 1. f/g needs x not 1 (f defined), x not 0 (g defined) and g(x) not 0, i.e. x not -8; so domain of f/g = {x: x is real, x is not 0, 1 or -8}. b. i) f(-3) = 9/4 and g(-3) = -5/3, so (fg)(-3) = -15/4. ii) f(3) = 3/2 and g(3) = 11/3, so (f/g)(3) = (3/2)/(11/3) = 9/22. iii) f(-1) = 5/2 and g(-1) = -7, so (f/g)(-1) = -5/14; (3f - f/g)(-1) = 15/2 - (-5/14) = 55/7."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. Determine which of the following pairs of formulas define the same function. a. y = x^2; y = x^2, x >= 0. b. y = (x + 1)^2(x - 2); y = x^3 - 3x - 2. c. y = 1/x; y = (x + 1)/(x^2 + x). d. y = 2^x; y = x. e. y = x + 1; y = (x^2 - 1)/(x - 1). f. y = x; y = sqrt(x^2). g. y = x; y = cube root of x^3. h. y = (2x + 1)/x; y = (2x^2 + 7x + 3)/(x^2 + 3x), x > 0.",
+   "modelAnswer": "Two formulas define the same function only if they have the same domain and give the same value at every point of it. a. Not the same: domains are all reals versus x >= 0. b. Same: (x + 1)^2(x - 2) = x^3 - 3x - 2 for all real x. c. Not the same: (x + 1)/(x^2 + x) = 1/x only for x not 0 and x not -1, while 1/x is defined at x = -1. d. Not the same: at x = 2, 2^x = 4 but x = 2. e. Not the same: (x^2 - 1)/(x - 1) = x + 1 only for x not 1. f. Not the same: sqrt(x^2) = |x|, which is -x for x < 0. g. Same: cube root of x^3 = x for every real x. h. Same on x > 0: (2x^2 + 7x + 3)/(x^2 + 3x) = (2x + 1)(x + 3)/[x(x + 3)] = (2x + 1)/x. So the same function: b, g, h. Book slip: in (a) the book prints the letter 'o' instead of the number 0 in x >= 0."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "10. Construct tables of values and sketch each of the following: a. f(x) = 2x - 5  b. 2x + y - 3 = -5  c. f(x) = 7 - 6x - x^2  d. f(x) = 1 - 4x.",
+   "modelAnswer": "a. Table: x = -1, 0, 1, 2, 3 gives f(x) = -7, -5, -3, -1, 1. Straight line, slope 2, y-intercept (0, -5), x-intercept (5/2, 0). b. 2x + y - 3 = -5 gives y = -2x - 2. Table: x = -2, -1, 0, 1, 2 gives y = 2, 0, -2, -4, -6. Straight line, slope -2, y-intercept (0, -2), x-intercept (-1, 0). c. f(x) = 7 - 6x - x^2 = -(x + 3)^2 + 16. Table: x = -7, -5, -3, -1, 0, 1 gives f(x) = 0, 12, 16, 12, 7, 0. Parabola opening downward, vertex (-3, 16), x-intercepts (-7, 0) and (1, 0), y-intercept (0, 7). d. Table: x = -1, 0, 1, 2 gives f(x) = 5, 1, -3, -7. Straight line, slope -4, y-intercept (0, 1), x-intercept (1/4, 0)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. The curve y = x^2 is shifted so that its axis of symmetry is the line x = 1 and its orthogonal axis is y = -4. a. Write down the equation of the new curve. b. Find the coordinates of the points where this new curve cuts the x and y axes. c. Sketch the curve.",
+   "modelAnswer": "a. The vertex moves from (0, 0) to (1, -4), so the new curve is y = (x - 1)^2 - 4 = x^2 - 2x - 3. b. x-axis: (x - 1)^2 - 4 = 0 gives x - 1 = 2 or x - 1 = -2, so x = 3 or x = -1: points (3, 0) and (-1, 0). y-axis: x = 0 gives y = -3: point (0, -3). c. Parabola opening upward with vertex (1, -4), axis x = 1, crossing the axes at (-1, 0), (3, 0) and (0, -3)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "12. The curve y = x^2 is shifted so that its axis of symmetry is the line x = 1 and its orthogonal axis is y = 3. a. Write down the equation of the new curve. b. Find the coordinates of the points where this new curve cuts the x and y axes. c. Sketch the curve.",
+   "modelAnswer": "a. The vertex moves to (1, 3): y = (x - 1)^2 + 3 = x^2 - 2x + 4. b. x-axis: (x - 1)^2 + 3 = 0 has no real solution, so the curve does not cut the x-axis. y-axis: x = 0 gives y = 4: point (0, 4). c. Parabola opening upward, vertex (1, 3) above the x-axis, axis x = 1, y-intercept (0, 4)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "13. The curve y = -x^2 is shifted so that its axis of symmetry is the line x = 1 and its orthogonal axis is y = 3. a. Write down the equation of the new curve. b. Find the coordinates of the points where this new curve cuts the x and y axes. c. Sketch the curve.",
+   "modelAnswer": "a. The vertex moves to (1, 3) and the parabola opens downward: y = -(x - 1)^2 + 3 = -x^2 + 2x + 2. b. x-axis: -(x - 1)^2 + 3 = 0 gives x = 1 + sqrt(3) or x = 1 - sqrt(3): points (1 + sqrt(3), 0) and (1 - sqrt(3), 0). y-axis: x = 0 gives y = 2: point (0, 2). c. Parabola opening downward, vertex (1, 3), axis x = 1, crossing the axes at the points found."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "14. By using shifting rule, sketch the graph of each of the following: a. y = x^2 - 4x + 2  b. y = -x^2 - 6x - 8.",
+   "modelAnswer": "a. y = x^2 - 4x + 2 = (x - 2)^2 - 2: the graph of y = x^2 shifted 2 units right and 2 units down. Vertex (2, -2), axis x = 2, opens upward, x-intercepts 2 + sqrt(2) and 2 - sqrt(2), y-intercept (0, 2). b. y = -x^2 - 6x - 8 = -(x + 3)^2 + 1: the graph of y = -x^2 shifted 3 units left and 1 unit up. Vertex (-3, 1), axis x = -3, opens downward, x-intercepts (-2, 0) and (-4, 0), y-intercept (0, -8)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "15. A mobile phone technician uses the linear function C(t) = 2t + 100 to determine the cost of repair where the time in hours is t and C(t) is the cost in Birr. How much will you pay if it takes him 3 hours to repair your mobile?",
+   "modelAnswer": "C(3) = 2(3) + 100 = 106. You will pay 106 Birr (100 Birr fixed charge plus 2 Birr per hour for 3 hours)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which set of ordered pairs is a function?",
+   "options": [
+    "{(1, 2), (1, 3), (2, 4)}",
+    "{(1, 2), (2, 2), (3, 5)}",
+    "{(2, 1), (2, 2), (3, 3)}",
+    "{(0, 1), (0, -1), (1, 1)}"
+   ],
+   "correct": "B",
+   "explanation": "In B each input 1, 2, 3 appears once (outputs may repeat: 2 appears twice, that is allowed). In A, C and D one input has two different outputs, so they are not functions."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The domain of f(x) = sqrt(x - 2) is:",
+   "options": [
+    "x > 2",
+    "x >= 2",
+    "x <= 2",
+    "all real numbers"
+   ],
+   "correct": "B",
+   "explanation": "The expression under a square root must be non-negative: x - 2 >= 0, so x >= 2. x > 2 wrongly excludes x = 2, where f(2) = 0 is defined."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The range of f(x) = x^2 + 3 is:",
+   "options": [
+    "y >= 0",
+    "y > 3",
+    "y >= 3",
+    "all real numbers"
+   ],
+   "correct": "C",
+   "explanation": "x^2 >= 0, so x^2 + 3 >= 3, and the value 3 is reached at x = 0. So the range is y >= 3, not y > 3."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If f(x) = 3x - 1, then f(4) is:",
+   "options": [
+    "11",
+    "12",
+    "7",
+    "-11"
+   ],
+   "correct": "A",
+   "explanation": "f(4) = 3(4) - 1 = 12 - 1 = 11. 12 forgets the -1."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which function is one-to-one on the set of real numbers?",
+   "options": [
+    "f(x) = x^2",
+    "f(x) = |x|",
+    "f(x) = 5",
+    "f(x) = x^3"
+   ],
+   "correct": "D",
+   "explanation": "For f(x) = x^3 different inputs always give different outputs. x^2 and |x| give f(-1) = f(1), and a constant function gives the same output for every input."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which function from the real numbers to the real numbers is onto?",
+   "options": [
+    "f(x) = x^2",
+    "f(x) = 2x + 1",
+    "f(x) = sqrt(x)",
+    "f(x) = 1/x"
+   ],
+   "correct": "B",
+   "explanation": "For any real y, x = (y - 1)/2 gives f(x) = y, so 2x + 1 is onto. x^2 never gives negative values, sqrt(x) is not defined for negative x and never negative, and 1/x never gives 0."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A graph represents a function if:",
+   "options": [
+    "every horizontal line meets it at most once",
+    "every vertical line meets it at most once",
+    "it passes through the origin",
+    "it is a straight line"
+   ],
+   "correct": "B",
+   "explanation": "The vertical line test: a vertical line x = a meets the graph at the points with input a; a function allows at most one such point. The horizontal line test is for one-to-one, not for being a function."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If f(x) = x + 2 and g(x) = x^2, then (f + g)(2) is:",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "16"
+   ],
+   "correct": "B",
+   "explanation": "f(2) = 4 and g(2) = 4, so (f + g)(2) = 4 + 4 = 8."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The domain of f(x) = 1/(x - 3) is:",
+   "options": [
+    "all real numbers",
+    "x > 3",
+    "x is not 3",
+    "x < 3"
+   ],
+   "correct": "C",
+   "explanation": "Only the value that makes the denominator zero is excluded: x = 3. All other real values, greater or smaller, are allowed."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The vertex of y = (x - 2)^2 + 5 is:",
+   "options": [
+    "(-2, 5)",
+    "(2, -5)",
+    "(2, 5)",
+    "(5, 2)"
+   ],
+   "correct": "C",
+   "explanation": "In vertex form y = (x - h)^2 + k the vertex is (h, k) = (2, 5). The sign of h is read opposite to how it appears."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For f(x) = -3x + 4, the slope and y-intercept are:",
+   "options": [
+    "slope 3, intercept -4",
+    "slope -3, intercept 4",
+    "slope 4, intercept -3",
+    "slope -3, intercept -4"
+   ],
+   "correct": "B",
+   "explanation": "In f(x) = ax + b, a is the slope and (0, b) is the y-intercept: slope -3, y-intercept (0, 4)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The zeros of f(x) = x^2 - 4 are:",
+   "options": [
+    "x = 4 only",
+    "x = 2 only",
+    "x = 2 and x = -2",
+    "x = 0"
+   ],
+   "correct": "C",
+   "explanation": "x^2 - 4 = 0 gives x^2 = 4, so x = 2 or x = -2. Forgetting the negative root is the common trap."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For the relation R = {(1, 5), (2, 6), (3, 6)}, the range is:",
+   "options": [
+    "{1, 2, 3}",
+    "{5, 6}",
+    "{5, 6, 6}",
+    "{1, 2, 3, 5, 6}"
+   ],
+   "correct": "B",
+   "explanation": "The range is the set of second components, listed once each: {5, 6}. {1, 2, 3} is the domain."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which parabola opens downward?",
+   "options": [
+    "y = 2x^2 + x",
+    "y = x^2 - 4x",
+    "y = -x^2 + 6x - 8",
+    "y = 3x^2 + 1"
+   ],
+   "correct": "C",
+   "explanation": "A parabola y = ax^2 + bx + c opens downward when a < 0. Only C has a negative leading coefficient (-1)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The graph of y = x^2 + 3 is the graph of y = x^2 shifted:",
+   "options": [
+    "3 units down",
+    "3 units up",
+    "3 units right",
+    "3 units left"
+   ],
+   "correct": "B",
+   "explanation": "Adding a constant outside the square shifts the graph vertically: +3 moves every point 3 units up, so the vertex moves from (0, 0) to (0, 3)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Let A and B be two sets and f be a function from A into B (f: A → B). In order to say f is an onto function which one of the following conditions should be fulfilled?",
+   "options": [
+    "If each element x in A is the pre-image of at least one element y in B under f, then f is onto function.",
+    "If any two elements in B are the images of exactly one element of A, then f is onto function.",
+    "If you can find two distinct elements in A that are the pre-image of exactly one element of B, then f cannot be onto function.",
+    "If you can find an element y in B that is not an image of any one of the elements of A, then f is not onto function."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Onto means every y in B has a pre-image; D states exactly the failure condition. Note D phrases the negation, as printed.",
+   "source": "Temari.et — Grade 12 Mathematics 2013 E.C. entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2013",
+   "year": "2013 E.C.",
+   "topic": "Grade 10 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The domain of f(x) = sqrt(4 - x^2) is:",
+   "options": [
+    "x <= 2",
+    "-2 <= x <= 2",
+    "x >= -2",
+    "all real numbers"
+   ],
+   "correct": "B",
+   "explanation": "Need 4 - x^2 >= 0, i.e. x^2 <= 4, so -2 <= x <= 2. One-sided answers forget one of the two bounds."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The range of f(x) = 5 - (x - 1)^2 is:",
+   "options": [
+    "y <= 5",
+    "y >= 5",
+    "y < 5",
+    "all real numbers"
+   ],
+   "correct": "A",
+   "explanation": "(x - 1)^2 >= 0, so 5 - (x - 1)^2 <= 5, with equality at x = 1. The maximum value 5 is attained, so y <= 5, not y < 5."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If f(x) = 2x^2 - 3x + 1, then f(-1) is:",
+   "options": [
+    "0",
+    "2",
+    "6",
+    "-4"
+   ],
+   "correct": "C",
+   "explanation": "f(-1) = 2(1) - 3(-1) + 1 = 2 + 3 + 1 = 6. The sign of -3x at x = -1 is the trap."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If f(x) = x + 1 and g(x) = x^2 - 4, the domain of f/g excludes:",
+   "options": [
+    "x = 2 only",
+    "x = -2 only",
+    "x = 2 and x = -2",
+    "x = -1"
+   ],
+   "correct": "C",
+   "explanation": "f/g is undefined where g(x) = 0: x^2 - 4 = 0 gives x = 2 and x = -2. x = -1 makes the numerator zero, which is allowed."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pair of formulas defines the same function?",
+   "options": [
+    "y = x and y = sqrt(x^2)",
+    "y = x + 2 and y = (x^2 - 4)/(x - 2)",
+    "y = 2x + 2 and y = 2(x + 1)",
+    "y = 1/x and y = (x + 1)/(x^2 + x)"
+   ],
+   "correct": "C",
+   "explanation": "2(x + 1) = 2x + 2 for every real x, same domain and same values. A fails for x < 0 since sqrt(x^2) = |x|. B and D fail because cancelling removes a point (x = 2 and x = -1) from the domain."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The number of one-to-one correspondences (bijections) from {1, 2, 3} to {a, b, c} is:",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "27"
+   ],
+   "correct": "B",
+   "explanation": "The image of 1 can be chosen 3 ways, then the image of 2 in 2 ways, then the image of 3 is forced: 3 x 2 x 1 = 6. 27 counts all functions, including non-bijective ones."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The vertex of y = x^2 - 6x + 5 is:",
+   "options": [
+    "(3, -4)",
+    "(-3, -4)",
+    "(3, 4)",
+    "(6, 5)"
+   ],
+   "correct": "A",
+   "explanation": "Complete the square: y = (x - 3)^2 - 4, so the vertex is (3, -4). Equivalently x = -b/(2a) = 6/2 = 3 and y = 9 - 18 + 5 = -4."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A linear function f satisfies f(0) = 3 and f(2) = 7. Then f(x) is:",
+   "options": [
+    "f(x) = 2x + 3",
+    "f(x) = 3x + 2",
+    "f(x) = 2x - 3",
+    "f(x) = 4x + 3"
+   ],
+   "correct": "A",
+   "explanation": "f(0) = 3 is the intercept. The slope is (7 - 3)/(2 - 0) = 2. So f(x) = 2x + 3."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which point satisfies both y >= 2x - 3 and y < x + 1?",
+   "options": [
+    "(2, 0)",
+    "(0, 0)",
+    "(0, 2)",
+    "(1, 2)"
+   ],
+   "correct": "B",
+   "explanation": "Test each point in both inequalities. (0, 0): 0 >= -3 true and 0 < 1 true, so B works. (2, 0): 0 >= 1 false. (0, 2): 2 < 1 false. (1, 2): 2 >= -1 true but 2 < 2 false (the second inequality is strict)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A taxi charges 50 Birr plus 10 Birr per kilometre. The cost C for d kilometres is:",
+   "options": [
+    "C = 10d + 50",
+    "C = 50d + 10",
+    "C = 60d",
+    "C = 10(d + 50)"
+   ],
+   "correct": "A",
+   "explanation": "Fixed charge 50 plus 10 per kilometre: C = 10d + 50. B swaps the fixed charge and the rate."
+  }
+ ],
+ "id": 23
+}

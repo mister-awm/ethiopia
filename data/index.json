@@ -3,8 +3,8 @@
  "source": "MoE 2023 curriculum structure via deep research report 2026-12-21; unit titles only, no textbook questions republished",
  "totalCourses": 42,
  "totalUnits": 328,
- "readyUnits": 11,
- "readyQuestions": 513,
+ "readyUnits": 18,
+ "readyQuestions": 866,
  "categories": [
   "Review",
   "Exercise",
@@ -739,9 +739,11 @@
     {
      "n": 1,
      "title": "Relations and Functions",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 41,
+     "category": "Review",
+     "quizId": 23,
+     "path": "data/g10/maths/u01.json"
     },
     {
      "n": 2,
@@ -760,9 +762,11 @@
     {
      "n": 4,
      "title": "Trigonometric Functions",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 62,
+     "category": "Review",
+     "quizId": 24,
+     "path": "data/g10/maths/u04.json"
     },
     {
      "n": 5,
@@ -803,9 +807,11 @@
     {
      "n": 2,
      "title": "Uniformly Accelerated Motion",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 40,
+     "category": "Review",
+     "quizId": 25,
+     "path": "data/g10/physics/u02.json"
     },
     {
      "n": 3,
@@ -862,9 +868,11 @@
     {
      "n": 3,
      "title": "Important Inorganic Compounds",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 63,
+     "category": "Review",
+     "quizId": 22,
+     "path": "data/g10/chemistry/u03.json"
     },
     {
      "n": 4,
@@ -898,16 +906,20 @@
     {
      "n": 1,
      "title": "Sub-fields of Biology",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 47,
+     "category": "Review",
+     "quizId": 19,
+     "path": "data/g10/biology/u01.json"
     },
     {
      "n": 2,
      "title": "Plants",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 54,
+     "category": "Review",
+     "quizId": 20,
+     "path": "data/g10/biology/u02.json"
     },
     {
      "n": 3,
@@ -919,9 +931,11 @@
     {
      "n": 4,
      "title": "Cell Reproduction",
-     "status": "coming",
-     "questions": 0,
-     "category": "Review"
+     "status": "ready",
+     "questions": 46,
+     "category": "Review",
+     "quizId": 21,
+     "path": "data/g10/biology/u04.json"
     },
     {
      "n": 5,

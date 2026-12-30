@@ -1,0 +1,544 @@
+{
+ "title": "Cell Reproduction",
+ "subject": "Biology",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 4",
+ "unitTitle": "Cell Reproduction",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Biology Student Textbook 2023, Unit 4 review (book p. 93), answered by pika. True/False items kept as short answers; Matching items converted to MCQ using Column B terms. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: It is meiosis I that resembles mitosis.",
+   "modelAnswer": "False. Meiosis II resembles mitosis because sister chromatids separate. In meiosis I homologous chromosomes separate and chromosome number is reduced from diploid to haploid."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Homologus chromosomes are duplicated one parent chromosomes.",
+   "modelAnswer": "False. Homologous chromosomes are a pair: one maternal and one paternal chromosome with corresponding genes. Duplicated copies of one chromosome joined at the centromere are sister chromatids. Book slip: \"Homologus\" for homologous."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Meiosis results in four haploid daughter cells.",
+   "modelAnswer": "True. One diploid mother cell divides twice in meiosis to form four haploid daughter cells/gametes."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: DNA duplication is the longest phase of the interphase.",
+   "modelAnswer": "False. DNA duplication occurs in S phase. Interphase as a whole is the long preparation stage, and G1 is generally the longest gap/growth phase shown in the book figure; S is specifically DNA synthesis."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Prokaryotic organisms like Bacteria do not divide by mitosis.",
+   "modelAnswer": "True. Bacteria are prokaryotes without a true nucleus/mitotic spindle; they divide mainly by binary fission, not mitosis."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: known as cytoplasmic division",
+   "options": [
+    "Anaphase",
+    "Cytokinesis",
+    "Homologous chromosomes",
+    "Interphase"
+   ],
+   "correct": "B",
+   "explanation": "Cytokinesis is cytoplasmic division after nuclear division. Anaphase separates chromatids; interphase is preparation."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: paired maternal and paternal chromosomes",
+   "options": [
+    "Cytokinesis",
+    "Metaphase",
+    "Homologous chromosomes",
+    "Sister chromatids"
+   ],
+   "correct": "C",
+   "explanation": "Homologous chromosomes are maternal-paternal pairs. Sister chromatids are duplicated copies of one chromosome."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: pull chromosomes to opposite ends of a cell",
+   "options": [
+    "Interphase",
+    "Telophase",
+    "Metaphase",
+    "Spindle fiber"
+   ],
+   "correct": "D",
+   "explanation": "Spindle fibers pull separated chromosomes/chromatids to opposite poles, especially in anaphase."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: arrangement of chromosomes at the equatorial plane",
+   "options": [
+    "Metaphase",
+    "Anaphase",
+    "Telophase",
+    "Interphase"
+   ],
+   "correct": "A",
+   "explanation": "In metaphase chromosomes line up at the metaphase plate/equatorial plane."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: separation of sister chromatids",
+   "options": [
+    "Telophase",
+    "Anaphase",
+    "Interphase",
+    "Metaphase"
+   ],
+   "correct": "B",
+   "explanation": "Sister chromatids separate in anaphase of mitosis and anaphase II of meiosis, then move to opposite poles."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: duplicated one parent chromosomes",
+   "options": [
+    "Homologous chromosomes",
+    "Spindle fiber",
+    "Sister chromatids",
+    "Cytokinesis"
+   ],
+   "correct": "C",
+   "explanation": "Sister chromatids are two copies of one maternal or paternal chromosome linked by centromere/cohesive protein. Homologous chromosomes are maternal + paternal pair."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the importance of meiosis to sexually reproducing organisms?",
+   "modelAnswer": "Meiosis halves chromosome number from diploid (2n) to haploid (n) in gametes, so fertilization restores the normal diploid number instead of doubling every generation (human 23 + 23 = 46). It also creates genetic variation through independent assortment and crossing over/synapsis, helping adaptation and evolution."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Mention at least two important features of cancer cells.",
+   "modelAnswer": "Cancer cells divide in an unregulated/excessive manner because cell-cycle control fails; they do not respond normally to control signals, may not communicate with healthy cells, may not anchor securely, can invade other tissues and travel/spread to other body parts, and may not carry out normal cell functions."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the difference between interphase and prophase?",
+   "modelAnswer": "Interphase is the preparation stage before division: cell grows (G1), DNA replicates (S), and final preparations/protein synthesis occur (G2); nucleus/nucleolus are present and chromosomes are not yet condensed as separate visible bodies. Prophase is the first stage of mitosis/meiosis division: chromosomes shorten, thicken and become visible as sister chromatids, nuclear membrane breaks down, nucleolus disappears, centrosomes move to poles and spindle fibers form."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What would happen if there is no cytoplasmic division at the end of telophase?",
+   "modelAnswer": "Nuclear division would produce two nuclei but the cytoplasm would not split, forming one cell with two nuclei (binucleate/multinucleate cell) instead of two separate daughter cells. Repeated cycles without cytokinesis can produce a large multinucleate cell and abnormal growth."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "If a cell is having 2n=40 divide by meiosis A. How many cells are formed at the end of meiosis i? Meiosis ii? B. How many chromosomes are there in each daughter cells at the end of meiosis i? Meiosis ii? C .How many set of chromosome(s)/is/ are there at the end of meiosis i? Meiosis ii?",
+   "modelAnswer": "A: End of meiosis I = 2 cells. End of meiosis II = 4 cells. B: Each cell after meiosis I has 20 chromosomes (haploid number, each still with sister chromatids). Each cell after meiosis II also has 20 chromosomes. C: One set (haploid, n=20) after meiosis I and one set (n=20) after meiosis II. Book slip: Figure 4.4 labels cells after meiosis I as diploid; they are haploid in chromosome number."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "If a species A has 2n=28 chromosome and species B has 2n=32 chromosomes and allowed to interbreed together to produce another organism(species C). What would be the number of chromosomes in species C?",
+   "modelAnswer": "Gamete from A has n=14; gamete from B has n=16. Fertilization gives 14 + 16 = 30 chromosomes in species C (assuming viable hybrid formation)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the difference between haploid and diploid cells? Are your skin cells haploid or diploid? What about germ cells? Gametes?",
+   "modelAnswer": "Diploid (2n) cells have two sets of chromosomes (pairs of homologous chromosomes); haploid (n) cells have one set. Human skin/body (somatic) cells are diploid, 46 chromosomes. Germ cells in reproductive organs that undergo meiosis start diploid, but gametes (sperm/egg) are haploid, 23 chromosomes."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The two main divisions of the cell cycle are",
+   "options": [
+    "Prophase and telophase",
+    "Interphase and cell division",
+    "Mitosis and cytokinesis only",
+    "G1 and G2"
+   ],
+   "correct": "B",
+   "explanation": "Cell cycle = interphase (preparation) + cell division (nuclear division and cytokinesis)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "DNA replication/synthesis occurs in",
+   "options": [
+    "G1 phase",
+    "S phase",
+    "G2 phase",
+    "Telophase"
+   ],
+   "correct": "B",
+   "explanation": "S phase is synthesis phase where DNA replicates. G1 growth/accumulation; G2 final preparation."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "During G2 phase the cell mainly",
+   "options": [
+    "Replicates DNA for the first time",
+    "Replenishes energy, synthesizes proteins for chromosome movement and duplicates some organelles",
+    "Separates sister chromatids",
+    "Forms gametes"
+   ],
+   "correct": "B",
+   "explanation": "G2 is second gap: energy/protein preparation and organelle duplication before mitotic phase."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Karyokinesis means",
+   "options": [
+    "Cytoplasmic division",
+    "Nuclear division",
+    "DNA synthesis",
+    "Cell growth"
+   ],
+   "correct": "B",
+   "explanation": "Karyokinesis is nuclear division (mitosis/meiosis); cytokinesis is cytoplasmic division."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Mitosis normally produces",
+   "options": [
+    "Four haploid cells",
+    "Two identical diploid daughter cells",
+    "Two haploid gametes",
+    "One binucleate cell"
+   ],
+   "correct": "B",
+   "explanation": "A diploid mother cell gives two diploid daughter cells identical in chromosome number/kind."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Chromosomes shorten, thicken, become visible and nuclear membrane breaks down in",
+   "options": [
+    "Interphase",
+    "Prophase",
+    "Metaphase",
+    "Telophase"
+   ],
+   "correct": "B",
+   "explanation": "Prophase: condensation, nucleolus disappears, nuclear membrane breaks, spindle begins. Telophase reverses many of these."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In anaphase of mitosis, what separates and moves to opposite poles?",
+   "options": [
+    "Homologous chromosomes",
+    "Sister chromatids",
+    "Centrosomes only",
+    "Nuclear membranes"
+   ],
+   "correct": "B",
+   "explanation": "Centromeres divide/cohesion breaks and sister chromatids are pulled apart. Homologous separation is anaphase I of meiosis."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Cytokinesis in plant cells differs from animal cells because plants",
+   "options": [
+    "Pinch in the middle only",
+    "Lay down a new wall/middle lamella between daughter cells",
+    "Do not divide cytoplasm",
+    "Have no nucleus"
+   ],
+   "correct": "B",
+   "explanation": "Rigid plant cell wall prevents simple pinching; a cell plate/new wall (middle lamella) forms between daughter cells. Animal cells constrict/pinch."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Meiosis occurs mainly in",
+   "options": [
+    "Skin cells",
+    "Reproductive organs such as testes, ovaries, anthers and ovules",
+    "Root cortex only",
+    "Dead xylem cells"
+   ],
+   "correct": "B",
+   "explanation": "Meiosis forms gametes in reproductive organs. Mitosis occurs in somatic/body cells for growth/repair."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Crossing over/synapsis of homologous chromosomes is associated with",
+   "options": [
+    "Prophase I",
+    "Metaphase II",
+    "Telophase of mitosis",
+    "Cytokinesis"
+   ],
+   "correct": "A",
+   "explanation": "In prophase I homologous chromosomes pair (synapsis) and crossing over can exchange segments, increasing variation."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In anaphase I, the key event is",
+   "options": [
+    "Sister chromatids separate",
+    "Homologous chromosomes separate; centromeres do not divide",
+    "DNA replicates again",
+    "Nuclear membrane reforms"
+   ],
+   "correct": "B",
+   "explanation": "Anaphase I separates homologous pairs, reducing diploid to haploid; sister chromatids stay joined until anaphase II."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Human somatic cells have 46 chromosomes. A human egg cell normally has",
+   "options": [
+    "92",
+    "46",
+    "23",
+    "12"
+   ],
+   "correct": "C",
+   "explanation": "Gametes are haploid n=23; fertilization 23+23 restores 46."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Cancer results mainly from",
+   "options": [
+    "Failure to control cell cycle/division",
+    "Too much cytokinesis only",
+    "Normal contact inhibition",
+    "Meiosis in skin"
+   ],
+   "correct": "A",
+   "explanation": "If regulatory control fails, cells divide excessively/unregulated and may invade tissues: cancer."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Dr Melaku Worede is renowned for",
+   "options": [
+    "Endod molluscicide",
+    "Preserving Ethiopia’s genetic wealth/seeds and Plant Genetic Resource Centre",
+    "Sorghum World Food Prize",
+    "Chimpanzee studies"
+   ],
+   "correct": "B",
+   "explanation": "Melaku Worede built seed conservation, directed Plant Genetic Resource Centre from 1979, promoted native landrace seeds; Right Livelihood Award 1989."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "As a cell grows very large, division is needed because",
+   "options": [
+    "Surface area to volume ratio becomes low and nucleus control/transport become inadequate",
+    "Chromosomes disappear",
+    "Cell wall becomes alive",
+    "DNA stops replicating forever"
+   ],
+   "correct": "A",
+   "explanation": "Large cells have low surface-area-to-volume ratio, diffusion becomes inadequate and nuclear control is reduced; division restores manageable size."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following sentences explains how crossing over brings variation?",
+   "options": [
+    "In meiosis I, there is splitting up of pairs of homologous chromosomes and line up.",
+    "In meiosis I, there is exchange of a section of DNA between chromatids.",
+    "In meiosis II, homologous chromosomes align themselves independent of other pairs.",
+    "In meiosis II, chromatids from each chromosome are separated at random."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Crossing over in prophase I exchanges DNA segments between non-sister chromatids, creating new allele combinations.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following sentences is correct about mitosis? It",
+   "options": [
+    "is the division of sex cells resulting in identical daughter cells.",
+    "produces four different daughter cells from a single cell.",
+    "is the division of somatic cells to make identical daughter cells.",
+    "produces half number of chromosomes from the original cell."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Mitosis divides somatic cells into two genetically identical diploid daughters; four haploid cells is meiosis.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following stages of cell division is correctly described in meiosis II?",
+   "options": [
+    "Prophase II - pairs of homologous chromosomes split up",
+    "Anaphase II - chromatids from each chromosome separate",
+    "Metaphase II - chromosomes pair and exchange segments",
+    "Telophase II - two haploid cells are produced"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). In anaphase II sister chromatids separate; homologue pairing/exchange happens in meiosis I.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A cell with 2n=16 undergoes mitosis. Each daughter cell will have",
+   "options": [
+    "8 chromosomes",
+    "16 chromosomes",
+    "32 chromosomes",
+    "4 chromosomes"
+   ],
+   "correct": "B",
+   "explanation": "Mitosis keeps chromosome number: 2n=16 mother gives two 2n=16 daughters. Meiosis would give n=8."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A cell with 2n=24 completes meiosis I. Each resulting cell has how many chromosomes and sets?",
+   "options": [
+    "24 chromosomes, 2 sets",
+    "12 chromosomes, 1 set",
+    "24 chromosomes, 1 set",
+    "12 chromosomes, 2 sets"
+   ],
+   "correct": "B",
+   "explanation": "Meiosis I is reduction division: 2n=24 -> two cells with n=12, one set each (chromosomes still duplicated chromatids)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which event does NOT occur between meiosis I and meiosis II?",
+   "options": [
+    "Cytokinesis may occur",
+    "DNA replication occurs again",
+    "Cells enter meiosis II with haploid number",
+    "Spindles form for second division"
+   ],
+   "correct": "B",
+   "explanation": "There is no further DNA duplication between meiosis I and II; otherwise chromosome number would not stay reduced."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A microscope shows chromosomes lined up at the equator, each sister chromatid attached to spindle from opposite poles. Stage is",
+   "options": [
+    "Prophase",
+    "Metaphase",
+    "Anaphase",
+    "Telophase"
+   ],
+   "correct": "B",
+   "explanation": "Metaphase is arrangement phase at metaphase plate/equatorial plane."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which comparison is correct?",
+   "options": [
+    "Mitosis: one division, 2 diploid identical cells; Meiosis: two divisions, 4 haploid cells",
+    "Mitosis: gametes; Meiosis: skin repair",
+    "Mitosis: homologous separate; Meiosis II: DNA replicates",
+    "Both produce four haploid cells"
+   ],
+   "correct": "A",
+   "explanation": "Mitosis maintains number/identity for growth/repair; meiosis reduces number and forms gametes with variation."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If cytokinesis fails repeatedly after mitosis, the likely result is",
+   "options": [
+    "Haploid gametes",
+    "Multinucleate cell",
+    "No nuclei",
+    "Cancer immediately in all cases"
+   ],
+   "correct": "B",
+   "explanation": "Nuclei divide but cytoplasm does not, producing binucleate/multinucleate cells. Cancer is uncontrolled division, a different failure."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Species A 2n=20 and species B 2n=26 interbreed. Hybrid zygote chromosome number is",
+   "options": [
+    "46",
+    "23",
+    "20",
+    "26"
+   ],
+   "correct": "B",
+   "explanation": "Gametes: A n=10, B n=13; zygote 10+13=23."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which is a feature of homologous chromosomes but not sister chromatids?",
+   "options": [
+    "They are exact copies joined at centromere",
+    "One is maternal and the other paternal, with corresponding genes",
+    "They separate in anaphase II only",
+    "They form after DNA replication as identical copies"
+   ],
+   "correct": "B",
+   "explanation": "Homologous pair = maternal + paternal corresponding chromosomes. Sister chromatids are duplicated copies of one chromosome."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A tumour cell ignores stop signals, does not anchor securely and spreads to other tissues. This shows",
+   "options": [
+    "Normal mitosis",
+    "Cancer cell behaviour/metastasis tendency",
+    "Meiosis",
+    "Interphase arrest"
+   ],
+   "correct": "B",
+   "explanation": "Unregulated division, loss of anchoring/communication and invasion/spread are cancer features in the book."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Why must gametes be haploid?",
+   "options": [
+    "To double chromosome number each generation",
+    "So fertilization restores diploid number and keeps species number constant",
+    "To make skin cells diploid",
+    "To avoid DNA replication"
+   ],
+   "correct": "B",
+   "explanation": "If gametes were diploid, zygote would double (human 92). Haploid gametes restore 2n at fertilization."
+  }
+ ],
+ "id": 21
+}

@@ -1,0 +1,455 @@
+{
+ "title": "Uniformly Accelerated Motion",
+ "subject": "Physics",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 2",
+ "unitTitle": "Uniformly Accelerated Motion",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Physics Student Textbook 2023, Unit 2 'End of unit questions and problems' (book pp. 55-57), answered by pika. Figure questions (10, 11, 13) have the graph/concept map described in words with the values shown. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. A runner travels around rectangular track with length 50 m and width 20 m. After traveling around the rectangular track twice, the runner back to its starting point. Determine the distance and displacement of the runner.",
+   "modelAnswer": "Distance: one lap = 2 x (50 + 20) = 140 m, so two laps = 280 m. Displacement = 0, because the runner ends at the starting point; displacement depends only on start and end positions, not on the path taken."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. How do intervals of constant acceleration appear on a velocity-time graph?",
+   "modelAnswer": "As a straight line with constant slope (an inclined straight line). The slope of a velocity-time graph is the acceleration, so constant acceleration gives a constant slope. If the acceleration is zero the line is horizontal."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. A truck on a straight road starts from rest, accelerating at 2 m/s^2 until it reaches a speed of 20 m/s. Then the truck travels for 20 s at constant speed until the brakes applied, are stopping the truck in a uniform manner in an additional 5 s. (a) how long is the truck in motion? (b) What is the average speed of the truck for the motion described?",
+   "modelAnswer": "(a) Accelerating: t = v/a = 20/2 = 10 s. Constant speed: 20 s. Braking: 5 s. Total time in motion = 10 + 20 + 5 = 35 s. (b) Distances: accelerating, average speed 10 m/s for 10 s = 100 m; constant speed 20 m/s for 20 s = 400 m; braking, average speed 10 m/s for 5 s = 50 m. Total distance = 550 m. Average speed = 550/35 = 15.7 m/s (about 16 m/s)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. If a student rides her bicycle in a straight line for 15 minutes with an average velocity of 12.5 km/h South, how far has she ridden?",
+   "modelAnswer": "Distance = average velocity x time = 12.5 km/h x 0.25 h = 3.125 km. She has ridden 3.125 km (about 3.1 km) south."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. A race car travels on a racetrack at 44 m/s and slows at a constant rate to a velocity of 22 m/s over 11 s. How far does it move during this time?",
+   "modelAnswer": "Average velocity = (44 + 22)/2 = 33 m/s. Distance = 33 x 11 = 363 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. A truck is traveling at 22 m/s when the driver notices a speed limit sign for the town ahead. He slows down to a speed of 14 m/s. He travels a distance of 125 m while he is slowing down. (a) Calculate the acceleration of the truck. (b) How long did it take the truck driver to change his speed?",
+   "modelAnswer": "(a) v^2 = u^2 + 2as: 14^2 = 22^2 + 2 x a x 125, so 196 = 484 + 250a, giving a = -288/250 = -1.15 m/s^2. The negative sign means deceleration of 1.15 m/s^2. (b) v = u + at: 14 = 22 - 1.15t, so t = 8/1.15 = about 6.9 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. A rock is dropped from a bridge. What happens to the magnitude of the acceleration and the speed of the rock as it falls? [neglect friction]",
+   "modelAnswer": "The acceleration stays constant, equal to g (about 9.8 m/s^2) downward, the whole way down. The speed increases uniformly, growing by about 9.8 m/s every second."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. A brick is dropped from rest from a height of 4.9 m. How long does it take the brick to reach the ground?",
+   "modelAnswer": "s = 1/2 gt^2, so 4.9 = 1/2 x 9.8 x t^2 = 4.9 t^2, giving t^2 = 1 and t = 1 s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. The velocity of a car changes over an 8 s time period as shown in the following table. Velocity (m/s): 0, 4, 8, 12, 16, 20, 20, 20, 20 at Time (s): 0, 1, 2, 3, 4, 5, 6, 7, 8. (a) Plot the velocity-time graph of the motion. (b) What is the displacement of the car during the entire 8 s? (c) Find the slope of the line between t = 0 s and t = 4 s? What does this slope represent? (d) Find the slope of the line between t = 5 s and t = 7 s. What does this slope represent?",
+   "modelAnswer": "Book slip: the table row is labelled 'Position (m)' in the book, but the question asks about velocity and a velocity-time graph, so the values are velocities in m/s. (a) The graph is a straight line rising from (0, 0) to (5 s, 20 m/s), then horizontal at 20 m/s from 5 s to 8 s. (b) Displacement = area under the graph = triangle/trapezoid 0-5 s: (0 + 20)/2 x 5 = 50 m, plus rectangle 5-8 s: 20 x 3 = 60 m. Total = 110 m. (c) Slope = (16 - 0)/(4 - 0) = 4 m/s^2. The slope of a velocity-time graph represents acceleration. (d) Slope = (20 - 20)/(7 - 5) = 0. The car moves at constant velocity, so acceleration is zero."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "10. For the motion described by the velocity-time graph below, A) What is the acceleration between 0 and 2 s? B) During what time period does the object have a constant speed? C) What is the displacement of the motion? [Graph described: velocity rises in a straight line from 0 to 10 m/s between 0 and 2 s, stays constant at 10 m/s from 2 s to 4 s, then falls in a straight line to 4 m/s at 6 s.]",
+   "modelAnswer": "A) Acceleration = slope = (10 - 0)/(2 - 0) = 5 m/s^2. B) Constant speed from 2 s to 4 s (horizontal part of the graph, 10 m/s). C) Displacement = area under the graph = triangle 0-2 s: 1/2 x 2 x 10 = 10 m, plus rectangle 2-4 s: 2 x 10 = 20 m, plus trapezoid 4-6 s: (10 + 4)/2 x 2 = 14 m. Total displacement = 44 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. Given the position-time graph below, find the velocity-time graph. [Graph described: position rises in a straight line from 0 to 0.5 m between 0 and 0.5 s, stays at 0.5 m from 0.5 s to 1 s, then falls in a straight line back to 0 at 2 s.]",
+   "modelAnswer": "Velocity is the slope of the position-time graph. From 0 to 0.5 s: slope = 0.5/0.5 = +1 m/s (constant). From 0.5 s to 1 s: slope = 0 (at rest). From 1 s to 2 s: slope = (0 - 0.5)/(2 - 1) = -0.5 m/s (moving back). So the velocity-time graph is a horizontal line at +1 m/s, then drops to 0, then a horizontal line at -0.5 m/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "12. A jet cruising at a speed of 1000 km/h ejects hot air in the opposite direction. If the speed of the hot air with respect to the jet is 800 km/h, then find its speed with respect to the ground.",
+   "modelAnswer": "Velocity of air relative to ground = velocity of jet relative to ground + velocity of air relative to jet = 1000 + (-800) = 200 km/h. The hot air still moves forward at 200 km/h relative to the ground, in the direction the jet is travelling."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "13. Copy and complete the following concept map on motion. [Concept map described: 'Motion can be described by' three boxes. Left box: 'which is a change in position'. Middle box is 'velocity', 'which includes' two boxes, one of which 'equals distance/time'. Right box: 'which equals change in velocity/time'.]",
+   "modelAnswer": "Left box: displacement (which is a change in position). Velocity includes speed and direction; speed equals distance/time. Right box: acceleration (which equals change in velocity divided by time)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A boy walks 3 m east and then 4 m north. What is the magnitude of his displacement?",
+   "options": [
+    "7 m",
+    "5 m",
+    "1 m",
+    "12 m"
+   ],
+   "correct": "B",
+   "explanation": "Displacement is the straight-line distance from start to finish: sqrt(3^2 + 4^2) = sqrt(25) = 5 m. 7 m is the total distance walked, not the displacement."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A car travels 60 km in the first hour and 40 km in the second hour, in the same direction. Its average velocity is:",
+   "options": [
+    "100 km/h",
+    "60 km/h",
+    "50 km/h",
+    "40 km/h"
+   ],
+   "correct": "C",
+   "explanation": "Average velocity = total displacement / total time = 100 km / 2 h = 50 km/h. It is not found by adding the two speeds."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The instantaneous velocity of an object is found from a position-time graph as:",
+   "options": [
+    "The area under the graph",
+    "The slope of the tangent at that point",
+    "The height of the graph",
+    "The length of the curve"
+   ],
+   "correct": "B",
+   "explanation": "Velocity is the rate of change of position, so on a position-time graph it is the slope; at one instant, the slope of the tangent line. Area under a velocity-time graph gives displacement, not velocity."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A bus increases its velocity from 10 m/s to 30 m/s in 4 s. Its acceleration is:",
+   "options": [
+    "5 m/s^2",
+    "10 m/s^2",
+    "7.5 m/s^2",
+    "2.5 m/s^2"
+   ],
+   "correct": "A",
+   "explanation": "a = (v - u)/t = (30 - 10)/4 = 20/4 = 5 m/s^2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An object starts at 5 m/s and accelerates at 2 m/s^2 for 6 s. Its final velocity is:",
+   "options": [
+    "11 m/s",
+    "12 m/s",
+    "17 m/s",
+    "30 m/s"
+   ],
+   "correct": "C",
+   "explanation": "v = u + at = 5 + 2 x 6 = 17 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A body starts from rest and accelerates at 4 m/s^2 for 3 s. How far does it travel?",
+   "options": [
+    "12 m",
+    "18 m",
+    "24 m",
+    "36 m"
+   ],
+   "correct": "B",
+   "explanation": "s = ut + 1/2 at^2 = 0 + 1/2 x 4 x 9 = 18 m."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A car moving at 10 m/s accelerates at 2 m/s^2 over a distance of 24 m. Its final velocity is:",
+   "options": [
+    "12 m/s",
+    "14 m/s",
+    "16 m/s",
+    "20 m/s"
+   ],
+   "correct": "B",
+   "explanation": "v^2 = u^2 + 2as = 100 + 2 x 2 x 24 = 196, so v = 14 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A stone is dropped from rest. Taking g = 10 m/s^2, its velocity after 3 s is:",
+   "options": [
+    "10 m/s",
+    "20 m/s",
+    "30 m/s",
+    "45 m/s"
+   ],
+   "correct": "C",
+   "explanation": "v = u + gt = 0 + 10 x 3 = 30 m/s. 45 m is the distance fallen in 3 s, not the velocity."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A ball is thrown vertically upward at 20 m/s. Taking g = 10 m/s^2 and neglecting air resistance, it returns to the thrower's hand after:",
+   "options": [
+    "1 s",
+    "2 s",
+    "4 s",
+    "10 s"
+   ],
+   "correct": "C",
+   "explanation": "Time to reach the top = u/g = 20/10 = 2 s. Falling back takes the same time, so total = 4 s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "On a velocity-time graph, the area under the graph represents:",
+   "options": [
+    "Acceleration",
+    "Displacement",
+    "Speed",
+    "Time"
+   ],
+   "correct": "B",
+   "explanation": "Area under a velocity-time graph = velocity x time = displacement. The slope of the graph represents acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A position-time graph that is a parabola (curved) shows motion with:",
+   "options": [
+    "Zero velocity",
+    "Constant velocity",
+    "Constant acceleration",
+    "No motion"
+   ],
+   "correct": "C",
+   "explanation": "For uniformly accelerated motion the position-time graph is a parabola. A straight inclined line means constant velocity; a horizontal line means at rest."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Two cars approach each other on a straight road, one at 20 m/s and the other at 15 m/s. The speed of one car relative to the other is:",
+   "options": [
+    "5 m/s",
+    "15 m/s",
+    "20 m/s",
+    "35 m/s"
+   ],
+   "correct": "D",
+   "explanation": "Moving towards each other, relative speed = 20 + 15 = 35 m/s. 5 m/s would be the answer if they moved in the same direction."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A car brakes uniformly from 25 m/s to rest in 5 s. The braking distance is:",
+   "options": [
+    "25 m",
+    "50 m",
+    "62.5 m",
+    "125 m"
+   ],
+   "correct": "C",
+   "explanation": "Average velocity during braking = (25 + 0)/2 = 12.5 m/s. Distance = 12.5 x 5 = 62.5 m."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An object accelerates uniformly from 6 m/s to 18 m/s in 4 s. The distance travelled is:",
+   "options": [
+    "24 m",
+    "36 m",
+    "48 m",
+    "72 m"
+   ],
+   "correct": "C",
+   "explanation": "Average velocity = (6 + 18)/2 = 12 m/s. Distance = 12 x 4 = 48 m."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which statement is correct?",
+   "options": [
+    "An object with zero acceleration must be at rest",
+    "An object can have velocity but zero acceleration",
+    "Acceleration is measured in m/s",
+    "Displacement can never be zero if distance is not zero"
+   ],
+   "correct": "B",
+   "explanation": "Moving at constant velocity means velocity is not zero but acceleration is zero. Zero acceleration does not mean at rest, acceleration is measured in m/s^2, and displacement is zero after any round trip."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A stone is thrown upward with a speed of 20 m/s from a point at a height h meters above the horizontal ground level. If the stone hits the ground 5 seconds later, what is the height h? (g = 10 m/s²)",
+   "options": [
+    "zero",
+    "100 m",
+    "25 m",
+    "20 m"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). 0=h+20(5)-5(25)=h-25, so h=25 m.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A truck traveling with constant speed of 20 m/s along a straight line passes a motorcycle. Just as the truck passes, the motorcycle accelerates from rest at 2 m/s² to overtake the truck. How fast is the motorcycle traveling while it overtakes the truck?",
+   "options": [
+    "2 m/s",
+    "20 m/s",
+    "30 m/s",
+    "40 m/s"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). 20t=t² gives t=20 s; v=at=40 m/s.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A train accelerates uniformly from rest to 30 m/s in 10 s, travels at 30 m/s for 20 s, then decelerates uniformly to rest in 10 s. The average speed for the whole journey is:",
+   "options": [
+    "15 m/s",
+    "20 m/s",
+    "22.5 m/s",
+    "30 m/s"
+   ],
+   "correct": "C",
+   "explanation": "Distances: accelerating 1/2 x 10 x 30 = 150 m; constant 30 x 20 = 600 m; decelerating 150 m. Total 900 m in 40 s. Average speed = 900/40 = 22.5 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A stone is thrown vertically upward at 30 m/s. Taking g = 10 m/s^2, its velocity 4 s after being thrown is:",
+   "options": [
+    "10 m/s upward",
+    "10 m/s downward",
+    "20 m/s downward",
+    "zero"
+   ],
+   "correct": "B",
+   "explanation": "v = u - gt = 30 - 10 x 4 = -10 m/s. The negative sign means 10 m/s downward; it reached the top at 3 s and is falling."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A velocity-time graph shows velocity rising uniformly from 0 to 20 m/s in 4 s, then constant at 20 m/s for the next 6 s. The total displacement in 10 s is:",
+   "options": [
+    "80 m",
+    "120 m",
+    "160 m",
+    "200 m"
+   ],
+   "correct": "C",
+   "explanation": "Area: triangle 1/2 x 4 x 20 = 40 m, plus rectangle 6 x 20 = 120 m. Total = 160 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A boat moves at 8 m/s relative to the water. The river flows at 3 m/s. How long does the boat take to travel 100 m upstream (against the current)?",
+   "options": [
+    "9.1 s",
+    "12.5 s",
+    "20 s",
+    "33.3 s"
+   ],
+   "correct": "C",
+   "explanation": "Speed relative to ground upstream = 8 - 3 = 5 m/s. Time = 100/5 = 20 s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A car braking with uniform deceleration stops in distance s from speed v. If the initial speed is doubled, the stopping distance (same deceleration) becomes:",
+   "options": [
+    "s",
+    "2s",
+    "3s",
+    "4s"
+   ],
+   "correct": "D",
+   "explanation": "From v^2 = 2as, stopping distance is proportional to v^2. Doubling v multiplies the distance by 4."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An object falls freely from rest through 20 m. Taking g = 10 m/s^2, its velocity just before hitting the ground is:",
+   "options": [
+    "10 m/s",
+    "14 m/s",
+    "20 m/s",
+    "40 m/s"
+   ],
+   "correct": "C",
+   "explanation": "v^2 = u^2 + 2gs = 0 + 2 x 10 x 20 = 400, so v = 20 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The position of a particle is given by x = 2t^2 + 3t (metres, seconds). Its average velocity between t = 2 s and t = 4 s is:",
+   "options": [
+    "11 m/s",
+    "15 m/s",
+    "19 m/s",
+    "30 m/s"
+   ],
+   "correct": "B",
+   "explanation": "x(2) = 8 + 6 = 14 m; x(4) = 32 + 12 = 44 m. Average velocity = (44 - 14)/(4 - 2) = 30/2 = 15 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Car A starts from rest with acceleration 2 m/s^2. At the same instant car B passes A moving at constant 10 m/s in the same direction. A catches B after:",
+   "options": [
+    "5 s",
+    "8 s",
+    "10 s",
+    "20 s"
+   ],
+   "correct": "C",
+   "explanation": "Distance A: 1/2 x 2 x t^2 = t^2. Distance B: 10t. Setting equal: t^2 = 10t, so t = 10 s (t = 0 is the start)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "On a velocity-time graph, velocity falls uniformly from 24 m/s to 8 m/s between t = 0 and t = 4 s. The acceleration and displacement in this interval are:",
+   "options": [
+    "-4 m/s^2 and 64 m",
+    "-4 m/s^2 and 96 m",
+    "4 m/s^2 and 64 m",
+    "-2 m/s^2 and 64 m"
+   ],
+   "correct": "A",
+   "explanation": "Acceleration = (8 - 24)/4 = -4 m/s^2. Displacement = area of trapezoid = (24 + 8)/2 x 4 = 64 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A freely falling body (g = 10 m/s^2, from rest) travels what distance during the 3rd second of fall?",
+   "options": [
+    "15 m",
+    "25 m",
+    "30 m",
+    "45 m"
+   ],
+   "correct": "B",
+   "explanation": "Distance in 3 s = 1/2 x 10 x 9 = 45 m; in 2 s = 1/2 x 10 x 4 = 20 m. Distance during the 3rd second = 45 - 20 = 25 m."
+  }
+ ],
+ "id": 25
+}

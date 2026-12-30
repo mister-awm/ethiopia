@@ -1,0 +1,566 @@
+{
+ "title": "Sub-Fields of Biology",
+ "subject": "Biology",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 1",
+ "unitTitle": "Sub-Fields of Biology",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Biology Student Textbook 2023, Unit 1 review (book p. 16), answered by pika. True/False items kept as short answers; Matching items converted to MCQ using Column B terms. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: X-ray was discovered by Frederick Bating in 1895.",
+   "modelAnswer": "False. X-rays were discovered by Conrad Rontgen in 1895 (book Table 1.5). Frederick Banting is linked with insulin in 1920. Book slip: the name is printed \"Bating\" for Banting."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Biochemistry deals with the chemical reactions that take place in living organisms.",
+   "modelAnswer": "True. Biochemistry studies the chemistry of living organisms and their chemical reactions."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Microscope was discovered by Theodor Schwann in 1838.",
+   "modelAnswer": "False. Schwann, with Schleiden, proposed the cell theory in 1838. Microscopy was developed much earlier; Antonie van Leeuwenhoek made strong lenses and observed bacteria."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Genetics is the study of heredity and variation.",
+   "modelAnswer": "True. Genetics studies heredity (passing traits to offspring) and variation (differences among organisms)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: The scientific contribution of Prof. Gebissa Ejeta is on the application of Endod to control Bilharzia.",
+   "modelAnswer": "False. Endod against bilharzia (schistosomiasis) was Dr Aklilu Lemma’s work. Prof. Gebissa Ejeta worked on sorghum breeding and genetics, including drought- and Striga-resistant varieties."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: The study of insects",
+   "options": [
+    "Cytology",
+    "Histology",
+    "Entomology",
+    "Embryology"
+   ],
+   "correct": "C",
+   "explanation": "Entomology is the study of insects. Cytology studies cells, histology tissues, and embryology embryo development."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Embryological development of the fetus",
+   "options": [
+    "Agroforestry",
+    "Embryology",
+    "Cytology",
+    "Histology"
+   ],
+   "correct": "B",
+   "explanation": "Embryology studies development from the fertilized ovum/embryo. Agroforestry is mixed agriculture with trees; cytology is cells; histology is tissues."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: The study of tissue",
+   "options": [
+    "Entomology",
+    "Cytology",
+    "Embryology",
+    "Histology"
+   ],
+   "correct": "D",
+   "explanation": "Histology is the study of tissue structure. Cytology is cells, entomology insects, embryology embryos."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: The study of mixed agriculture",
+   "options": [
+    "Agroforestry",
+    "Embryology",
+    "Histology",
+    "Cytology"
+   ],
+   "correct": "A",
+   "explanation": "Agroforestry combines agriculture with trees/forestry. The others study embryos, tissues and cells."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: The study of cells",
+   "options": [
+    "Histology",
+    "Embryology",
+    "Cytology",
+    "Entomology"
+   ],
+   "correct": "C",
+   "explanation": "Cytology is the study of cells. Histology is tissues, embryology embryos, entomology insects."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The evolutionary history of an organism is known as",
+   "options": [
+    "Anatomy",
+    "Ancestry",
+    "Palaeontology",
+    "Phylogeny"
+   ],
+   "correct": "D",
+   "explanation": "Phylogeny is the evolutionary history/relationships of an organism or group. Palaeontology studies fossils and past life; anatomy studies body structure."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Who discovered the circulation of blood?",
+   "options": [
+    "Ibn al-Nafis",
+    "McCollum",
+    "Scottish Naval",
+    "Edward Mellanby"
+   ],
+   "correct": "A",
+   "explanation": "Book Table 1.5 credits Ibn al-Nafis (1242), with William Harvey bringing circulation to prominence in 1628. The other names are not credited with blood circulation."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The study of the internal structure of an organism is",
+   "options": [
+    "Morphology",
+    "Anatomy",
+    "Histology",
+    "Systematic"
+   ],
+   "correct": "B",
+   "explanation": "Anatomy studies internal/bodily structure, often by dissection. Morphology is form and structure, histology is tissues, systematics is classification/relationships."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Anatomy is the study of",
+   "options": [
+    "Life",
+    "Body structure",
+    "Animals",
+    "Ocean"
+   ],
+   "correct": "B",
+   "explanation": "Anatomy is the study of body structure. Zoology is animals; ocean study is oceanography/marine biology."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Who is regarded as the father of genetics?",
+   "options": [
+    "Gregor Mendel",
+    "Gebissa Ejeta",
+    "Aristotle",
+    "Edward Mellanby"
+   ],
+   "correct": "A",
+   "explanation": "Gregor Mendel discovered laws of inheritance using pea plants. Aristotle classified organisms; Gebissa Ejeta bred sorghum."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Who first discovered the germ theory of disease?",
+   "options": [
+    "Louis Pasteur",
+    "Alexander Flaming",
+    "Frederick Banting",
+    "August Weismann"
+   ],
+   "correct": "A",
+   "explanation": "Louis Pasteur showed bacteria cause fermentation and disease and developed germ theory. Book slip: \"Flaming\" should be Fleming, linked with penicillin; Banting with insulin."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Who discovered vitamins?",
+   "options": [
+    "Anton Van Leeuwenhoek",
+    "Frederick Hopkins",
+    "James Watt",
+    "All of the above"
+   ],
+   "correct": "B",
+   "explanation": "The book credits Frederick Hopkins with vitamins in the 1900s. Leeuwenhoek is microscopy/bacteria; James Watt is not a vitamin discoverer, so \"all\" is wrong."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Bilharzia is caused by.......",
+   "options": [
+    "Snails",
+    "Bacteria",
+    "Parasitic flatworms",
+    "Viruses"
+   ],
+   "correct": "C",
+   "explanation": "Bilharzia (schistosomiasis) is caused by parasitic flatworms (schistosomes). Freshwater snails are intermediate hosts, not the cause itself; bacteria and viruses are different pathogens."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How biology and chemistry are interrelated in biochemistry?",
+   "modelAnswer": "Biochemistry uses chemistry to explain life processes: living organisms are made of organic and inorganic compounds, metabolic pathways involve chemical reactions, enzymes control reactions, and molecules such as proteins, carbohydrates, lipids and DNA have chemical structures. Examples in the book include cell-membrane lipids/proteins, oxyhaemoglobin formation and electron transport in respiration."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Discuss the role of genetic discoveries in agricultural development.",
+   "modelAnswer": "Genetic discoveries allow selection and breeding of improved crops and animals: higher yield, drought resistance, pest/disease resistance and better quality. Examples include Prof. Gebissa Ejeta’s hybrid and Striga-resistant sorghum and biotechnology/genetic engineering producing improved varieties. Genetics also helps conserve seed diversity for future breeding."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How biological studies help human to keep healthy life?",
+   "modelAnswer": "Biology helps identify causes of disease (germ theory, parasites such as bilharzia), develop vaccines, medicines and antibiotics, improve nutrition and sanitation, understand body systems, diagnose disease with microscopes/laboratory tests, and control vectors or intermediate hosts such as snails using Endod."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the major discoveries of Louis Pasteur?",
+   "modelAnswer": "Pasteur demonstrated that bacteria cause fermentation and disease (germ theory), introduced pasteurization, helped rescue French beer, wine and silk industries, pioneered molecular asymmetry research, and developed anthrax and rabies vaccines. He is regarded as father of medical microbiology."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which three are the major branches of biology named in the unit summary?",
+   "options": [
+    "Zoology, Botany and Microbiology",
+    "Anatomy, Surgery and Pharmacy",
+    "Ecology, Geology and Astronomy",
+    "Genetics, Physics and Chemistry"
+   ],
+   "correct": "A",
+   "explanation": "The unit summary names Zoology (animals), Botany (plants) and Microbiology (microorganisms) as the three major branches."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A scientist studying the form and external structure of leaves is mainly working in",
+   "options": [
+    "Physiology",
+    "Morphology",
+    "Ecology",
+    "Embryology"
+   ],
+   "correct": "B",
+   "explanation": "Morphology studies form and structure, including external features such as leaf shape/texture. Physiology is function; ecology is interactions; embryology is development."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which sub-field studies normal functions such as digestion and photosynthesis?",
+   "options": [
+    "Taxonomy",
+    "Paleontology",
+    "Physiology",
+    "Exobiology"
+   ],
+   "correct": "C",
+   "explanation": "Physiology studies normal functions of organisms and their parts. Taxonomy classifies, paleontology studies past life/fossils, exobiology life in the universe."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Identification, nomenclature and classification of organisms belong to",
+   "options": [
+    "Taxonomy",
+    "Histology",
+    "Cytology",
+    "Biochemistry"
+   ],
+   "correct": "A",
+   "explanation": "Taxonomy identifies, names and classifies organisms, e.g. Homo sapiens. Histology/cytology are tissues/cells; biochemistry is chemical reactions of life."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which is an applied field of biology?",
+   "options": [
+    "Morphology",
+    "Evolution",
+    "Apiculture",
+    "Taxonomy"
+   ],
+   "correct": "C",
+   "explanation": "Apiculture (bee keeping) applies biological knowledge to manage life/production. Morphology, evolution and taxonomy are mainly pure/basic studies."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Pure biology is best described as",
+   "options": [
+    "Using biology only for farming",
+    "Study of how life functions in nature",
+    "Making medicines in factories",
+    "Keeping poultry and bees"
+   ],
+   "correct": "B",
+   "explanation": "Pure biology studies how life functions in nature (structure, behaviour, reproduction). Applied biology uses that knowledge in agriculture, forestry, poultry, medicine and similar work."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bioinformatics is mainly concerned with",
+   "options": [
+    "Rearing fish",
+    "Acquisition, storage and analysis of biological data such as DNA sequences",
+    "Classifying only flowering plants",
+    "Treating bilharzia with Endod"
+   ],
+   "correct": "B",
+   "explanation": "Bioinformatics uses computer programs to store/analyse biological data, especially DNA and amino-acid sequences, gene/protein function and evolutionary relationships."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "DNA fingerprinting used in criminal and civil law belongs to",
+   "options": [
+    "Forensic science",
+    "Pisciculture",
+    "Sericulture",
+    "Horticulture"
+   ],
+   "correct": "A",
+   "explanation": "Forensic science applies biological knowledge such as DNA fingerprints and blood typing to law. Pisciculture is fish, sericulture silk, horticulture garden crops."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who devised the naming/classifying system still used, with genus and species such as Homo sapiens?",
+   "options": [
+    "Aristotle",
+    "Carl Linnaeus",
+    "Charles Darwin",
+    "Robert Koch"
+   ],
+   "correct": "B",
+   "explanation": "Carl Linnaeus devised binomial naming and classification into classes, orders, genera and species. Aristotle had an earlier ladder; Darwin evolution; Koch bacteriology."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Natural selection as the mechanism of evolution was proposed by",
+   "options": [
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Charles Darwin",
+    "Antonie van Leeuwenhoek"
+   ],
+   "correct": "C",
+   "explanation": "Darwin proposed descent with modification by natural selection in On the Origin of Species (1859). Mendel gave inheritance laws; Pasteur germ theory; Leeuwenhoek microscopy."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who pinpointed causal agents of tuberculosis, cholera and anthrax and is called father of modern bacteriology?",
+   "options": [
+    "Robert Koch",
+    "Jane Goodall",
+    "Barbara McClintock",
+    "Ian Wilmut"
+   ],
+   "correct": "A",
+   "explanation": "Robert Koch identified the bacteria causing tuberculosis, cholera and anthrax. Goodall studied chimpanzees; McClintock transposition; Wilmut cloning."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Dolly the sheep was produced by",
+   "options": [
+    "Pasteurization",
+    "Nuclear transfer cloning",
+    "Cross-pollination",
+    "Selective breeding only"
+   ],
+   "correct": "B",
+   "explanation": "Wilmut and Campbell cloned Dolly in 1996 using a single adult sheep cell and nuclear transfer."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Prof. Yalemtsehay Mekonnen is known in the book for research on",
+   "options": [
+    "Sorghum hybrid seed",
+    "Chemical pesticide hazards and medicinal plants such as Moringa stenopetala",
+    "Endod soapberry",
+    "Chimpanzee behaviour"
+   ],
+   "correct": "B",
+   "explanation": "Her work covers pesticide hazards to humans and medicinal/nutritional plants, especially Moringa stenopetala. Sorghum is Gebissa Ejeta; Endod is Aklilu Lemma."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The World Food Prize in 2009 was awarded to which Ethiopian scientist in this unit?",
+   "options": [
+    "Aklilu Lemma",
+    "Yalemtsehay Mekonnen",
+    "Gebissa Ejeta",
+    "Melaku Worede"
+   ],
+   "correct": "C",
+   "explanation": "Prof. Gebissa Ejeta received the 2009 World Food Prize for sorghum research. Aklilu Lemma is Endod; Yalemtsehay Mekonnen medicinal plants/pesticides."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Transportation of water from root to leaves needs physics knowledge mainly because of",
+   "options": [
+    "Cohesion, adhesion and capillary action",
+    "Germ theory",
+    "Natural selection",
+    "Binomial nomenclature"
+   ],
+   "correct": "A",
+   "explanation": "Book Table 1.3 links plant water conduction to physics: cohesion/adhesion produce surface tension and capillary action."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student examines parenchyma and connective tissue under a microscope. The most specific sub-field is",
+   "options": [
+    "Cytology",
+    "Histology",
+    "Morphology",
+    "Taxonomy"
+   ],
+   "correct": "B",
+   "explanation": "Histology studies details of tissue structure; parenchyma/connective tissue are tissues. Cytology is single cells; morphology form; taxonomy classification."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing is correct?",
+   "options": [
+    "Mycology - insects",
+    "Bacteriology - bacteria",
+    "Entomology - fungi",
+    "Phycology - birds"
+   ],
+   "correct": "B",
+   "explanation": "Bacteriology studies bacteria. Entomology is insects; mycology fungi; phycology algae."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A hospital laboratory identifies the microbe causing infection so the physician prescribes proper medicine. This mainly shows the contribution of",
+   "options": [
+    "Microscope and germ theory to medicine",
+    "Taxonomy to agriculture",
+    "Paleontology to forestry",
+    "Exobiology to medicine"
+   ],
+   "correct": "A",
+   "explanation": "Microscopes plus Pasteur’s germ theory let laboratories identify disease-causing microbes and guide treatment/prevention."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which discovery most directly made it possible to see bacteria and the vacuole of the cell?",
+   "options": [
+    "Leeuwenhoek’s strong lenses/microscopy",
+    "Mendel’s pea crosses",
+    "Linnaeus’ classification",
+    "Darwin’s finches"
+   ],
+   "correct": "A",
+   "explanation": "Leeuwenhoek made strong lenses/microscopes and observed bacteria and cell vacuole. Mendel inheritance, Linnaeus naming, Darwin evolution."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If Endod treatment reduces infected children from 50% to 7%, the best explanation is",
+   "options": [
+    "Endod kills freshwater snail intermediate hosts, reducing schistosome transmission",
+    "Endod kills adult flatworms inside every child directly",
+    "Endod changes human genes for resistance",
+    "Endod removes all water from the habitat"
+   ],
+   "correct": "A",
+   "explanation": "Endod is a molluscicide: it kills freshwater snails that carry schistosomes, breaking transmission. It is cheap and breaks down naturally in about two days."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which scientist-discovery pair is wrong?",
+   "options": [
+    "Pasteur - rabies vaccine",
+    "Koch - tuberculosis causal agent",
+    "McClintock - transposition in maize",
+    "Goodall - insulin discovery"
+   ],
+   "correct": "D",
+   "explanation": "Jane Goodall studied chimpanzees (omnivores/tool users). Insulin is linked with Frederick Banting in the book table."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A breeder inserts a selected gene from one organism into another to produce a new combination of genes. This is",
+   "options": [
+    "Genetic engineering",
+    "Pasteurization",
+    "Taxonomy",
+    "Embryology"
+   ],
+   "correct": "A",
+   "explanation": "Genetic engineering extracts/synthesizes selected genes and inserts them into another organism. Biotechnology is the wider use of organisms/products."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement separates anatomy from morphology as used in the book?",
+   "options": [
+    "Anatomy studies bodily/internal structure by dissection; morphology studies form and structure including external features",
+    "Anatomy studies fossils; morphology studies genes",
+    "Anatomy studies tissues only; morphology studies cells only",
+    "Anatomy is applied farming; morphology is medicine"
+   ],
+   "correct": "A",
+   "explanation": "Book Table 1.1: anatomy = bodily structure especially by dissection; morphology = external form/structure such as leaf shape and stem texture."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The modern evolutionary synthesis combines Darwin’s natural selection with",
+   "options": [
+    "Mendelian genetics",
+    "Germ theory",
+    "Cell theory only",
+    "Binomial nomenclature"
+   ],
+   "correct": "A",
+   "explanation": "Darwinian evolution by natural selection combined with Mendelian genetics forms the modern evolutionary synthesis."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which is the best example of applied biology helping the environment?",
+   "options": [
+    "Environment management finding solutions to maintain balance of nature",
+    "Describing leaf shape",
+    "Naming a new species",
+    "Studying fossils of extinct organisms"
+   ],
+   "correct": "A",
+   "explanation": "Environment management observes the environment and seeks solutions to maintain nature’s balance; the others are mainly descriptive/pure studies."
+  }
+ ],
+ "id": 19
+}

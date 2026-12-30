@@ -1,0 +1,775 @@
+{
+ "title": "Important Inorganic Compounds",
+ "subject": "Chemistry",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 3",
+ "unitTitle": "Important Inorganic Compounds",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Chemistry Student Textbook 2023, Unit 3 Review Exercises (book pp. 163-165), answered by pika. Conversions: Part I and Part II matching questions and Part III fill-in-the-blank questions are converted to MCQ (fill-in distractors added); Part IV book MCQ and Part V short answers kept as printed. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "1. Match: Apple (pH = 3.3) is:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline"
+   ],
+   "correct": "B",
+   "explanation": "pH below 7 is acidic; 3.3 is well above the pH 0 of a strong acid like HCl, so it is classed weakly acidic."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "2. Match: Tomato (pH = 4.4) is:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline"
+   ],
+   "correct": "B",
+   "explanation": "pH 4.4 is below 7 but close to neutral compared with pH 0, so weakly acidic."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "3. Match: Household ammonia (pH = 11.9) is:",
+   "options": [
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline",
+    "Strongly alkaline"
+   ],
+   "correct": "D",
+   "explanation": "pH 11.9 is far above 7, so strongly alkaline."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "4. Match: Distilled water (pH = 7) is:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline"
+   ],
+   "correct": "C",
+   "explanation": "pH exactly 7 is neutral."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "5. Match: Hydrochloric acid (pH = 0.0) is:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline"
+   ],
+   "correct": "A",
+   "explanation": "pH 0 is the lowest on the scale, so strongly acidic."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "6. Match: Grapes (pH = 4.5) is:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline"
+   ],
+   "correct": "B",
+   "explanation": "pH 4.5 is below 7 but not near 0, so weakly acidic."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "7. Match: Milk of magnesia (pH = 10.5) is:",
+   "options": [
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline",
+    "Strongly alkaline"
+   ],
+   "correct": "C",
+   "explanation": "pH 10.5 is above 7 but not as high as 12, so weakly alkaline."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "8. Match: Dish-washing powder (pH = 12) is:",
+   "options": [
+    "Weakly acidic",
+    "Neutral",
+    "Weakly alkaline",
+    "Strongly alkaline"
+   ],
+   "correct": "D",
+   "explanation": "pH 12 is far above 7, so strongly alkaline."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "9. Match: the correct test reagent for Iron (II) ion is:",
+   "options": [
+    "Silver nitrate",
+    "Sodium hydroxide",
+    "Limewater",
+    "Acidified barium nitrate"
+   ],
+   "correct": "B",
+   "explanation": "Sodium hydroxide gives a dirty-green precipitate of iron(II) hydroxide with Fe2+ ions. Silver nitrate tests halides, limewater tests carbon dioxide, acidified barium nitrate tests sulphate."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "10. Match: the correct test reagent for Iodide ion is:",
+   "options": [
+    "Silver nitrate",
+    "Limewater",
+    "Heat with aluminium",
+    "Iron (II) sulphate & sulphuric acid"
+   ],
+   "correct": "A",
+   "explanation": "Silver nitrate gives a yellow precipitate of silver iodide with iodide ions. Limewater tests carbon dioxide; iron(II) sulphate and sulphuric acid is the brown-ring test for nitrate."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "11. Match: the correct test reagent for Sulphate ion is:",
+   "options": [
+    "Sodium hydroxide",
+    "Silver nitrate",
+    "Acidified barium nitrate",
+    "Limewater"
+   ],
+   "correct": "C",
+   "explanation": "Acidified barium nitrate (or chloride) gives a white precipitate of barium sulphate with sulphate ions. The acid stops carbonate giving a false white precipitate."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "12. Match: the correct test reagent for Carbon dioxide is:",
+   "options": [
+    "Silver nitrate",
+    "Limewater",
+    "Sodium hydroxide",
+    "Heat with aluminium"
+   ],
+   "correct": "B",
+   "explanation": "Carbon dioxide turns limewater milky/cloudy by forming calcium carbonate."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "13. Match: the correct test reagent for Nitrate ion is:",
+   "options": [
+    "Limewater",
+    "Silver nitrate",
+    "Acidified barium nitrate",
+    "Iron (II) sulphate & sulphuric acid"
+   ],
+   "correct": "D",
+   "explanation": "Iron(II) sulphate with concentrated sulphuric acid gives the brown ring test for nitrate. (Heating with aluminium in alkali also releases ammonia from nitrate, but the brown-ring reagent is the standard test listed.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "14. The pH value of an acid is ____ than 7.",
+   "options": [
+    "greater",
+    "less",
+    "equal to",
+    "double"
+   ],
+   "correct": "B",
+   "explanation": "Acids have pH less than 7; bases/alkalis have pH greater than 7; neutral is exactly 7."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "15. A solution is said to have ____ character when its pH value is greater than seven.",
+   "options": [
+    "basic",
+    "acidic",
+    "neutral",
+    "salty"
+   ],
+   "correct": "A",
+   "explanation": "pH greater than 7 means basic (alkaline) character."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "16. The pH value of a neutral solution is ____ at 298K.",
+   "options": [
+    "Zero",
+    "7",
+    "1",
+    "14"
+   ],
+   "correct": "B",
+   "explanation": "A neutral solution has pH 7 at 298 K. pH 0 is strongly acidic and pH 14 strongly alkaline."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "17. The pH of 10^-6 M HCl is ___ than the pH of 10^-4 M HCl.",
+   "options": [
+    "greater",
+    "less",
+    "the same",
+    "half"
+   ],
+   "correct": "A",
+   "explanation": "10^-6 M HCl has pH 6 and 10^-4 M HCl has pH 4, so the pH of the 10^-6 solution is greater (less acidic). Book slip: the book prints 'The pH of 10-6' without 'M HCl' after it; the meaning is as written here."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "18. The pH of water decreases when ____ is dissolved in it.",
+   "options": [
+    "NH3",
+    "SO2",
+    "NaCl",
+    "Sugar"
+   ],
+   "correct": "B",
+   "explanation": "Sulphur dioxide is an acidic oxide; it forms an acid in water and lowers the pH. Ammonia is alkaline and would raise the pH."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "19. The hydrogen ion concentration of a solution with pH = 3 is ___ than the solution with pH = 6.",
+   "options": [
+    "greater",
+    "less",
+    "the same",
+    "three times"
+   ],
+   "correct": "A",
+   "explanation": "Lower pH means higher hydrogen ion concentration: pH 3 has 10^-3 mol/L H+, pH 6 has 10^-6 mol/L, so pH 3 is greater (1000 times)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "20. An acid produces ____ ions in aqueous solution.",
+   "options": [
+    "Hydrogen",
+    "hydroxide",
+    "oxide",
+    "sodium"
+   ],
+   "correct": "A",
+   "explanation": "By the Arrhenius concept, an acid produces hydrogen ions (H+, as hydronium H3O+) in aqueous solution. Bases produce hydroxide ions."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "21. The concentration of H+ ions given by HCl is ____ than that given by equal concentration of CH3COOH.",
+   "options": [
+    "greater",
+    "less",
+    "the same",
+    "zero"
+   ],
+   "correct": "A",
+   "explanation": "HCl is a strong acid and ionises completely; ethanoic (acetic) acid is weak and ionises only partly, so HCl gives a greater H+ concentration at the same molarity."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "22. Which one of the following is a diprotic acid?",
+   "options": [
+    "Hydrochloric acid",
+    "Phosphoric acid",
+    "Sulfuric acid",
+    "Acetic acid"
+   ],
+   "correct": "C",
+   "explanation": "Sulfuric acid H2SO4 has two replaceable hydrogen ions, so it is diprotic. HCl and acetic acid are monoprotic; phosphoric acid H3PO4 is triprotic."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "23. Which of the following is not the characteristic of an acid:",
+   "options": [
+    "An acid changes the color of an indicator",
+    "An acid has a bitter taste",
+    "An acid ionizes in water",
+    "An acid produces hydronium ions in water"
+   ],
+   "correct": "B",
+   "explanation": "Acids taste sour, not bitter; bitter taste is a property of bases. The other three are true acid characteristics."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "24. When an acid reacts with an active metal:",
+   "options": [
+    "Hydronium ion concentration increases",
+    "Hydrogen gas is produced",
+    "Metal forms anions",
+    "Carbon dioxide gas is produced"
+   ],
+   "correct": "B",
+   "explanation": "Acid + active metal gives a salt + hydrogen gas. Carbon dioxide is produced with carbonates, not metals."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "25. The pH of a solution is 8. What is the pOH of the solution?",
+   "options": [
+    "8",
+    "8 x 10^-7",
+    "6",
+    "2.1 x 10^-6"
+   ],
+   "correct": "C",
+   "explanation": "pH + pOH = 14 at 298 K, so pOH = 14 - 8 = 6."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "26. Which of the following solutions would have a pH value greater than 7?",
+   "options": [
+    "[OH-] = 2.4 x 10^-2 M",
+    "0.0001 M HCl",
+    "[H3O+] = 1.53 x 10^-2 M",
+    "[OH-] = 4.4 x 10^-9 M"
+   ],
+   "correct": "A",
+   "explanation": "[OH-] = 2.4 x 10^-2 M gives pOH about 1.6, so pH about 12.4, greater than 7. The HCl and the H3O+ solutions are acidic, and [OH-] = 4.4 x 10^-9 M gives pH about 5.6, still acidic."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "27. The hydrogen ion concentration in an acidic solution is 10^-5. What is the pH value of the solution?",
+   "modelAnswer": "pH = -log[H+] = -log(10^-5) = 5."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "28. An element combines with oxygen to form an oxide. This oxide dissolves in water. This aqueous solution changes blue litmus to red. Write: A. the nature of the aqueous solution (alkaline or acidic) B. the nature of the element (metal or nonmetal)",
+   "modelAnswer": "A. Acidic (blue litmus turns red in acid). B. Nonmetal: nonmetal oxides are acidic oxides; metal oxides are generally basic."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "29. What do you understand by the statement 'acetic acid' CH3COOH, is a monoprotic acid?",
+   "modelAnswer": "One molecule of acetic acid can donate only one proton (one replaceable hydrogen ion) in reaction, even though the formula contains four hydrogen atoms. Only the hydrogen of the -COOH group is replaceable."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "30. Write the balanced equations for the reaction of zinc oxide with: a. hydrochloric acid b. aqueous sodium hydroxide",
+   "modelAnswer": "a. ZnO + 2HCl -> ZnCl2 + H2O. b. ZnO + 2NaOH -> Na2ZnO2 + H2O (sodium zincate). Zinc oxide reacts with both acid and alkali, so it is an amphoteric oxide."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "31. How many times will the hydrogen ion concentration change when the pH value of an aqueous solution is changed from 6 to 5?",
+   "modelAnswer": "Each pH unit is a factor of 10 in [H+]. Going from pH 6 to pH 5, the hydrogen ion concentration increases 10 times (from 10^-6 to 10^-5 mol/L)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "32. Write the balanced chemical equations for the preparation of the following salts: a. A soluble sulphate by the action of an acid on a metal b. A soluble sulphate by the action of an acid on an insoluble metal oxide c. An insoluble sulphate by the action of an acid on another salt",
+   "modelAnswer": "a. Zn + H2SO4 -> ZnSO4 + H2 (zinc sulphate, soluble). b. CuO + H2SO4 -> CuSO4 + H2O (copper(II) sulphate, soluble). c. H2SO4 + BaCl2 -> BaSO4 + 2HCl (barium sulphate, insoluble, formed as a precipitate)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "33. Calcium oxide reacts with hydrochloric acid to form calcium chloride and water. a. Write a balanced equation for this reaction. b. Farmers often add calcium oxide to the soil. Explain why they do this.",
+   "modelAnswer": "a. CaO + 2HCl -> CaCl2 + H2O. b. Calcium oxide is a base; farmers add it to neutralise acidic soil, raising the pH so crops grow better (liming the soil)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "34. Fertilizers are spread on fields by farmers. a. Why do farmers use fertilizers? b. State the names of three elements most commonly found in fertilizers. c. Ammonium sulphate is a fertilizer. Describe how you can make ammonium sulphate in the laboratory from aqueous ammonia and sulphuric acid. d. Ammonium nitrate is also a fertilizer. Write a word equation to show how ammonium nitrate can be produced.",
+   "modelAnswer": "a. To replace plant nutrients removed from the soil and increase crop yield/growth. b. Nitrogen, phosphorus and potassium (N, P, K). c. Titrate a measured volume of aqueous ammonia with dilute sulphuric acid using an indicator to find the volume needed for neutralisation; repeat with the same volumes without indicator, then evaporate/crystallise the solution and dry the ammonium sulphate crystals. Equation: 2NH3 + H2SO4 -> (NH4)2SO4. d. Ammonia + nitric acid -> ammonium nitrate."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "35. State the names of a suitable acid and alkali you can use to make each of the following fertilizers: a. Ammonium sulphate b. Potassium phosphate c. Ammonium nitrate",
+   "modelAnswer": "a. Sulphuric acid and aqueous ammonia. b. Phosphoric acid and potassium hydroxide. c. Nitric acid and aqueous ammonia."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "36. A classmate states, 'All compounds containing H atoms are acids, and all compounds containing OH groups are bases.' Do you agree? Give examples and explanations.",
+   "modelAnswer": "No. Methane CH4 and ethanol C2H5OH contain hydrogen atoms but are not acids, because they do not produce H+ ions in water. Ethanoic acid CH3COOH contains an -OH group but is an acid, not a base; what matters is whether the compound produces H+ (acid) or OH- (base) ions in aqueous solution, not simply which atoms/groups appear in the formula."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which oxide is an acidic oxide?",
+   "options": [
+    "CaO",
+    "CO2",
+    "Na2O",
+    "MgO"
+   ],
+   "correct": "B",
+   "explanation": "Carbon dioxide is a nonmetal oxide and acidic. CaO, Na2O and MgO are metal oxides and basic."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which oxide is amphoteric?",
+   "options": [
+    "SO2",
+    "CaO",
+    "ZnO",
+    "CO"
+   ],
+   "correct": "C",
+   "explanation": "Zinc oxide reacts with both acids and alkalis, so it is amphoteric. SO2 is acidic, CaO is basic, CO is a neutral oxide."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "According to the Arrhenius concept, a base is a substance that in aqueous solution produces:",
+   "options": [
+    "Hydrogen ions",
+    "Hydroxide ions",
+    "Oxide ions",
+    "Salt"
+   ],
+   "correct": "B",
+   "explanation": "Arrhenius bases produce hydroxide ions OH- in water; Arrhenius acids produce hydrogen ions H+."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair correctly describes a strong acid and a weak acid?",
+   "options": [
+    "HCl strong, CH3COOH weak",
+    "CH3COOH strong, HCl weak",
+    "Both HCl and CH3COOH strong",
+    "Both HCl and CH3COOH weak"
+   ],
+   "correct": "A",
+   "explanation": "Hydrochloric acid ionises completely (strong); ethanoic acid ionises only partly (weak)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A concentrated acid differs from a dilute acid in that the concentrated acid:",
+   "options": [
+    "Ionises completely",
+    "Contains more acid per unit volume",
+    "Has a higher pH",
+    "Is always a strong acid"
+   ],
+   "correct": "B",
+   "explanation": "Concentration is about amount per volume. A concentrated weak acid and a dilute strong acid both exist; strength is about ionisation, not concentration."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The pH of a solution with [H+] = 1 x 10^-4 mol/L is:",
+   "options": [
+    "-4",
+    "4",
+    "10",
+    "14"
+   ],
+   "correct": "B",
+   "explanation": "pH = -log(10^-4) = 4."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Neutralisation between an acid and a base always produces:",
+   "options": [
+    "Hydrogen gas",
+    "A salt and water",
+    "Carbon dioxide",
+    "An oxide"
+   ],
+   "correct": "B",
+   "explanation": "Acid + base -> salt + water. Hydrogen comes from acid + metal; carbon dioxide from acid + carbonate."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "When dilute hydrochloric acid is added to calcium carbonate, the gas produced is:",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Chlorine"
+   ],
+   "correct": "C",
+   "explanation": "Acid + carbonate -> salt + water + carbon dioxide. The CO2 turns limewater milky."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which metal will NOT produce hydrogen with dilute hydrochloric acid?",
+   "options": [
+    "Zinc",
+    "Magnesium",
+    "Iron",
+    "Copper"
+   ],
+   "correct": "D",
+   "explanation": "Copper is below hydrogen in the reactivity series and does not react with dilute HCl. Zinc, magnesium and iron all give hydrogen."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An alkali is best described as:",
+   "options": [
+    "Any base",
+    "A soluble base",
+    "A weak acid",
+    "A salt of a strong acid"
+   ],
+   "correct": "B",
+   "explanation": "Alkalis are bases that dissolve in water, e.g. NaOH and KOH. Insoluble bases like CuO are bases but not alkalis."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A solution of ammonium chloride is:",
+   "options": [
+    "Acidic",
+    "Neutral",
+    "Alkaline",
+    "A strong base"
+   ],
+   "correct": "A",
+   "explanation": "Ammonium chloride is a salt of a strong acid (HCl) and a weak base (ammonia), so its solution is acidic."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A salt that absorbs water from the atmosphere and dissolves in the absorbed water to form a solution is called:",
+   "options": [
+    "Hygroscopic",
+    "Deliquescent",
+    "Efflorescent",
+    "Anhydrous"
+   ],
+   "correct": "B",
+   "explanation": "Deliquescent salts absorb so much water they dissolve in it. Hygroscopic salts absorb water but stay solid; efflorescent salts lose water of crystallisation."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The three primary plant nutrients supplied by fertilizers are:",
+   "options": [
+    "Carbon, hydrogen, oxygen",
+    "Nitrogen, phosphorus, potassium",
+    "Calcium, magnesium, sulphur",
+    "Iron, zinc, copper"
+   ],
+   "correct": "B",
+   "explanation": "Fertilizers mainly supply N, P and K. Calcium, magnesium and sulphur are secondary nutrients; iron, zinc and copper are micronutrients."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which is a correct use of sodium hydroxide?",
+   "options": [
+    "Making soaps",
+    "Fertilizer for acidic soil",
+    "Testing for carbon dioxide",
+    "Preserving food as vinegar"
+   ],
+   "correct": "A",
+   "explanation": "Sodium hydroxide is used in soap making (and paper, textiles). Limewater tests for CO2; vinegar is ethanoic acid."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Blue litmus paper turns red in a solution. The solution is:",
+   "options": [
+    "Alkaline",
+    "Neutral",
+    "Acidic",
+    "A salt solution only"
+   ],
+   "correct": "C",
+   "explanation": "Blue litmus turns red in acid. Red litmus turns blue in alkali; neutral solutions change neither."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following properties is the property of an acidic oxide? An acidic oxide reacts with",
+   "options": [
+    "Water to form acids.",
+    "Salts to form acids.",
+    "Basic oxides to form hydroxides and water.",
+    "Bases to form basic hydroxide and water."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Acidic oxides such as CO2 and SO2 react with water to form acids, and with bases to form salt and water (not hydroxide).",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "During laboratory class, a student placed clean water in a beaker and added pieces of calcium metal using tongs. After the reaction is completed, he/she tested the solution using red litmus paper. Which of the following will be observed?",
+   "options": [
+    "The litmus paper turns to red.",
+    "The litmus paper turns to blue.",
+    "The litmus paper turns to colorless.",
+    "The litmus paper maintains its color."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Ca + 2H2O -> Ca(OH)2 + H2; the alkaline solution turns red litmus blue.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A solution of pH 2 is diluted 10 times with water. The new pH is approximately:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "12"
+   ],
+   "correct": "C",
+   "explanation": "Diluting 10 times lowers [H+] 10 times, so pH rises by 1: from 2 to 3."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "What is the hydrogen ion concentration of a solution with pH = 5?",
+   "options": [
+    "5 mol/L",
+    "1 x 10^-5 mol/L",
+    "1 x 10^5 mol/L",
+    "9 mol/L"
+   ],
+   "correct": "B",
+   "explanation": "[H+] = 10^-pH = 10^-5 mol/L."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which reaction shows an amphoteric oxide behaving as an acid?",
+   "options": [
+    "ZnO + 2HCl -> ZnCl2 + H2O",
+    "ZnO + 2NaOH -> Na2ZnO2 + H2O",
+    "CaO + H2O -> Ca(OH)2",
+    "CO2 + Ca(OH)2 -> CaCO3 + H2O"
+   ],
+   "correct": "B",
+   "explanation": "Reacting with a base (NaOH) is the oxide behaving as an acid. Reacting with HCl shows it behaving as a base."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The best method to prepare insoluble barium sulphate is:",
+   "options": [
+    "Add barium metal to sulphuric acid",
+    "Mix solutions of barium chloride and sodium sulphate and filter",
+    "Heat barium carbonate with sulphuric acid",
+    "Titrate barium hydroxide with sulphuric acid"
+   ],
+   "correct": "B",
+   "explanation": "Insoluble salts are made by precipitation: mix two soluble salts containing the ions, then filter, wash and dry. Barium metal/acid methods would be stopped by the insoluble coating."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "25 cm3 of NaOH solution is neutralised by 20 cm3 of 0.5 M HCl. The concentration of the NaOH is:",
+   "options": [
+    "0.2 M",
+    "0.4 M",
+    "0.5 M",
+    "0.625 M"
+   ],
+   "correct": "B",
+   "explanation": "Moles HCl = 0.020 x 0.5 = 0.010 mol. Same moles NaOH in 25 cm3: concentration = 0.010/0.025 = 0.4 M."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Universal indicator turns purple in a solution. The solution is most likely:",
+   "options": [
+    "Strongly acidic",
+    "Weakly acidic",
+    "Neutral",
+    "Strongly alkaline"
+   ],
+   "correct": "D",
+   "explanation": "Universal indicator: red strongly acidic, yellow-orange weakly acidic, green neutral, blue weakly alkaline, purple strongly alkaline."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The pH of 0.01 M hydrochloric acid (fully ionised) is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "12"
+   ],
+   "correct": "B",
+   "explanation": "[H+] = 0.01 = 10^-2 mol/L, so pH = 2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which salt solution has pH greater than 7?",
+   "options": [
+    "NH4Cl",
+    "NaCl",
+    "Na2CO3",
+    "CuSO4"
+   ],
+   "correct": "C",
+   "explanation": "Sodium carbonate is a salt of a strong base and weak acid, so its solution is alkaline. NH4Cl and CuSO4 are acidic; NaCl is neutral."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which fertilizer contains the highest percentage of nitrogen by mass? (NH4NO3: Mr 80, 28 mass units N; (NH4)2SO4: Mr 132, 28 mass units N; NH4Cl: Mr 53.5, 14 mass units N; KNO3: Mr 101, 14 mass units N)",
+   "options": [
+    "Ammonium nitrate",
+    "Ammonium sulphate",
+    "Ammonium chloride",
+    "Potassium nitrate"
+   ],
+   "correct": "A",
+   "explanation": "%N: NH4NO3 = 28/80 = 35%; (NH4)2SO4 = 28/132 = 21%; NH4Cl = 14/53.5 = 26%; KNO3 = 14/101 = 14%. Ammonium nitrate is highest."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Excess calcium oxide is added to dilute hydrochloric acid and the mixture filtered. The filtrate contains:",
+   "options": [
+    "Calcium hydroxide",
+    "Calcium chloride solution",
+    "Hydrochloric acid",
+    "Calcium carbonate"
+   ],
+   "correct": "B",
+   "explanation": "CaO + 2HCl -> CaCl2 + H2O. The excess insoluble CaO is filtered off, leaving calcium chloride solution."
+  }
+ ],
+ "id": 22
+}

@@ -1,0 +1,598 @@
+{
+ "title": "Trigonometric Functions",
+ "subject": "Maths",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 4",
+ "unitTitle": "Trigonometric Functions",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Mathematics Student Textbook 2023, Unit 4 review (book pp. 247-250), answered by pika. Figures 4.45 and 4.46 in Q26-Q27 are described in words in the question text. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. Find the radian measure of the angles which have the following degree measures: a. 135 degrees  b. 540 degrees  c. 210 degrees  d. 150 degrees.",
+   "modelAnswer": "Multiply by pi/180. a. 135 x pi/180 = 3pi/4. b. 540 x pi/180 = 3pi. c. 210 x pi/180 = 7pi/6. d. 150 x pi/180 = 5pi/6."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. Find the degree measure of the angles which have the following radian measures: a. pi/9  b. 2pi/3  c. 3pi/7  d. 20pi/9.",
+   "modelAnswer": "Multiply by 180/pi. a. (pi/9)(180/pi) = 20 degrees. b. (2pi/3)(180/pi) = 120 degrees. c. (3pi/7)(180/pi) = 540/7 degrees, about 77.14 degrees. d. (20pi/9)(180/pi) = 400 degrees."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. What is the radian measure of each of the following angles? a. 1/2 revolution anti-clockwise  b. 5 revolution clockwise  c. 330 degrees  d. -225 degrees  e. 540 degrees  f. -360 degrees.",
+   "modelAnswer": "One revolution is 2pi radians; anti-clockwise is positive, clockwise negative. a. (1/2)(2pi) = pi. b. -5(2pi) = -10pi. c. 330 x pi/180 = 11pi/6. d. -225 x pi/180 = -5pi/4. e. 540 x pi/180 = 3pi. f. -360 x pi/180 = -2pi."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. Convert 43.1025 degrees to degree, minute and second form.",
+   "modelAnswer": "0.1025 degree x 60 = 6.15 minutes, so 6 whole minutes and 0.15 minute left. 0.15 x 60 = 9 seconds. So 43.1025 degrees = 43 degrees 6 minutes 9 seconds."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. Use the table given at the end of the book to find the approximate value of: a. sin 40 degrees  b. tan 40 degrees.",
+   "modelAnswer": "From the trigonometric table (values to 4 decimal places): a. sin 40 degrees is about 0.6428. b. tan 40 degrees is about 0.8391."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. Find angle A if: a. sec A = 1.642  b. sin A = 0.5831.",
+   "modelAnswer": "a. cos A = 1/1.642 = 0.6090 approx., so the acute angle is A = about 52.5 degrees. b. From the sine table, sin 35.67 degrees is about 0.5831, so the acute angle is A = about 35.7 degrees. (If A is not restricted to acute angles, sin A = 0.5831 also gives A = 180 - 35.7 = 144.3 degrees in 0 to 180 degrees; the table gives the acute value.)"
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. Use trigonometric table, reference angles, trigonometric functions of negative angles and periodicity of the functions to calculate the value of each of the following: a. sin 236  b. cos 693 degrees.",
+   "modelAnswer": "a. Book slip: the degree symbol is missing after 236; read it as sin 236 degrees. 236 degrees is in the third quadrant with reference angle 236 - 180 = 56 degrees, and sine is negative there: sin 236 degrees = -sin 56 degrees, about -0.8290. b. cos 693 degrees = cos(693 - 720) degrees = cos(-27 degrees) = cos 27 degrees, about 0.8910."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. Convert each of the following degrees to radians: a. 225 degrees  b. 315 degrees  c. 330 degrees  d. 420 degrees  e. 900 degrees  f. -240 degrees.",
+   "modelAnswer": "Multiply by pi/180. a. 5pi/4. b. 7pi/4. c. 11pi/6. d. 7pi/3. e. 5pi. f. -4pi/3."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. Find two co-terminal angles for each of the following angles: a. 65 degrees  b. 230 degrees  c. 790 degrees  d. -674 degrees  e. -1545 degrees  f. 2060 degrees.",
+   "modelAnswer": "Add or subtract multiples of 360 degrees. a. 425 degrees and -295 degrees. b. 590 degrees and -130 degrees. c. 430 degrees and 70 degrees. d. -314 degrees and 46 degrees. e. -1185 degrees and -105 degrees. f. 1700 degrees and 260 degrees. (Any two angles differing from the given angle by a multiple of 360 degrees are correct.)"
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "10. Convert each of the following angles in radians to degrees: a. 9pi/14  b. -7pi/15  c. 97pi/4  d. 7pi.",
+   "modelAnswer": "Multiply by 180/pi. a. 9 x 180/14 = 810/7 degrees, about 115.71 degrees. b. -7 x 180/15 = -84 degrees. c. 97 x 45 = 4365 degrees. d. 7 x 180 = 1260 degrees."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. Use a unit circle to find the values of sine, cosine, and tangent of A when A is: a. 810 degrees  b. -450 degrees  c. -1080 degrees  d. 630 degrees  e. 900 degrees.",
+   "modelAnswer": "Reduce by multiples of 360 degrees. a. 810 = 720 + 90: sin = 1, cos = 0, tan undefined. b. -450 = -360 - 90: sin = -1, cos = 0, tan undefined. c. -1080 = -3 x 360, same as 0: sin = 0, cos = 1, tan = 0. d. 630 = 360 + 270: sin = -1, cos = 0, tan undefined. e. 900 = 720 + 180: sin = 0, cos = -1, tan = 0."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "12. Evaluate the sine, cosine and tangent of angle theta if theta is in standard position and its terminal side contains the given point P(x, y): a. P(6, 8)  b. P(-6, 8)  c. P(-sqrt(3)/2, 1/2)  d. P(-1, sqrt(2)).",
+   "modelAnswer": "Use r = sqrt(x^2 + y^2), sin theta = y/r, cos theta = x/r, tan theta = y/x. a. r = 10: sin = 4/5, cos = 3/5, tan = 4/3. b. r = 10: sin = 4/5, cos = -3/5, tan = -4/3. c. r = 1: sin = 1/2, cos = -sqrt(3)/2, tan = -1/sqrt(3). d. r = sqrt(3): sin = sqrt(2)/sqrt(3) = sqrt(6)/3, cos = -1/sqrt(3), tan = -sqrt(2)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "13. Find the values of sine, cosine, and tangent functions of A when A is in radian: a. 3pi/4  b. 3pi/2  c. -7pi/4  d. -7pi/2  e. -5pi/6.",
+   "modelAnswer": "a. 3pi/4 (135 degrees): sin = sqrt(2)/2, cos = -sqrt(2)/2, tan = -1. b. 3pi/2 (270 degrees): sin = -1, cos = 0, tan undefined. c. -7pi/4 is co-terminal with pi/4: sin = sqrt(2)/2, cos = sqrt(2)/2, tan = 1. d. -7pi/2 is co-terminal with pi/2: sin = 1, cos = 0, tan undefined. e. -5pi/6 (-150 degrees): sin = -1/2, cos = -sqrt(3)/2, tan = 1/sqrt(3)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "14. Find a reference angle for each of the following angles: a. 130 degrees  b. 1030 degrees  c. 340 degrees  d. -236 degrees  e. -720 degrees.",
+   "modelAnswer": "The reference angle is the positive acute angle between the terminal side and the x-axis. a. 180 - 130 = 50 degrees. b. 1030 - 720 = 310 degrees, reference angle 360 - 310 = 50 degrees. c. 360 - 340 = 20 degrees. d. -236 degrees is co-terminal with 124 degrees, reference angle 180 - 124 = 56 degrees. e. -720 degrees is co-terminal with 0 degrees, reference angle 0 degrees."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "15. If A is an acute angle, then find angle A when: a. cos 30 degrees = 1/sec A  b. sin A = cos A  c. 1 = 2cos A/sqrt(2).",
+   "modelAnswer": "a. 1/sec A = cos A, so cos A = cos 30 degrees and A = 30 degrees. b. sin A = cos A gives tan A = 1, so A = 45 degrees. c. cos A = sqrt(2)/2, so A = 45 degrees."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "16. If A is an obtuse angle and sin A = 4/5, then evaluate a. cos A  b. tan A  c. csc A  d. sec A.",
+   "modelAnswer": "sin^2 A + cos^2 A = 1 gives cos^2 A = 1 - 16/25 = 9/25. A is obtuse, so cosine is negative: a. cos A = -3/5. b. tan A = sin A/cos A = (4/5)/(-3/5) = -4/3. c. csc A = 1/sin A = 5/4. d. sec A = 1/cos A = -5/3."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "17. Find the height of the tree if the angle of the elevation of its top changes from 25 degrees to 50 degrees and the observer advances 15 meters towards its base.",
+   "modelAnswer": "Let h be the height. The distance from the first position is h/tan 25 degrees and from the second position h/tan 50 degrees. Their difference is 15: h(1/tan 25 - 1/tan 50) = 15. 1/tan 25 is about 2.1445 and 1/tan 50 is about 0.8391, so h = 15/(2.1445 - 0.8391) = 15/1.3054, about 11.5 meters."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "18. The angle of depression of the top and the foot of a flagpole as seen from the top of a building 145 meters away are 26 degrees and 34 degrees, respectively. Find the heights of the pole and the building.",
+   "modelAnswer": "Let H be the building height and P the pole height; the horizontal distance is 145 m. To the foot of the pole: tan 34 degrees = H/145, so H = 145 tan 34 degrees, about 97.8 m. To the top of the pole: tan 26 degrees = (H - P)/145, so H - P = 145 tan 26 degrees, about 70.7 m. Hence P = 97.8 - 70.7, about 27.1 m. Building about 97.8 m, pole about 27.1 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "19. If cos A = 5/13 and 0 degrees <= A <= 180 degrees, find the values of a. sin A  b. tan A.",
+   "modelAnswer": "cos A is positive, so A is acute. sin^2 A = 1 - 25/169 = 144/169, so a. sin A = 12/13. b. tan A = sin A/cos A = 12/5."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "20. Find the solution that satisfy 2 + sqrt(3) sec theta = 0 if 0 degrees <= theta < 360 degrees.",
+   "modelAnswer": "sqrt(3) sec theta = -2, so sec theta = -2/sqrt(3) and cos theta = -sqrt(3)/2. In 0 to 360 degrees cosine equals -sqrt(3)/2 at theta = 150 degrees and theta = 210 degrees."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "21. Solve 3sqrt(2) + 3csc theta = 0, if 0 <= theta < 2pi.",
+   "modelAnswer": "3csc theta = -3sqrt(2), so csc theta = -sqrt(2) and sin theta = -1/sqrt(2) = -sqrt(2)/2. In 0 to 2pi sine equals -sqrt(2)/2 at theta = 5pi/4 and theta = 7pi/4."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "22. Evaluate (2/3)csc(3pi/4) - sec(7pi/4).",
+   "modelAnswer": "csc(3pi/4) = 1/sin(135 degrees) = sqrt(2). sec(7pi/4) = 1/cos(315 degrees) = sqrt(2). So the value is (2/3)sqrt(2) - sqrt(2) = -sqrt(2)/3."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "23. Show that (sec^2 theta - tan^2 theta)/(1 + cot^2 theta) = sin^2 theta.",
+   "modelAnswer": "Numerator: sec^2 theta - tan^2 theta = 1 (from 1 + tan^2 theta = sec^2 theta). Denominator: 1 + cot^2 theta = csc^2 theta. So the fraction is 1/csc^2 theta = sin^2 theta, as required."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "24. Show that cos A/(1 + sin A) + (1 + sin A)/cos A = 2sec A.",
+   "modelAnswer": "Common denominator (1 + sin A)cos A: numerator = cos^2 A + (1 + sin A)^2 = cos^2 A + 1 + 2sin A + sin^2 A = 2 + 2sin A = 2(1 + sin A). So the sum is 2(1 + sin A)/[(1 + sin A)cos A] = 2/cos A = 2sec A, as required."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "25. Evaluate 4sin(pi/4) + sin(-pi/3).",
+   "modelAnswer": "sin(pi/4) = sqrt(2)/2 and sin(-pi/3) = -sin(pi/3) = -sqrt(3)/2. So the value is 4(sqrt(2)/2) - sqrt(3)/2 = 2sqrt(2) - sqrt(3)/2."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "26. Find the values of the six trigonometric functions of angle a in the right-angled triangle shown in figure 4.45. [Figure 4.45: right angle at B, hypotenuse AC = 12, side BC = 8, angle a at C.]",
+   "modelAnswer": "The side opposite angle a is AB = sqrt(12^2 - 8^2) = sqrt(80) = 4sqrt(5). sin a = opposite/hypotenuse = 4sqrt(5)/12 = sqrt(5)/3. cos a = adjacent/hypotenuse = 8/12 = 2/3. tan a = opposite/adjacent = 4sqrt(5)/8 = sqrt(5)/2. csc a = 3/sqrt(5) = 3sqrt(5)/5. sec a = 3/2. cot a = 2/sqrt(5) = 2sqrt(5)/5."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "27. Find sin theta, cos theta and tan theta for the right-angled triangle as shown in figure 4.46. [Figure 4.46: right angle at B, hypotenuse AC = 5, side AB = 3, side BC = 4, angle theta at C.]",
+   "modelAnswer": "For angle theta at C, opposite side is 3, adjacent side is 4, hypotenuse is 5. sin theta = 3/5, cos theta = 4/5, tan theta = 3/4."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "28. If theta is an angle in standard position and P(6, 8) is a point in the terminal side of theta, then evaluate the sec theta, csc theta, and cot theta.",
+   "modelAnswer": "r = sqrt(6^2 + 8^2) = 10. sec theta = r/x = 10/6 = 5/3. csc theta = r/y = 10/8 = 5/4. cot theta = x/y = 6/8 = 3/4."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "29. If theta = 45 degrees, then find csc theta, sec theta and cot theta.",
+   "modelAnswer": "sin 45 degrees = cos 45 degrees = sqrt(2)/2 and tan 45 degrees = 1. So csc theta = sqrt(2), sec theta = sqrt(2), cot theta = 1."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "30. Using unit circle, find the values of the cosecant, secant and cotangent functions if theta = -45 degrees, -225 degrees, -315 degrees, 225 degrees, and 315 degrees.",
+   "modelAnswer": "theta = -45 degrees: csc = -sqrt(2), sec = sqrt(2), cot = -1. theta = -225 degrees (co-terminal with 135 degrees): csc = sqrt(2), sec = -sqrt(2), cot = -1. theta = -315 degrees (co-terminal with 45 degrees): csc = sqrt(2), sec = sqrt(2), cot = 1. theta = 225 degrees: csc = -sqrt(2), sec = -sqrt(2), cot = 1. theta = 315 degrees: csc = -sqrt(2), sec = sqrt(2), cot = -1."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "31. Suppose the following points lie on the terminal side of an angle theta. Find the secant, cosecant and cotangent functions of angle theta. a. P(12, 5)  b. P(-8, 5)  c. P(2, 0)  d. P(4/5, -3/5)  e. P(sqrt(2), sqrt(5)).",
+   "modelAnswer": "Use r = sqrt(x^2 + y^2), sec theta = r/x, csc theta = r/y, cot theta = x/y. a. r = 13: sec = 13/12, csc = 13/5, cot = 12/5. b. r = sqrt(89): sec = -sqrt(89)/8, csc = sqrt(89)/5, cot = -8/5. c. r = 2: sec = 1, csc undefined (y = 0), cot = 0. d. r = 1: sec = 5/4, csc = -5/3, cot = -4/3. e. r = sqrt(7): sec = sqrt(7)/sqrt(2) = sqrt(14)/2, csc = sqrt(7)/sqrt(5) = sqrt(35)/5, cot = sqrt(2)/sqrt(5) = sqrt(10)/5."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "32. If cot theta = 3/8 and theta is in the first quadrant, find the other five trigonometric functions.",
+   "modelAnswer": "cot theta = adjacent/opposite = 3/8, so take adjacent 3, opposite 8; hypotenuse = sqrt(3^2 + 8^2) = sqrt(73). All functions are positive in the first quadrant: sin theta = 8/sqrt(73), cos theta = 3/sqrt(73), tan theta = 8/3, csc theta = sqrt(73)/8, sec theta = sqrt(73)/3."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "33. A cable tied to an electric pole is affixed at a point on the ground x meters away from the foot of the pole to keep it upright. If the cable makes an angle theta with the ground, find the length of the cable?",
+   "modelAnswer": "Let L be the cable length (the hypotenuse). The ground distance x is adjacent to angle theta, so cos theta = x/L. Hence L = x/cos theta = x sec theta meters."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "34. A man observed a pole of height 60 ft. According to his measurement, the pole cast a 20 ft long shadow. Find the angle of elevation of the sun from the tip of the shadow using trigonometry.",
+   "modelAnswer": "If alpha is the angle of elevation, tan alpha = height/shadow = 60/20 = 3. So alpha = arctan 3, about 71.6 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "60 degrees in radians is:",
+   "options": [
+    "pi/6",
+    "pi/3",
+    "pi/2",
+    "2pi/3"
+   ],
+   "correct": "B",
+   "explanation": "60 x pi/180 = pi/3. pi/6 is 30 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "pi/6 radians in degrees is:",
+   "options": [
+    "15 degrees",
+    "30 degrees",
+    "45 degrees",
+    "60 degrees"
+   ],
+   "correct": "B",
+   "explanation": "(pi/6)(180/pi) = 30 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sin 150 degrees equals:",
+   "options": [
+    "-1/2",
+    "1/2",
+    "sqrt(3)/2",
+    "-sqrt(3)/2"
+   ],
+   "correct": "B",
+   "explanation": "150 degrees is in the second quadrant with reference angle 30 degrees; sine is positive there: sin 150 = sin 30 = 1/2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "cos 240 degrees equals:",
+   "options": [
+    "1/2",
+    "-1/2",
+    "sqrt(3)/2",
+    "-sqrt(3)/2"
+   ],
+   "correct": "B",
+   "explanation": "240 degrees is in the third quadrant with reference angle 60 degrees; cosine is negative there: cos 240 = -cos 60 = -1/2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "tan 225 degrees equals:",
+   "options": [
+    "-1",
+    "0",
+    "1",
+    "undefined"
+   ],
+   "correct": "C",
+   "explanation": "225 degrees is in the third quadrant with reference angle 45 degrees; tangent is positive there: tan 225 = tan 45 = 1."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The reference angle of 200 degrees is:",
+   "options": [
+    "20 degrees",
+    "40 degrees",
+    "160 degrees",
+    "200 degrees"
+   ],
+   "correct": "A",
+   "explanation": "200 degrees is in the third quadrant: reference angle = 200 - 180 = 20 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which angle is co-terminal with 50 degrees?",
+   "options": [
+    "130 degrees",
+    "310 degrees",
+    "410 degrees",
+    "-50 degrees"
+   ],
+   "correct": "C",
+   "explanation": "Co-terminal angles differ by a multiple of 360 degrees: 50 + 360 = 410. The others do not differ by a multiple of 360."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If P(3, 4) is on the terminal side of theta, sin theta is:",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "4/3"
+   ],
+   "correct": "B",
+   "explanation": "r = 5 and sin theta = y/r = 4/5. 3/5 is cos theta and 4/3 is tan theta."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sin^2 theta + cos^2 theta equals:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "tan theta"
+   ],
+   "correct": "B",
+   "explanation": "This is the Pythagorean identity, true for every theta."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The period of the sine function is:",
+   "options": [
+    "pi",
+    "pi/2",
+    "2pi",
+    "4pi"
+   ],
+   "correct": "C",
+   "explanation": "The graph of y = sin x repeats every 2pi radians (360 degrees)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The range of the cosine function is:",
+   "options": [
+    "all real numbers",
+    "-1 <= y <= 1",
+    "y >= 0",
+    "0 <= y <= 1"
+   ],
+   "correct": "B",
+   "explanation": "Cosine values lie between -1 and 1 inclusive; both endpoints are attained."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sec 60 degrees equals:",
+   "options": [
+    "1/2",
+    "sqrt(3)/2",
+    "2",
+    "2/sqrt(3)"
+   ],
+   "correct": "C",
+   "explanation": "cos 60 degrees = 1/2, so sec 60 degrees = 1/(1/2) = 2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sin(-30 degrees) equals:",
+   "options": [
+    "1/2",
+    "-1/2",
+    "sqrt(3)/2",
+    "-sqrt(3)/2"
+   ],
+   "correct": "B",
+   "explanation": "Sine is an odd function: sin(-30) = -sin 30 = -1/2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sin 20 degrees equals:",
+   "options": [
+    "cos 20 degrees",
+    "cos 70 degrees",
+    "tan 70 degrees",
+    "sin 70 degrees"
+   ],
+   "correct": "B",
+   "explanation": "Complementary angles: sin theta = cos(90 - theta), so sin 20 = cos 70."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An arc of a circle of radius 6 cm subtends an angle of pi/3 at the centre. Its length is:",
+   "options": [
+    "pi cm",
+    "2pi cm",
+    "3pi cm",
+    "18pi cm"
+   ],
+   "correct": "B",
+   "explanation": "Arc length s = r theta = 6 x pi/3 = 2pi cm. The angle must be in radians."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements about trigonometric values is true?",
+   "options": [
+    "sin 270° = 0",
+    "cos(-180°) = -1",
+    "tan(-90°) = 0",
+    "tan(540°) = -1"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). cos is even and cos180°=-1. sin270°=-1, tan(-90°) undefined, tan540°=tan180°=0.",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. common entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/264ab9c1/Grade-12-Mathematics_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Maths Unit 4 Trigonometric Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "For 0° ≤ θ ≤ 90°, which relationship describes the co-function of θ?",
+   "options": [
+    "cosθ = sec(90° - θ)",
+    "cscθ = sin(180° - θ)",
+    "cotθ = tan(90° - θ)",
+    "secθ = sin(180° - θ)"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Co-functions pair across complementary angles: cotθ = tan(90°-θ). B and D use supplementary angles.",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. common entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/264ab9c1/Grade-12-Mathematics_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Maths Unit 4 Trigonometric Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "For 0° ≤ θ ≤ 90°, which of the following identities is correct?",
+   "options": [
+    "csc²(90° - θ) = 1 + tan²θ",
+    "sec²θ + tan²θ = 1",
+    "cot²(90° - θ) = 1 + csc²θ",
+    "cot²θ + csc²θ = 1"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). csc(90°-θ)=secθ and sec²θ=1+tan²θ. The other Pythagorean identities need minus signs.",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. common entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/264ab9c1/Grade-12-Mathematics_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Maths Unit 4 Trigonometric Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The solutions of sin theta = sqrt(3)/2 for 0 <= theta < 360 degrees are:",
+   "options": [
+    "30 and 150 degrees",
+    "60 and 120 degrees",
+    "60 and 300 degrees",
+    "120 and 240 degrees"
+   ],
+   "correct": "B",
+   "explanation": "Reference angle 60 degrees; sine is positive in quadrants I and II: theta = 60 or 180 - 60 = 120 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The solutions of cos theta = -1/2 for 0 <= theta < 360 degrees are:",
+   "options": [
+    "60 and 300 degrees",
+    "120 and 240 degrees",
+    "120 and 300 degrees",
+    "150 and 210 degrees"
+   ],
+   "correct": "B",
+   "explanation": "Reference angle 60 degrees; cosine is negative in quadrants II and III: theta = 180 - 60 = 120 or 180 + 60 = 240 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "csc 150 degrees - sec 180 degrees equals:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "-3"
+   ],
+   "correct": "C",
+   "explanation": "csc 150 = 1/sin 150 = 1/(1/2) = 2. sec 180 = 1/cos 180 = -1. So 2 - (-1) = 3."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If P(-5, 12) is on the terminal side of theta, tan theta is:",
+   "options": [
+    "12/5",
+    "-12/5",
+    "5/12",
+    "-5/12"
+   ],
+   "correct": "B",
+   "explanation": "tan theta = y/x = 12/(-5) = -12/5. The sign is negative because theta is in the second quadrant."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "(1 - cos^2 theta)/sin theta simplifies to (for sin theta not 0):",
+   "options": [
+    "cos theta",
+    "sin theta",
+    "tan theta",
+    "csc theta"
+   ],
+   "correct": "B",
+   "explanation": "1 - cos^2 theta = sin^2 theta, and sin^2 theta/sin theta = sin theta."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A ladder 10 m long leans against a wall making 60 degrees with the ground. The height it reaches on the wall is:",
+   "options": [
+    "5 m",
+    "5sqrt(3) m",
+    "10sqrt(3)/3 m",
+    "10 m"
+   ],
+   "correct": "B",
+   "explanation": "Height = 10 sin 60 = 10 x sqrt(3)/2 = 5sqrt(3) m. 5 m would be 10 cos 60, the distance from the wall."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "cos(-7pi/6) equals:",
+   "options": [
+    "sqrt(3)/2",
+    "-sqrt(3)/2",
+    "1/2",
+    "-1/2"
+   ],
+   "correct": "B",
+   "explanation": "-7pi/6 is co-terminal with 5pi/6 (150 degrees), where cosine is -sqrt(3)/2. Cosine is even, so cos(-7pi/6) = cos(7pi/6) = -sqrt(3)/2 as well."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If sin theta < 0, cos theta > 0 and the reference angle is 30 degrees, then theta (0 to 360 degrees) is:",
+   "options": [
+    "150 degrees",
+    "210 degrees",
+    "330 degrees",
+    "30 degrees"
+   ],
+   "correct": "C",
+   "explanation": "Sine negative and cosine positive means quadrant IV. With reference angle 30 degrees, theta = 360 - 30 = 330 degrees."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If sin theta = 3/5 and theta is acute, sin 2theta is:",
+   "options": [
+    "6/5",
+    "24/25",
+    "12/25",
+    "9/25"
+   ],
+   "correct": "B",
+   "explanation": "cos theta = 4/5 (acute). sin 2theta = 2 sin theta cos theta = 2 x (3/5) x (4/5) = 24/25."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "From a point 30 m from the foot of a tower, the angle of elevation of the top is 45 degrees. The height of the tower is:",
+   "options": [
+    "15 m",
+    "30 m",
+    "30sqrt(3) m",
+    "60 m"
+   ],
+   "correct": "B",
+   "explanation": "tan 45 = height/30 and tan 45 = 1, so height = 30 m."
+  }
+ ],
+ "id": 24
+}

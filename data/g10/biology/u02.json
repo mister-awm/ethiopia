@@ -1,0 +1,689 @@
+{
+ "title": "Plants",
+ "subject": "Biology",
+ "grade": "10",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 10 Unit 2",
+ "unitTitle": "Plants",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 10 Biology Student Textbook 2023, Unit 2 review (book pp. 48-49), answered by pika. True/False items kept as short answers; Matching items converted to MCQ using Column B terms; picture/diagram questions described in words. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Cone is reproductive structure of fruit bearing plants.",
+   "modelAnswer": "False. Cones are reproductive structures of gymnosperms (non-flowering, naked-seed plants). Fruit-bearing plants are angiosperms; their reproductive structure is the flower and seeds are inside fruit."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: CO2 is used in the stroma of the chloroplast.",
+   "modelAnswer": "True. Carbon dioxide is fixed in the stroma during the dark/light-independent reaction to form carbohydrate. Light reactions occur in the granum/thylakoids."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: A root hair is single cell.",
+   "modelAnswer": "True. A root hair is a single-celled extension of a piliferous/epidermal cell, suited for absorption."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "True or False: Self pollination is possible in imperfect flower.",
+   "modelAnswer": "False for a single imperfect flower, because it lacks either stamen or pistil, so pollen cannot move from anther to stigma within that flower. Note: the book also defines self-pollination between flowers on one plant; if one plant bears both male and female imperfect flowers, pollination between them can occur. In the exam, answer False for the imperfect flower itself."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which structure transports water to the leaf of a plant?",
+   "options": [
+    "Guard cell",
+    "Phloem",
+    "Stomata",
+    "Xylem"
+   ],
+   "correct": "D",
+   "explanation": "Xylem transports water and minerals from root to leaf. Phloem translocates food; guard cells/stomata regulate gas exchange and water loss."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Clinostat is used in the study of",
+   "options": [
+    "Osmosis",
+    "Growth movements",
+    "Leaf transpiration",
+    "Photosynthesis"
+   ],
+   "correct": "B",
+   "explanation": "A clinostat rotates a seedling so gravity acts equally on all sides, used to study growth movements/geotropism. It is not mainly for osmosis, transpiration or photosynthesis."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which leaf part or layer contains the largest number of chloroplasts?",
+   "options": [
+    "Epidermis",
+    "Palisade",
+    "Cortex",
+    "Spongy"
+   ],
+   "correct": "B",
+   "explanation": "Palisade mesophyll cells are columnar, closely packed under the upper epidermis and contain the largest number of chloroplasts. Epidermis is protective; spongy has fewer."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "One of the following is not major characteristics of plants",
+   "options": [
+    "Plants are composed of many eukaryotic cells",
+    "Plants are sessile or do not show mobility",
+    "Plants are hetrotrophic in their feeding habit",
+    "Plants show both sexual and asexual reproduction"
+   ],
+   "correct": "C",
+   "explanation": "Plants are autotrophic (self-feeding by photosynthesis), not heterotrophic. Book slip: \"hetrotrophic\" is misspelled. The other statements are major plant characteristics."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "The two products of photosynthesis include",
+   "options": [
+    "Carbondioxide and Oxygen",
+    "Water and carbohydrate",
+    "Carbon dioxide and water",
+    "Oxygen and Carbohydrate"
+   ],
+   "correct": "D",
+   "explanation": "Photosynthesis: 6CO2 + 6H2O -> C6H12O6 + 6O2. Products are carbohydrate (glucose) and oxygen; CO2 and water are reactants."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Given the following 1= Pollination; 2 = Seed dispersal; 3 = Pollen grains germination; 4 = Flowering; 5 = Seed germination. The correct order of steps in the reproduction of a mature plant is",
+   "options": [
+    "1, 3, 2, 4, 5",
+    "2, 5, 4, 1,3",
+    "4, 2, 5, 1, 3",
+    "4, 1, 3, 2,5"
+   ],
+   "correct": "D",
+   "explanation": "Order: flowering (4), pollination (1), pollen germination/tube growth and fertilization (3), seed dispersal (2), seed germination (5)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: May be termed as starch sheath",
+   "options": [
+    "Cone",
+    "Endodermis",
+    "Flower",
+    "Guard cells"
+   ],
+   "correct": "B",
+   "explanation": "Endodermis is the innermost cortex layer and may be termed starch sheath. Cone/flower are reproductive structures; guard cells surround stomata."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Cells that leave an open space in leaf epidermis",
+   "options": [
+    "Endodermis",
+    "Hypodermis",
+    "Guard cells",
+    "Pericycle"
+   ],
+   "correct": "C",
+   "explanation": "Bean-shaped guard cells leave an open space, the stoma, in the epidermis. Endodermis/hypodermis/pericycle are internal layers."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Give mechanical strength to the stem",
+   "options": [
+    "Cone",
+    "Flower",
+    "Root hair",
+    "Hypodermis"
+   ],
+   "correct": "D",
+   "explanation": "Hypodermis in the stem gives mechanical strength/support. Cone/flower reproduce; root hair absorbs."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Single cells best suited for absorption +",
+   "options": [
+    "Stomata",
+    "Root hair",
+    "Pericycle",
+    "Endodermis"
+   ],
+   "correct": "B",
+   "explanation": "Root hairs are single cells with large surface area, best suited for absorption of water/minerals. Stomata are pores; pericycle gives lateral roots."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Is the site of origin of lateral roots",
+   "options": [
+    "Pericycle",
+    "Endodermis",
+    "Hypodermis",
+    "Guard cells"
+   ],
+   "correct": "A",
+   "explanation": "Pericycle, inside the endodermis, is the site of origin of lateral roots."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Matching: Reproductive structure of angiopserms",
+   "options": [
+    "Cone",
+    "Endodermis",
+    "Flower",
+    "Stomata"
+   ],
+   "correct": "C",
+   "explanation": "Flower is the reproductive structure of angiosperms. Cone is gymnosperm; endodermis is a root/stem layer; stomata are leaf pores. Book slip: \"angiopserms\" for angiosperms."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How do you distinguish a root from an underground stem?",
+   "modelAnswer": "An underground stem has nodes and internodes, buds and scale leaves, and can produce branches/leaves/flowers; it has no root cap or root hairs. A root has a root cap, root hairs in the piliferous region, no nodes/internodes or buds (except adventitious), and usually grows downward (positively geotropic)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the difference between an incomplete flower and an imperfect flower?",
+   "modelAnswer": "A complete flower has all four floral parts: sepals, petals, stamen and pistil. An incomplete flower lacks any one of these parts. A perfect flower has both stamen and pistil; an imperfect flower lacks either stamen or pistil (pistillate or staminate). So every imperfect flower is incomplete, but an incomplete flower may still be perfect if it only lacks sepals/petals."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What is the importance of rainfall to agriculture?",
+   "modelAnswer": "Rainfall provides water/moisture for seed germination, growth, photosynthesis and nutrient uptake/transport, fills soil water and supports irrigation sources. Rainy months are best for agriculture; drought reduces productivity, wilts seedlings and lowers yield, so irrigation is needed in dry areas/seasons. Excess rain can also damage crops, but suitable rainfall is essential."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the type of tropism illustrated by the pictures below. (Pictures left to right: 1 a pot lying on its side with the shoot bending upward; 2 an upright potted seedling bending toward light; 3 roots in a box growing toward a container of water; 4 a germinating seed with shoot growing up and root growing down.)",
+   "modelAnswer": "1 Geotropism (shoot negatively geotropic, bending upward against gravity). 2 Phototropism (shoot positively phototropic, bending toward light). 3 Hydrotropism (roots positively hydrotropic, growing toward water). 4 Geotropism (root positively geotropic downward; shoot negatively geotropic upward)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Carefully look at a flower diagram given below and label parts of the flower denoted by letters A-E. (Diagram: A points to the top of the central female part; B to a pollen-producing head; C to a large coloured leaf-like part; D to a green leaf-like part below; E to the base where floral parts attach.)",
+   "modelAnswer": "A = Stigma. B = Anther. C = Petal. D = Sepal. E = Receptacle. Book slip: the diagram also labels F (style), G (ovary/ovules) and H (filament), although the question asks only A-E."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which group is non-vascular, seedless and restricted to moist shaded areas?",
+   "options": [
+    "Angiosperms",
+    "Gymnosperms",
+    "Bryophytes such as mosses and liverworts",
+    "Ferns"
+   ],
+   "correct": "C",
+   "explanation": "Bryophytes (mosses/liverworts) are non-vascular, seedless and small, needing moist shade. Ferns are vascular but seedless; gymnosperms/angiosperms bear seeds."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Naked seeds produced in cones are characteristic of",
+   "options": [
+    "Angiosperms",
+    "Gymnosperms",
+    "Bryophytes",
+    "Pteridophytes"
+   ],
+   "correct": "B",
+   "explanation": "Gymnosperms have cones and naked seeds without fruit cover. Angiosperms have covered seeds in fruit."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The waxy cuticle on the upper epidermis mainly",
+   "options": [
+    "Absorbs carbon dioxide",
+    "Restricts water loss while transmitting sunlight",
+    "Produces pollen",
+    "Stores starch"
+   ],
+   "correct": "B",
+   "explanation": "Cuticle transmits light for photosynthesis but restricts evaporation/water loss from leaf tissue."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Stomata are more abundant in the lower epidermis mainly to",
+   "options": [
+    "Increase photosynthesis at night",
+    "Reduce water loss from direct sunlight",
+    "Make roots grow downward",
+    "Produce seeds"
+   ],
+   "correct": "B",
+   "explanation": "Lower-surface stomata reduce direct-sun water loss while still allowing CO2 intake, O2 release and transpiration control by guard cells."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In a dicot root, the layer just inside the endodermis is the",
+   "options": [
+    "Cortex",
+    "Pericycle",
+    "Piliferous layer",
+    "Pith"
+   ],
+   "correct": "B",
+   "explanation": "Order from outside: piliferous layer, cortex, endodermis, pericycle, vascular bundles, pith. Pericycle originates lateral roots."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The male part of a flower, made of filament and anther, is the",
+   "options": [
+    "Pistil",
+    "Stamen",
+    "Calyx",
+    "Corolla"
+   ],
+   "correct": "B",
+   "explanation": "Stamen (androecium) is male: filament + bilobed anther. Pistil is female; calyx sepals; corolla petals."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Double fertilization in angiosperms produces",
+   "options": [
+    "Only a seed coat",
+    "Zygote/embryo and endosperm",
+    "Only pollen tube",
+    "Fruit without seed"
+   ],
+   "correct": "B",
+   "explanation": "One fertilization forms zygote (embryo); second forms endosperm, the reserve food tissue. Ovule becomes seed, ovary becomes fruit."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A mature ovule becomes the ____ and a mature ovary becomes the ____.",
+   "options": [
+    "Fruit; seed",
+    "Seed; fruit",
+    "Pollen; stigma",
+    "Embryo; cotyledon"
+   ],
+   "correct": "B",
+   "explanation": "Seed is matured ovule; fruit is matured ovary."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which seed has two fleshy cotyledons and usually no endosperm at maturity?",
+   "options": [
+    "Maize (monocot)",
+    "Bean (dicot)",
+    "Pine (gymnosperm)",
+    "Fern spore"
+   ],
+   "correct": "B",
+   "explanation": "Bean dicot seed: two fleshy cotyledons store food, endosperm absent. Maize monocot: one thin cotyledon and large endosperm."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The three essential conditions for seed germination are",
+   "options": [
+    "Light, soil and fertilizer",
+    "Water/moisture, oxygen and optimum temperature",
+    "Carbon dioxide, darkness and cold",
+    "Wind, animals and fruit"
+   ],
+   "correct": "B",
+   "explanation": "Germination needs moisture, oxygen (aeration for respiration) and warmth/optimum temperature. Light/soil are not essential for all seeds."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Light reaction of photosynthesis takes place in the",
+   "options": [
+    "Stroma",
+    "Granum/thylakoids",
+    "Root cortex",
+    "Phloem"
+   ],
+   "correct": "B",
+   "explanation": "Granum thylakoids contain chlorophyll/photosystems; light splits water (photolysis), releases O2 and makes ATP/H carriers. Stroma fixes CO2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Leaves look green because chlorophyll mainly",
+   "options": [
+    "Absorbs green light most",
+    "Reflects green light (500-600 nm) and absorbs blue/red more",
+    "Produces green oxygen",
+    "Contains no pigments"
+   ],
+   "correct": "B",
+   "explanation": "Chlorophyll absorbs maximum blue (400-500 nm) and red (600-700 nm); green is reflected, so leaves appear green."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Food made in leaves is translocated to storage organs through",
+   "options": [
+    "Xylem vessels of dead cells",
+    "Phloem living cells",
+    "Stomata",
+    "Root hairs"
+   ],
+   "correct": "B",
+   "explanation": "Phloem (living cells) translocates sucrose/amino acids from sources to sinks, up and down. Xylem carries water/minerals upward."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A shoot bends toward unilateral light because auxin accumulates on the",
+   "options": [
+    "Illuminated side and inhibits shoot elongation",
+    "Shaded side and promotes shoot cell elongation",
+    "Root cap only",
+    "Lower epidermis only"
+   ],
+   "correct": "B",
+   "explanation": "Auxin moves to shaded side; in shoots higher auxin promotes elongation, so shaded side grows more and shoot bends toward light. In roots high auxin inhibits elongation."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Prof. Sebsebe Demissew is renowned for",
+   "options": [
+    "Sorghum breeding",
+    "Plant systematics/biodiversity, Ethiopian flora and Gullele Botanic Garden",
+    "Endod and bilharzia",
+    "DNA double helix"
+   ],
+   "correct": "B",
+   "explanation": "Sebsebe Demissew is a plant systematics/biodiversity professor, executive director of Gullele Botanic Garden, Kew medal 2016 and Royal Society foreign member 2018."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following plant adaptation mechanisms helps a cactus to adapt in the desert environment?",
+   "options": [
+    "Spreading its seeds in wider areas",
+    "Increasing number of stomata in its leaves",
+    "Having broad leaves",
+    "Storing water in its tissue"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Succulent water-storing tissue helps cacti survive drought; broad leaves/more stomata would increase water loss.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following leaf structures is correctly matched with its function?",
+   "options": [
+    "Palisade mesophyll - the main photosynthetic tissue of the leaf",
+    "Waxy cuticle - controls the entry of carbon dioxide into the leaf",
+    "Guard cells - have lots of air space and gas exchange area of the leaf",
+    "Spongy mesophyll - helps to prevent water loss from the leaf"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Palisade mesophyll is packed with chloroplasts and is the main photosynthesis site; cuticle reduces water loss and guard cells control stomata.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following statements correctly describes the movement of materials in plants?",
+   "options": [
+    "Passive transport can takes place in the phloem.",
+    "The transport of organic materials is due to transpiration.",
+    "Water is transported in dead tissue.",
+    "Active transport can take place in the xylem."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Xylem vessels are dead hollow cells carrying water; phloem translocation is active and driven by pressure flow, not transpiration.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What will happen if an agriculture extension worker injects gibberellins into a dwarf plant?",
+   "options": [
+    "leaves will fall.",
+    "stem will grow.",
+    "roots will elongate.",
+    "side shoots will grow fast."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Gibberellins promote stem elongation, reversing dwarfism.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A biologist collected two types of seeds (SA and SB) and observed germination. SA emerged curved with hypocotyl carrying cotyledons above soil (epigeal); SB plumule pushed out while cotyledon stayed underground with no hook (hypogeal). Which one is correct?",
+   "options": [
+    "Both SA and SB are of monocots.",
+    "SA is of a monocot, while SB is of a dicot.",
+    "Both SA and SB are of dicots.",
+    "SA is of a dicot, while SB is of a monocot."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Epigeal germination (cotyledons above ground) is typical of dicots like bean; hypogeal is typical of monocots like maize.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following structures of the photosystem is correctly related with its function?",
+   "options": [
+    "Chlorophyll a - a reaction center molecule",
+    "Antenna complex -light dependent reaction begins",
+    "Carotenoid - provides the hydrogen ions",
+    "Thylakoid - absorbs blue and red pigments"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Chlorophyll a at the reaction centre drives the light-dependent reactions; antenna pigments funnel light energy to it.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "During light independent reactions of photosynthesis, glucose is synthesized through",
+   "options": [
+    "synthesis of reduced NADP that provides hydrogen ion.",
+    "six turns of the Calvin cycle to make one molecule of glucose.",
+    "release of hydrogen ions at the electron transport chain.",
+    "transmission of electrons to the inside of the thylakoid."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Six Calvin cycle turns fix six CO2 to build one glucose; ATP/NADPH come from the light-dependent stage.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In the CAM photosynthetic pathway",
+   "options": [
+    "malate is stored in the mesophyll cells during the day.",
+    "glucose is synthesized in the bundle sheath cell during night.",
+    "ATP and NADPH are produced during the night.",
+    "the C4 stage and the Calvin cycle are separated in time."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). CAM separates CO2 fixation (night, stored as malate) from the Calvin cycle (day) in time, unlike C4 separation in space.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A plant has vascular tissue, cones and naked seeds but no flowers or fruit. It is a",
+   "options": [
+    "Bryophyte",
+    "Pteridophyte",
+    "Gymnosperm",
+    "Angiosperm"
+   ],
+   "correct": "C",
+   "explanation": "Vascular + cone + naked seed = gymnosperm. Angiosperms flower and cover seeds in fruit; bryophytes non-vascular; pteridophytes seedless vascular."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which sequence correctly follows water from soil to leaf mesophyll?",
+   "options": [
+    "Root hair -> cortex -> endodermis -> xylem -> leaf",
+    "Stomata -> phloem -> root hair -> xylem",
+    "Phloem -> pericycle -> cuticle -> palisade",
+    "Guard cell -> xylem -> root hair -> cortex"
+   ],
+   "correct": "A",
+   "explanation": "Water is absorbed by root hairs, moves through cortex/endodermis into xylem, then to leaves. Phloem moves food, not soil water upward."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A flower lacks petals but has sepals, stamens and pistil. It is",
+   "options": [
+    "Imperfect and complete",
+    "Incomplete but perfect",
+    "Complete and imperfect",
+    "Neither incomplete nor perfect"
+   ],
+   "correct": "B",
+   "explanation": "Missing petals makes it incomplete; having both stamen and pistil makes it perfect. Imperfect means missing stamen or pistil."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Pollen lands on stigma, tube grows down style, male gamete unites with female gamete in ovule. The union is",
+   "options": [
+    "Pollination",
+    "Fertilization",
+    "Seed dispersal",
+    "Germination"
+   ],
+   "correct": "B",
+   "explanation": "Pollination is transfer of pollen to stigma. Fertilization is union of gametes in the ovule, forming zygote."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In the three-bean experiment, the seed partially in water germinates best because it gets",
+   "options": [
+    "Only light",
+    "Both water and oxygen",
+    "No oxygen",
+    "Only warmth"
+   ],
+   "correct": "B",
+   "explanation": "Partially submerged seed receives moisture and air/oxygen. Fully submerged lacks oxygen; above water lacks moisture."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If stomata close on a hot dry day, the immediate trade-off is",
+   "options": [
+    "More CO2 intake but more water loss",
+    "Less water loss but less CO2 intake for photosynthesis",
+    "More oxygen production in roots",
+    "Faster phloem translocation"
+   ],
+   "correct": "B",
+   "explanation": "Closed stomata conserve water but restrict CO2 entry, reducing photosynthesis. Guard cells regulate this balance."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Ringing (removing a ring of bark/phloem) kills a tree mainly because",
+   "options": [
+    "Xylem water stops instantly",
+    "Food transport to roots is disrupted, roots starve/die first",
+    "Leaves cannot absorb light",
+    "Pollen cannot reach stigma"
+   ],
+   "correct": "B",
+   "explanation": "Book: ringing disrupts phloem food transport; root dies first from no food, then whole plant dies. Xylem may still carry water for a time."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A horizontally placed seedling in darkness will show",
+   "options": [
+    "Root bends up, shoot bends down",
+    "Root bends down, shoot bends up",
+    "Both grow straight forever",
+    "Root toward light, shoot toward water"
+   ],
+   "correct": "B",
+   "explanation": "Root is positively geotropic (down), shoot negatively geotropic (up). Darkness removes phototropism as the cause."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which is NOT a correct dicot vs monocot seed difference from the book table?",
+   "options": [
+    "Dicot two cotyledons; monocot one",
+    "Dicot cotyledons fleshy; monocot cotyledon thin",
+    "Dicot endosperm large; monocot endosperm absent",
+    "Dicot primary root bears lateral roots; monocot replaced by adventitious fibrous roots"
+   ],
+   "correct": "C",
+   "explanation": "Reversed: dicot endosperm absent (food in cotyledons); monocot endosperm large/well developed."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A seed is dispersed far from parent, remains inactive until moisture, oxygen and warmth are suitable. The inactive waiting state is",
+   "options": [
+    "Pollination",
+    "Dormancy",
+    "Translocation",
+    "Photolysis"
+   ],
+   "correct": "B",
+   "explanation": "Dormancy is inactive waiting for favourable conditions; germination is resumption of embryo growth."
+  }
+ ],
+ "id": 20
+}
