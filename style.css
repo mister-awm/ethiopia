@@ -111,3 +111,16 @@ body.motion-off *,body.motion-off *::before,body.motion-off *::after{animation:n
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+
+/* Dashboard stats + result breakdown (professional structure upgrade) */
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:14px 0 6px}
+.stat-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 14px;text-align:center;transition:transform var(--motion),border-color var(--motion)}
+.stat-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.stat-card strong{display:block;font-size:1.7rem;line-height:1.1;color:var(--accent)}
+.stat-card span{color:var(--muted);font-size:.9rem;font-weight:600}
+.breakdown-row{display:flex;align-items:center;gap:12px;margin:10px 0;flex-wrap:wrap}
+.breakdown-name{min-width:130px;font-weight:700}
+.breakdown-bar{flex:1;min-width:120px;height:12px;border-radius:999px;background:var(--surface2);overflow:hidden}
+.breakdown-bar i{display:block;height:100%;border-radius:999px;background:var(--accent);transition:width var(--motion)}
+.breakdown-num{color:var(--muted);font-weight:600;font-size:.92rem}
+code{background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.88em}

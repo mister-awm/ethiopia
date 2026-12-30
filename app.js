@@ -1,7 +1,30 @@
+// ============================================================
 // Mister's Exam Website — simple, comfortable, animated.
-// Grades 9-12 review structure for all subjects/units (data/index.json),
-// verified quizzes lazy-loaded per unit, custom quizzes + AI in this browser.
-// No history is kept: old attempt/history keys are deleted on load.
+// Static site (GitHub Pages). No build step, no libraries.
+//
+// HOW THIS FILE IS ORGANISED (for anyone updating it):
+//   1. Constants + helpers ......... categories, modes, escaping, scoring
+//   2. AI tutor (offline + live) ... hints, explanations, study plans
+//   3. Storage ..................... settings, custom quizzes, session
+//      (NO history is kept: old attempt/history keys deleted on load)
+//   4. Views ....................... Home dashboard, Units, Coverage,
+//                                   Entrance, Setup, Session, Result,
+//                                   Manage, AI Tutor
+//   5. Boot ........................ load data/index.json, first render
+//
+// DATA (separate from code, easy to update):
+//   data/index.json ................ coverage map: every course/unit,
+//                                   status ready|coming, question counts
+//   data/g{grade}/{subject}/u{nn}.json  one ready unit's questions
+//   quizzes.js ..................... built-in sets (incl. collected
+//                                   entrance questions by subject)
+// Each question: {type:"mcq"|"short", section:"Review"|"MCQ Practice"|
+//   "Entrance"|"Entrance-style", text, options[4], correct, explanation}
+//   or {type:"short", section, text, modelAnswer}.
+// Review = book questions verbatim. Entrance = collected past questions
+// with source/year. Entrance-style = written in entrance format.
+// See README.md for the full update guide.
+// ============================================================
 "use strict";
 const CATEGORIES=["Review","Exercise","Exam","Entrance","MCQ Practice"];
 const SUBJECTS=["Biology","Chemistry","Physics","Maths","English","Agriculture","Geography","History","Economics","Citizenship","IT","HPE","Scholastic Aptitude","Other"];
@@ -384,13 +407,26 @@ function bindStarts(scope){
   (scope||document).querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const q=findQuiz(b.dataset.start);if(q)openSetup(q)});
 }
 
+function dashboardStats(){
+  const entranceQs=allQuizzes().filter(q=>q.category==="Entrance")
+    .reduce((n,q)=>n+q.questions.length,0);
+  const stats=[
+    [coverage?coverage.readyUnits:0,"units ready"],
+    [coverage?coverage.readyQuestions:0,"unit questions"],
+    [entranceQs,"entrance questions"],
+    [coverage?coverage.totalUnits:0,"units mapped"],
+  ];
+  return '<section class="stats-row" aria-label="Question bank summary">'+
+    stats.map(s=>'<div class="stat-card"><strong>'+s[0]+'</strong><span>'+s[1]+'</span></div>').join("")+"</section>";
+}
 function renderHome(){
   const s=settings(); selectedGrade=s.grade||"9";
   const courses=coursesFor(selectedGrade);
   const ready=allQuizzes();
   const saved=loadJSON(SESSION_KEY,null);
   shell(
-   '<section class="hero"><h1>Start in 3 taps.</h1><p>Pick your grade, pick a subject, pick a unit. Review for every Grade 9–12 subject is organised here — ready sets start now, coming sets show exactly where they will live.</p></section>'+
+   '<section class="hero"><h1>Start in 3 taps.</h1><p>Pick your grade, pick a subject, pick a unit. Inside every ready unit: book Review questions, MCQ Practice, collected Entrance questions, and Entrance-style practice — organised, answered, explained.</p></section>'+
+   dashboardStats()+
    (saved&&saved.quizId?'<section class="card" style="margin-bottom:14px"><h2>Continue where you left off</h2><p class="muted">'+esc(saved.title||"Quiz")+" · Question "+((saved.index||0)+1)+" of "+(saved.total||"?")+'</p><button class="btn primary big" id="continue-btn">Continue</button></section>':"")+
    '<h2>1. Your grade</h2><div class="grade-row" role="group" aria-label="Choose grade">'+
    ["9","10","11","12"].map(g=>'<button class="grade-btn'+(g===selectedGrade?" active":"")+'" data-grade="'+g+'">Grade '+g+"<small>"+coursesFor(g).length+" subjects · "+coursesFor(g).reduce((n,c)=>n+c.units.length,0)+" units</small></button>").join("")+"</div>"+
@@ -466,7 +502,7 @@ function renderEntrance(){
   const streams=coverage&&coverage.entrance?coverage.entrance.streams:{Natural:[],Social:[]};
   const custom=allQuizzes().filter(q=>q.category==="Entrance"||q.tags.includes("Entrance"));
   shell(crumbs([{label:"Entrance"}])+"<h1>Entrance practice</h1>"+
-   "<p class='muted'>Organised by stream and subject. Verified papers are added here when we have them — counts and times are not shown as official until verified.</p>"+
+   "<p class='muted'>Collected past entrance questions, organised by subject, every answer verified and labelled with its source and year. Entrance-style questions inside each unit are written in entrance format — the two are never mixed up.</p>"+
    Object.keys(streams).map(stream=>"<h2>"+esc(stream)+" stream</h2><div class='grid'>"+streams[stream].map(sub=>{
      const mine=custom.filter(q=>q.subject===sub);
      return '<article class="card"><h3>'+esc(sub)+'</h3><p class="muted">'+(mine.length?mine.length+" set(s) ready":"No verified paper yet")+'</p><span class="badge '+(mine.length?"ready":"coming")+'">'+(mine.length?"Ready":"Coming soon")+"</span></article>"}).join("")+"</div>").join("")+
@@ -632,6 +668,23 @@ function weakTopicsFromResult(){
   if(!result)return [];
   return result.questions.filter((q,i)=>isMissed(q,result.answers[i])).map(q=>q.text);
 }
+function sectionBreakdownHtml(){
+  const by={};
+  result.questions.forEach((q,i)=>{
+    const s=q.section||"Questions";
+    by[s]=by[s]||{total:0,mcq:0,right:0};
+    by[s].total++;
+    if(q.type==="mcq"){by[s].mcq++;const e=result.answers[i];if(e&&e.answer===q.correct)by[s].right++}
+  });
+  const names=SECTION_ORDER.filter(s=>by[s]).concat(Object.keys(by).filter(s=>!SECTION_ORDER.includes(s)));
+  if(names.length<2)return "";
+  return '<section class="card" style="margin:12px 0"><h2>Score by section</h2>'+
+   names.map(s=>{const b=by[s];const pct=b.mcq?Math.round(b.right/b.mcq*100):0;
+     return '<div class="breakdown-row"><span class="breakdown-name">'+esc(s)+'</span>'+
+      '<span class="breakdown-bar"><i style="width:'+pct+'%"></i></span>'+
+      '<span class="breakdown-num">'+(b.mcq?b.right+"/"+b.mcq+" MCQ ("+pct+"%)":b.total+" short")+'</span></div>'}).join("")+
+   '<p class="muted small">Short answers are self-marked below — they are not counted in the MCQ score.</p></section>';
+}
 function renderResult(){
   if(!result){go("home",true);return}
   const score=scoreAttempt(result.questions,result.answers,result.penalty);
@@ -644,6 +697,7 @@ function renderResult(){
    '<div class="toolbar" style="justify-content:center"><button class="btn primary" id="retake-btn">↻ Retake</button>'+
    (weak.length?'<button class="btn" id="retake-missed">Retake missed only</button>':"")+
    '<button class="btn" id="copy-btn">Copy answers for pika</button><button class="btn" data-nav="ai">✨ AI study plan</button><button class="btn" data-nav="home">Home</button></div></section>'+
+   sectionBreakdownHtml()+
    "<h2>Review every question</h2>"+
    result.questions.map((q,i)=>{
      const e=result.answers[i]||{}; const right=q.type==="mcq"&&e.answer===q.correct;
@@ -690,11 +744,28 @@ function copyText(){
 
 // ---------- Manage (custom quizzes, import/export, AI generator) ----------
 function blankDraft(){return {title:"",subject:"Biology",grade:"9",category:"Review",unit:"",tags:[],questions:[{type:"mcq",text:"",options:["","","",""],correct:"A",explanation:""}]}}
+function questionBankHtml(){
+  if(!coverage)return "";
+  const rows=["9","10","11","12"].map(g=>{
+    const cs=coursesFor(g);
+    const ready=cs.reduce((n,c)=>n+readyCount(c),0);
+    const qs=cs.reduce((n,c)=>n+questionCount(c),0);
+    const units=cs.reduce((n,c)=>n+c.units.length,0);
+    return "<tr><td><strong>Grade "+g+"</strong></td><td>"+ready+" / "+units+" units ready</td><td>"+qs+" questions</td></tr>";
+  }).join("");
+  return '<section class="card" style="margin-bottom:18px"><h2>Question bank</h2>'+
+   '<p class="muted">The built-in bank lives in <code>data/</code> — one JSON file per ready unit, listed in <code>data/index.json</code>. '+
+   'Collected entrance questions live in <code>quizzes.js</code>. To add a unit: drop its JSON in <code>data/g{grade}/{subject}/</code>, '+
+   'mark it ready in the index, push. Full guide in README.md.</p>'+
+   '<div style="overflow:auto"><table class="coverage-table"><tbody>'+rows+"</tbody></table></div>"+
+   '<div class="toolbar"><button class="btn" data-nav="coverage">📚 Open coverage map</button></div></section>';
+}
 function renderManage(){
   const custom=loadCustom(), defaults=defaultQuizzes();
   if(!manageDraft)manageDraft=blankDraft();
   const d=manageDraft;
   shell(crumbs([{label:"Manage"}])+"<h1>Manage quizzes</h1><p class='muted'>Add your own set — it appears straight away. Default quizzes are locked; duplicate one to edit your copy. No history is kept.</p>"+
+   questionBankHtml()+
    (importMessage?'<p class="'+(importMessage.startsWith("✓")?"success":"error")+'">'+esc(importMessage)+"</p>":"")+
    "<h2>Your quizzes ("+custom.length+")</h2>"+
    (custom.length?'<div class="grid">'+custom.map(q=>'<article class="card"><h3>'+esc(q.subject)+" — "+esc(q.title)+'</h3><p class="muted">'+esc(q.category)+" · Grade "+esc(q.grade)+" · "+q.questions.length+' questions</p><div class="card-actions"><button class="btn primary" data-start="'+esc(q.id)+'">Start</button><button class="btn" data-edit="'+esc(q.id)+'">Edit</button><button class="btn danger" data-delete="'+esc(q.id)+'">Delete</button></div></article>').join("")+"</div>"
