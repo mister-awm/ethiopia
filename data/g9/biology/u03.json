@@ -1,176 +1,687 @@
 {
-  "id": 1,
-  "title": "Cells",
-  "subject": "Biology",
-  "grade": "9",
-  "category": "Review",
-  "tags": [
-    "Review",
-    "MCQ Practice",
-    "Short answer"
-  ],
-  "unit": "Grade 9 Unit 3",
-  "unitTitle": "Cells",
-  "source": "default",
-  "questions": [
-    {
-      "type": "mcq",
-      "text": "Which structure controls what enters and leaves the cell?",
-      "options": [
-        "Cell wall",
-        "Cell membrane",
-        "Cytoplasm",
-        "Nucleus"
-      ],
-      "correct": "B",
-      "explanation": "The cell membrane is partially permeable — it controls what enters and leaves. The cell wall (plants only) gives support and shape but does not control entry."
-    },
-    {
-      "type": "mcq",
-      "text": "A plant cell is placed in a very concentrated salt solution. What happens?",
-      "options": [
-        "It swells and bursts",
-        "Nothing happens",
-        "Water leaves and the cell shrinks",
-        "It makes more chloroplasts"
-      ],
-      "correct": "C",
-      "explanation": "The salt solution is hypertonic, so water leaves the cell by osmosis and the cell shrinks (plasmolysis). The cell wall stops it bursting or collapsing completely."
-    },
-    {
-      "type": "mcq",
-      "text": "Which organelle releases energy from food?",
-      "options": [
-        "Ribosome",
-        "Golgi apparatus",
-        "Mitochondrion",
-        "Vacuole"
-      ],
-      "correct": "C",
-      "explanation": "Mitochondria carry out respiration, releasing energy from food. Ribosomes make proteins; the Golgi packages and transports."
-    },
-    {
-      "type": "mcq",
-      "text": "Osmosis is best defined as:",
-      "options": [
-        "Movement of any substance from high to low concentration",
-        "Movement of water through a partially permeable membrane, from a dilute solution to a concentrated solution",
-        "Movement of substances using energy",
-        "Movement of water from a concentrated solution to a dilute solution"
-      ],
-      "correct": "B",
-      "explanation": "Osmosis is water only, through a partially permeable membrane, dilute to concentrated. A is diffusion; C is active transport; D is backwards."
-    },
-    {
-      "type": "mcq",
-      "text": "Which of these is found in an animal cell but not in a typical plant cell?",
-      "options": [
-        "Nucleus",
-        "Cell membrane",
-        "Centriole",
-        "Mitochondrion"
-      ],
-      "correct": "C",
-      "explanation": "In the textbook, centrioles (and lysosomes) are animal-cell structures. Nucleus, membrane and mitochondria are in both."
-    },
-    {
-      "type": "mcq",
-      "text": "The jelly-like substance where most of the cell's chemical reactions happen is the:",
-      "options": [
-        "Cytoplasm",
-        "Cell sap",
-        "Nucleus",
-        "Chloroplast"
-      ],
-      "correct": "A",
-      "explanation": "Most chemical reactions happen in the cytoplasm. Cell sap is the liquid inside a plant vacuole."
-    },
-    {
-      "type": "mcq",
-      "text": "Red blood cells placed in pure water will:",
-      "options": [
-        "Shrink",
-        "Stay the same",
-        "Swell and burst",
-        "Become plant cells"
-      ],
-      "correct": "C",
-      "explanation": "Pure water is hypotonic, water enters by osmosis, and with no cell wall the red blood cell swells and bursts (haemolysis)."
-    },
-    {
-      "type": "mcq",
-      "text": "Which order of levels of organisation is correct, smallest to largest?",
-      "options": [
-        "Organ → tissue → cell → system",
-        "Cell → tissue → organ → system",
-        "Tissue → cell → organ → organism",
-        "Cell → organ → tissue → system"
-      ],
-      "correct": "B",
-      "explanation": "Cell → tissue → organ → system → organism. Similar cells form a tissue; tissues form an organ; organs form a system."
-    },
-    {
-      "type": "mcq",
-      "text": "Active transport is different from diffusion because active transport:",
-      "options": [
-        "Needs a membrane",
-        "Moves substances from low to high concentration, using energy",
-        "Only moves water",
-        "Happens only in plants"
-      ],
-      "correct": "B",
-      "explanation": "Active transport goes against the concentration gradient (low to high) and needs energy. Diffusion goes high to low with no energy."
-    },
-    {
-      "type": "mcq",
-      "text": "The function of the Golgi apparatus is to:",
-      "options": [
-        "Make proteins",
-        "Package and transport substances",
-        "Store DNA",
-        "Produce energy"
-      ],
-      "correct": "B",
-      "explanation": "The Golgi apparatus packages and transports substances. Ribosomes make proteins; the nucleus stores DNA; mitochondria produce energy."
-    },
-    {
-      "type": "mcq",
-      "text": "A cell with the same water concentration inside and outside is in a ___ solution.",
-      "options": [
-        "Hypotonic",
-        "Hypertonic",
-        "Isotonic",
-        "Concentrated"
-      ],
-      "correct": "C",
-      "explanation": "Isotonic means equal concentration, so no net movement of water. Hypotonic is more dilute outside; hypertonic is more concentrated outside."
-    },
-    {
-      "type": "mcq",
-      "text": "Which structure is present in ALL cells, including bacteria?",
-      "options": [
-        "Nucleus",
-        "Cell membrane",
-        "Chloroplast",
-        "Mitochondrion"
-      ],
-      "correct": "B",
-      "explanation": "Every cell has a cell membrane (also cytoplasm, DNA and ribosomes). Bacteria have no nucleus, chloroplasts or mitochondria."
-    },
-    {
-      "type": "short",
-      "text": "Name two structures found in plant cells but not in animal cells, and give the function of each.",
-      "modelAnswer": "Cell wall — support and shape. Chloroplast — photosynthesis. Large permanent vacuole — stores cell sap and keeps the cell firm (turgid). Any two."
-    },
-    {
-      "type": "short",
-      "text": "Explain why a wilted plant becomes firm again after it is watered.",
-      "modelAnswer": "Water enters the plant cells by osmosis. The vacuole fills, pushes the cytoplasm against the cell wall, and the cells become turgid (firm), so the plant stands up again."
-    },
-    {
-      "type": "short",
-      "text": "A student looks at onion cells and cheek cells under a microscope. Give two differences she would see.",
-      "modelAnswer": "Onion cells have a cell wall and a regular rectangular shape; cheek cells have no cell wall and an irregular shape. Onion cells have a large permanent vacuole; cheek cells do not. (Onion bulb cells have no chloroplasts.)"
-    }
-  ]
+ "id": 1,
+ "title": "Cells",
+ "subject": "Biology",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 3",
+ "unitTitle": "Cells",
+ "source": "default",
+ "questions": [
+  {
+   "type": "mcq",
+   "text": "Which structure controls what enters and leaves the cell?",
+   "options": [
+    "Cell wall",
+    "Cell membrane",
+    "Cytoplasm",
+    "Nucleus"
+   ],
+   "correct": "B",
+   "explanation": "The cell membrane is partially permeable — it controls what enters and leaves. The cell wall (plants only) gives support and shape but does not control entry.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "A plant cell is placed in a very concentrated salt solution. What happens?",
+   "options": [
+    "It swells and bursts",
+    "Nothing happens",
+    "Water leaves and the cell shrinks",
+    "It makes more chloroplasts"
+   ],
+   "correct": "C",
+   "explanation": "The salt solution is hypertonic, so water leaves the cell by osmosis and the cell shrinks (plasmolysis). The cell wall stops it bursting or collapsing completely.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Which organelle releases energy from food?",
+   "options": [
+    "Ribosome",
+    "Golgi apparatus",
+    "Mitochondrion",
+    "Vacuole"
+   ],
+   "correct": "C",
+   "explanation": "Mitochondria carry out respiration, releasing energy from food. Ribosomes make proteins; the Golgi packages and transports.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Osmosis is best defined as:",
+   "options": [
+    "Movement of any substance from high to low concentration",
+    "Movement of water through a partially permeable membrane, from a dilute solution to a concentrated solution",
+    "Movement of substances using energy",
+    "Movement of water from a concentrated solution to a dilute solution"
+   ],
+   "correct": "B",
+   "explanation": "Osmosis is water only, through a partially permeable membrane, dilute to concentrated. A is diffusion; C is active transport; D is backwards.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Which of these is found in an animal cell but not in a typical plant cell?",
+   "options": [
+    "Nucleus",
+    "Cell membrane",
+    "Centriole",
+    "Mitochondrion"
+   ],
+   "correct": "C",
+   "explanation": "In the textbook, centrioles (and lysosomes) are animal-cell structures. Nucleus, membrane and mitochondria are in both.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "The jelly-like substance where most of the cell's chemical reactions happen is the:",
+   "options": [
+    "Cytoplasm",
+    "Cell sap",
+    "Nucleus",
+    "Chloroplast"
+   ],
+   "correct": "A",
+   "explanation": "Most chemical reactions happen in the cytoplasm. Cell sap is the liquid inside a plant vacuole.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Red blood cells placed in pure water will:",
+   "options": [
+    "Shrink",
+    "Stay the same",
+    "Swell and burst",
+    "Become plant cells"
+   ],
+   "correct": "C",
+   "explanation": "Pure water is hypotonic, water enters by osmosis, and with no cell wall the red blood cell swells and bursts (haemolysis).",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Which order of levels of organisation is correct, smallest to largest?",
+   "options": [
+    "Organ → tissue → cell → system",
+    "Cell → tissue → organ → system",
+    "Tissue → cell → organ → organism",
+    "Cell → organ → tissue → system"
+   ],
+   "correct": "B",
+   "explanation": "Cell → tissue → organ → system → organism. Similar cells form a tissue; tissues form an organ; organs form a system.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Active transport is different from diffusion because active transport:",
+   "options": [
+    "Needs a membrane",
+    "Moves substances from low to high concentration, using energy",
+    "Only moves water",
+    "Happens only in plants"
+   ],
+   "correct": "B",
+   "explanation": "Active transport goes against the concentration gradient (low to high) and needs energy. Diffusion goes high to low with no energy.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "The function of the Golgi apparatus is to:",
+   "options": [
+    "Make proteins",
+    "Package and transport substances",
+    "Store DNA",
+    "Produce energy"
+   ],
+   "correct": "B",
+   "explanation": "The Golgi apparatus packages and transports substances. Ribosomes make proteins; the nucleus stores DNA; mitochondria produce energy.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "A cell with the same water concentration inside and outside is in a ___ solution.",
+   "options": [
+    "Hypotonic",
+    "Hypertonic",
+    "Isotonic",
+    "Concentrated"
+   ],
+   "correct": "C",
+   "explanation": "Isotonic means equal concentration, so no net movement of water. Hypotonic is more dilute outside; hypertonic is more concentrated outside.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "text": "Which structure is present in ALL cells, including bacteria?",
+   "options": [
+    "Nucleus",
+    "Cell membrane",
+    "Chloroplast",
+    "Mitochondrion"
+   ],
+   "correct": "B",
+   "explanation": "Every cell has a cell membrane (also cytoplasm, DNA and ribosomes). Bacteria have no nucleus, chloroplasts or mitochondria.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "short",
+   "text": "Name two structures found in plant cells but not in animal cells, and give the function of each.",
+   "modelAnswer": "Cell wall — support and shape. Chloroplast — photosynthesis. Large permanent vacuole — stores cell sap and keeps the cell firm (turgid). Any two.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "short",
+   "text": "Explain why a wilted plant becomes firm again after it is watered.",
+   "modelAnswer": "Water enters the plant cells by osmosis. The vacuole fills, pushes the cytoplasm against the cell wall, and the cells become turgid (firm), so the plant stands up again.",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "short",
+   "text": "A student looks at onion cells and cheek cells under a microscope. Give two differences she would see.",
+   "modelAnswer": "Onion cells have a cell wall and a regular rectangular shape; cheek cells have no cell wall and an irregular shape. Onion cells have a large permanent vacuole; cheek cells do not. (Onion bulb cells have no chloroplasts.)",
+   "section": "MCQ Practice"
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who first observed cells in cork and named them 'cells'?",
+   "options": [
+    "Matthias Schleiden",
+    "Robert Hooke",
+    "Theodor Schwann",
+    "Rudolf Virchow"
+   ],
+   "correct": "B",
+   "explanation": "Robert Hooke observed box-like structures in cork and called them cells. Schleiden and Schwann later developed cell theory; Virchow added that cells come from cells."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Matthias Schleiden concluded that",
+   "options": [
+    "all animals are made of cells",
+    "all plants are made of cells",
+    "cells come only from non-living matter",
+    "bacteria have nuclei"
+   ],
+   "correct": "B",
+   "explanation": "Schleiden (botanist, 1838) stated plants are made of cells; Schwann stated the same for animals."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Rudolf Virchow's contribution to cell theory was that",
+   "options": [
+    "cells are empty boxes",
+    "all cells arise from pre-existing cells",
+    "plants have chloroplasts",
+    "viruses are cells"
+   ],
+   "correct": "B",
+   "explanation": "Virchow proposed that new cells arise from existing cells."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which organelle synthesizes proteins?",
+   "options": [
+    "Lysosome",
+    "Ribosome",
+    "Vacuole",
+    "Centriole"
+   ],
+   "correct": "B",
+   "explanation": "Ribosomes synthesize proteins. Lysosomes digest, vacuoles store, and centrioles help in cell division in animal cells."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Rough endoplasmic reticulum is 'rough' because it has",
+   "options": [
+    "DNA on it",
+    "ribosomes attached to it",
+    "chlorophyll",
+    "a cell wall"
+   ],
+   "correct": "B",
+   "explanation": "Rough ER is dotted with ribosomes where proteins are made and transported."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Smooth endoplasmic reticulum is important mainly for",
+   "options": [
+    "making lipids and detoxifying substances",
+    "photosynthesis",
+    "storing DNA",
+    "producing cell walls"
+   ],
+   "correct": "A",
+   "explanation": "Smooth ER makes lipids and helps detoxify. Photosynthesis is in chloroplasts and DNA is in the nucleus."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Lysosomes contain",
+   "options": [
+    "photosynthetic pigments",
+    "digestive enzymes",
+    "stored starch only",
+    "ribosomes"
+   ],
+   "correct": "B",
+   "explanation": "Lysosomes are packages of digestive enzymes that digest bacteria and worn-out organelles."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The nucleolus is the site where",
+   "options": [
+    "new ribosomes are made",
+    "food is digested",
+    "light is absorbed",
+    "waste is excreted"
+   ],
+   "correct": "A",
+   "explanation": "The nucleolus inside the nucleus makes ribosome parts."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Prokaryotic cells differ from eukaryotic cells because prokaryotes",
+   "options": [
+    "have a true nucleus",
+    "lack a true nucleus and membrane-bound organelles",
+    "are always multicellular",
+    "have chloroplasts"
+   ],
+   "correct": "B",
+   "explanation": "Prokaryotes have no true nucleus or membrane-bound organelles and are usually much smaller."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which structure is made mainly of cellulose in plant cells?",
+   "options": [
+    "Cell membrane",
+    "Cell wall",
+    "Cytoplasm",
+    "Nucleus"
+   ],
+   "correct": "B",
+   "explanation": "Plant cell walls are made of cellulose and give support and shape."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Facilitated diffusion differs from simple diffusion because it",
+   "options": [
+    "needs ATP",
+    "uses carrier/channel proteins but still moves down the concentration gradient",
+    "moves substances against the gradient",
+    "only moves water"
+   ],
+   "correct": "B",
+   "explanation": "Facilitated diffusion uses proteins but remains passive, moving down the gradient without ATP."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A white blood cell engulfing a bacterium is an example of",
+   "options": [
+    "osmosis",
+    "phagocytosis (endocytosis)",
+    "exocytosis",
+    "plasmolysis"
+   ],
+   "correct": "B",
+   "explanation": "Engulfing solid particles is phagocytosis, a form of endocytosis. Exocytosis releases substances out of the cell."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Exocytosis is the process by which a cell",
+   "options": [
+    "takes in liquid droplets",
+    "releases substances in vesicles to the outside",
+    "divides its nucleus",
+    "makes proteins"
+   ],
+   "correct": "B",
+   "explanation": "In exocytosis, vesicles fuse with the membrane and release contents outside the cell."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A root hair cell is specialized for absorption because it has",
+   "options": [
+    "a large surface area",
+    "many chloroplasts",
+    "a thick waxy wall only",
+    "no membrane"
+   ],
+   "correct": "A",
+   "explanation": "The long hair increases surface area for absorbing water and mineral salts."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Mature mammalian red blood cells have no nucleus, which allows",
+   "options": [
+    "more space for haemoglobin",
+    "photosynthesis",
+    "cell division in blood",
+    "production of antibodies"
+   ],
+   "correct": "A",
+   "explanation": "Losing the nucleus leaves more room for haemoglobin to carry oxygen; such cells cannot divide."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Suppose a hypothetical cell of 15% solute concentration is put in a beaker containing 90% water and 10% solute. In which way will the water move?",
+   "options": [
+    "From the cell to the beaker",
+    "From the beaker to the cell",
+    "Both into and out of the cell",
+    "Both into and out of the beaker"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Source key says A; correct is B because the beaker solution (10% solute) is hypotonic to the cell (15% solute), so net water movement by osmosis is into the cell.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is correct about transport of substances across the cell membrane?",
+   "options": [
+    "Simple diffusion - large particles transported through channel proteins",
+    "Facilitated diffusion - particles move from high water potential to lower one",
+    "Passive transport - particles require energy in the form of ATP to derive the transport",
+    "Active transport - particles move from low to higher concentration using carrier proteins"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Active transport moves substances against the gradient using carrier proteins and ATP; passive transport needs no ATP.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student prepared a slide of stained human cheek cells to study using a compound light microscope. Which one of the following activities should she first do?",
+   "options": [
+    "Adjust the iris diaphragm until the maximum brightness is coming.",
+    "Set up the microscope with the lowest power objective in place.",
+    "Using coarse focusing knob to rotate the nosepiece for a higher magnification lens.",
+    "Looking through the eyepiece lens to move the objectives down."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Always start focusing with the lowest-power objective to find the specimen safely.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is true about plant cells? They have",
+   "options": [
+    "Vacuole which controls all activities of the cell.",
+    "Lysosomes which contain hydrolytic enzymes.",
+    "chloroplast which is filled with sap, liquids and minerals.",
+    "cell wall which gives support and strengthen to the cell."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). The cellulose cell wall supports and strengthens plant cells; the nucleus controls activities and the vacuole holds cell sap.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A plant cell is placed in a solution which has lower solute concentration than its contents. After a few minutes the cell will become",
+   "options": [
+    "turgid.",
+    "flaccid.",
+    "plasmolysed.",
+    "burst."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Water enters by osmosis from the hypotonic solution; the wall prevents bursting and the cell becomes turgid.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following statements is correct about the description of the cell theory?",
+   "options": [
+    "Schleiden and Schwann stated that all cells come from pre-existing cells.",
+    "Virchow stated that cell is the unit of structure, physiology and organization of living things.",
+    "Modern cell theory states that cells contain hereditary information that passes from cell to cell.",
+    "Spontaneous generation theory states that all cells have basically different chemical composition."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Modern cell theory includes hereditary information passing cell to cell; pre-existing cells was Virchow's addition.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student measured onion epidermal cells at 100X with field of view 2mm. What is the diameter of individual cells if 8 cells fit into the field of view?",
+   "options": [
+    "250 micrometres",
+    "200 micrometres",
+    "150 micrometres",
+    "300 micrometres"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). 2 mm = 2000 micrometres; 2000/8 = 250 micrometres per cell.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the limit of resolution for a standard optical light microscope compared to an electron microscope?",
+   "options": [
+    "Light microscope: 0.1mm ; Electron microscope: 200nm",
+    "Light microscope: 200nm ; Electron microscope: 0.3nm",
+    "Light microscope: 2000nm ; Electron microscope: 2,000,000nm",
+    "Light microscope: 0.3nm ; Electron microscope: 200nm"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Light microscopes resolve about 200 nm; electron microscopes about 0.3 nm.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 1 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-biology-2018-version-1",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A plant cell is unable to regulate the movement of materials into and out of its interior. As a result, waste enters the cell and vital nutrients leak out. Which of the following structures is failing to function?",
+   "options": [
+    "Cell wall",
+    "Cell membrane",
+    "Endoplasmic reticulum",
+    "Vacuole"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). The selectively permeable cell membrane controls entry and exit; the wall only supports.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 1 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-biology-2018-version-1",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In a model of osmosis, two solutions are separated by a semi-permeable membrane and labeled Side A and Side B. Over time, the fluid level (and weight) of Side B begins to rise. Based on this observation, which of the following statements is true?",
+   "options": [
+    "Solution A is hypotonic to solution B",
+    "Solution A is isotonic to solution B",
+    "Solution A is hypertonic to solution B",
+    "It is impossible to determine"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Water moved into B, so B is hypertonic and A is hypotonic relative to B.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 1 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-biology-2018-version-1",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement is part of modern cell theory?",
+   "options": [
+    "All organisms are composed of one or more cells, the cell is the basic unit of life, and cells arise from pre-existing cells",
+    "Cells arise spontaneously from non-living matter",
+    "Only plants are made of cells",
+    "Viruses are the basic unit of life"
+   ],
+   "correct": "A",
+   "explanation": "Cell theory states organisms are made of cells, the cell is the basic structural/functional unit, and cells come from pre-existing cells."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A cell has DNA in a nucleus, membrane-bound organelles, and is relatively large. It is",
+   "options": [
+    "prokaryotic",
+    "eukaryotic",
+    "a virus",
+    "a red blood cell"
+   ],
+   "correct": "B",
+   "explanation": "A true nucleus and membrane-bound organelles define eukaryotic cells."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Increasing temperature generally increases the rate of diffusion because",
+   "options": [
+    "particles move faster",
+    "membranes disappear",
+    "concentration gradient reverses",
+    "ATP is produced"
+   ],
+   "correct": "A",
+   "explanation": "Higher temperature gives particles more kinetic energy, so they move and spread faster."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which factor does NOT increase diffusion rate?",
+   "options": [
+    "Steeper concentration gradient",
+    "Larger surface area",
+    "Shorter diffusion distance",
+    "Thicker membrane with longer distance"
+   ],
+   "correct": "D",
+   "explanation": "A thicker membrane/longer distance slows diffusion; steeper gradient, larger area and shorter distance speed it up."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A palisade mesophyll cell has many chloroplasts because its function is",
+   "options": [
+    "absorption of water",
+    "photosynthesis",
+    "carrying oxygen",
+    "transmitting impulses"
+   ],
+   "correct": "B",
+   "explanation": "Palisade cells near the leaf surface carry out most photosynthesis, so they are packed with chloroplasts."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A sperm cell has many mitochondria in its middle piece mainly to",
+   "options": [
+    "digest food",
+    "provide energy for swimming",
+    "store DNA",
+    "make the cell wall"
+   ],
+   "correct": "B",
+   "explanation": "Mitochondria release energy needed for the tail to swim towards the egg."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If a microscope image is 400x and the actual cell is 0.05 mm, the image size is",
+   "options": [
+    "2 mm",
+    "20 mm",
+    "0.2 mm",
+    "200 mm"
+   ],
+   "correct": "B",
+   "explanation": "Image size = magnification x actual size = 400 x 0.05 mm = 20 mm."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which sequence correctly traces a secreted protein?",
+   "options": [
+    "Ribosome on rough ER, transport vesicle, Golgi apparatus, secretory vesicle, exocytosis",
+    "Lysosome, nucleus, chloroplast, vacuole",
+    "Smooth ER, centriole, cell wall, osmosis",
+    "Nucleolus, lysosome, ribosome, phagocytosis"
+   ],
+   "correct": "A",
+   "explanation": "Proteins made on rough ER are carried in vesicles to the Golgi for packaging, then secreted by exocytosis."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Small cells exchange substances more efficiently than large cells mainly because they have",
+   "options": [
+    "smaller surface area to volume ratio",
+    "larger surface area to volume ratio",
+    "no membrane",
+    "more nuclei"
+   ],
+   "correct": "B",
+   "explanation": "Small cells have a larger surface-area-to-volume ratio, so exchange across the membrane meets the needs of the cytoplasm."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A nerve cell (neurone) is long and branched mainly to",
+   "options": [
+    "absorb water",
+    "transmit impulses over distance and connect with many cells",
+    "photosynthesize",
+    "store fat"
+   ],
+   "correct": "B",
+   "explanation": "The long axon and branches allow rapid impulse transmission and many connections."
+  }
+ ],
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 3 review (book pp. 44-73), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Extra sets only: this file contains only MCQ Practice and Entrance-style questions; the Unit 3 Review set is already on the website and is not repeated."
 }

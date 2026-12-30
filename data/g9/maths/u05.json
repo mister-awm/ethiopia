@@ -1,0 +1,471 @@
+{
+ "title": "Introduction to Trigonometry",
+ "subject": "Maths",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 5",
+ "unitTitle": "Introduction to Trigonometry",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Maths Student Textbook 2023, Unit 5 review (book pp. 204-206), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "1. Which one of the following is not correct about a right-angled triangle?",
+   "options": [
+    "The angle opposite to the hypotenuse is a right angle",
+    "If the base, height and hypotenuse of a right-angled triangle has lengths b, p and h units, respectively, then b^2 + p^2 = h^2.",
+    "For an isosceles right-angled triangle, two sides of a triangle are equal in length.",
+    "If θ is one of the angles of a right-angled triangle, then cos θ can be greater than 1."
+   ],
+   "correct": "D",
+   "explanation": "cos θ = adjacent/hypotenuse, and the hypotenuse is the longest side, so cos θ can never be greater than 1. A, B (Pythagoras theorem) and C are all correct."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. In triangle ABC, right-angled at B, AB = 24 cm, BC = 7 cm. Determine (a) sin A, cos A (b) sin C, cos C",
+   "modelAnswer": "First find the hypotenuse AC by Pythagoras: AC^2 = AB^2 + BC^2 = 24^2 + 7^2 = 576 + 49 = 625, so AC = 25 cm.\n(a) For angle A, opposite side = BC = 7, adjacent side = AB = 24. sin A = opposite/hypotenuse = 7/25. cos A = adjacent/hypotenuse = 24/25.\n(b) For angle C, opposite side = AB = 24, adjacent side = BC = 7. sin C = 24/25. cos C = 7/25.\nNote sin A = cos C and sin C = cos A, because A and C are complementary angles."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. State whether the following are true or false. Justify your answer. (a) The value of tan A is always less than 1. (b) sin θ = 4/3, for some acute angle θ. (c) If sin θ = 1/3, then cos θ = 2sqrt(2)/3. (d) When 0° ≤ θ ≤ 90° is an angle of a right-angled triangle, both sin θ and cos θ are between 0 and 1.",
+   "modelAnswer": "(a) False. tan 45° = 1 and tan 60° = sqrt(3) which is greater than 1, so tan A is not always less than 1.\n(b) False. sin θ = opposite/hypotenuse and the hypotenuse is the longest side, so sin θ is never greater than 1; 4/3 is greater than 1.\n(c) True. By Pythagoras, if opposite = 1 and hypotenuse = 3, adjacent = sqrt(3^2 - 1^2) = sqrt(8) = 2sqrt(2), so cos θ = adjacent/hypotenuse = 2sqrt(2)/3.\n(d) True. sin θ and cos θ are ratios of a leg to the hypotenuse, so each lies between 0 and 1 for 0° ≤ θ ≤ 90°."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "4. Given 0° < θ < 90°. If tan θ = 1, then which one of the following is not true?",
+   "options": [
+    "cos θ = sqrt(2)/2",
+    "cos θ = sin θ",
+    "θ = 45°",
+    "tan θ = sin θ"
+   ],
+   "correct": "D",
+   "explanation": "tan θ = 1 gives θ = 45°, so C is true. At 45°, sin θ = cos θ = sqrt(2)/2, so A and B are true. But tan θ = 1 while sin θ = sqrt(2)/2, so D is not true."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "5. If sin θ = 2/3 for an acute angle θ, then which one of the following is correct?",
+   "options": [
+    "cos θ = sqrt(5)/2",
+    "tan θ = 2/sqrt(5)",
+    "cos(90° - θ) = 3/2",
+    "sin θ > cos θ"
+   ],
+   "correct": "B",
+   "explanation": "Opposite = 2, hypotenuse = 3, so adjacent = sqrt(9 - 4) = sqrt(5). Then tan θ = opposite/adjacent = 2/sqrt(5), so B is correct. A is wrong because cos θ = sqrt(5)/3, not sqrt(5)/2. C is wrong because cos(90° - θ) = sin θ = 2/3. D is wrong because cos θ = sqrt(5)/3 ≈ 0.75 which is greater than sin θ = 2/3 ≈ 0.67."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. Find the value of each of the following using trigonometric table. (a) sin 18° (b) cos 57° (c) tan 71°",
+   "modelAnswer": "Reading from the trigonometric table (values to 4 decimal places):\n(a) sin 18° ≈ 0.3090\n(b) cos 57° ≈ 0.5446\n(c) tan 71° ≈ 2.9042"
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. Find the measure of an acute angle A, correct to the nearest degree if tan A = 12.10.",
+   "modelAnswer": "Search the tan column of the table for 12.10. tan 85° ≈ 11.43 and tan 86° ≈ 14.30, and 12.10 is closest to the value at 85° (more precisely A ≈ 85.3°). So A = 85° to the nearest degree."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. The angle formed by the top of the building at a distance of 50 m from its foot on horizontal plane is found to be 60 degree. Find the height of the building. (See figure 5.12)",
+   "modelAnswer": "Let h be the height of the building. The angle of elevation is 60° at a horizontal distance of 50 m, so tan 60° = opposite/adjacent = h/50. Therefore h = 50 × tan 60° = 50 × sqrt(3) ≈ 50 × 1.732 = 86.6 m. The height of the building is about 86.6 m."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. A building with its height of 60 m above sea level is located at Bahir Dar city near to Lake Tana. The angle between the line segment from the sailing boat to the top of the building and surface of the water is 25° as shown in figure 5.13. (a) How far is the boat from the base of the building to the nearest meter? (b) What is the distance between the man at the top of the building and the boat? (Use fig 5.13)",
+   "modelAnswer": "(a) Let x be the distance from the boat to the base of the building. tan 25° = opposite/adjacent = 60/x, so x = 60/tan 25° ≈ 60/0.4663 ≈ 128.7 m, i.e. about 129 m.\n(b) Let d be the distance from the man at the top to the boat (the hypotenuse). sin 25° = opposite/hypotenuse = 60/d, so d = 60/sin 25° ≈ 60/0.4226 ≈ 142 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "10. Two women A and B lie on the leveled ground at opposite sides of 150 m tall tower. If A observes the top of the tower at an angle of 60° and B observes the same point at an angle of 30°, then how far the two women can be away from each other?",
+   "options": [
+    "100sqrt(3) m",
+    "600sqrt(3) m",
+    "200sqrt(3) m",
+    "450sqrt(3) m"
+   ],
+   "correct": "C",
+   "explanation": "Distance of A from the foot: tan 60° = 150/x, so x = 150/sqrt(3) = 50sqrt(3) m. Distance of B from the foot: tan 30° = 150/y, so y = 150sqrt(3) m. They are on opposite sides, so distance between them = 50sqrt(3) + 150sqrt(3) = 200sqrt(3) m. A, B and D do not come from adding the two distances."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. In figure 5.14, if the height of the man is 1.74 m, θ = 63° and he is located at 100 m away from the building, find the height of the building.",
+   "modelAnswer": "The line of sight from the man's eye rises at θ = 63° over a horizontal distance of 100 m. The height of the building above eye level is h2 = 100 × tan 63° ≈ 100 × 1.9626 ≈ 196.3 m. Total height H = h2 + height of the man = 196.3 + 1.74 ≈ 198 m."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In a right-angled triangle, the hypotenuse is 13 cm and one leg is 5 cm. The other leg is:",
+   "options": [
+    "8 cm",
+    "12 cm",
+    "18 cm",
+    "sqrt(194) cm"
+   ],
+   "correct": "B",
+   "explanation": "By Pythagoras: other leg = sqrt(13^2 - 5^2) = sqrt(169 - 25) = sqrt(144) = 12 cm. A wrongly subtracts 13 - 5; C wrongly adds; D wrongly adds the squares."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "For an acute angle θ in a right-angled triangle, sin θ is equal to:",
+   "options": [
+    "adjacent/hypotenuse",
+    "opposite/adjacent",
+    "opposite/hypotenuse",
+    "hypotenuse/opposite"
+   ],
+   "correct": "C",
+   "explanation": "sin θ = opposite/hypotenuse. A is cos θ, B is tan θ, and D is the reciprocal of sin θ."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The value of cos 60° is:",
+   "options": [
+    "sqrt(3)/2",
+    "1/2",
+    "1/sqrt(2)",
+    "sqrt(3)"
+   ],
+   "correct": "B",
+   "explanation": "cos 60° = 1/2. A is sin 60° (and cos 30°), C is sin 45° = cos 45°, D is tan 60°."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "tan 45° + sin 30° is equal to:",
+   "options": [
+    "1/2",
+    "1",
+    "3/2",
+    "2"
+   ],
+   "correct": "C",
+   "explanation": "tan 45° = 1 and sin 30° = 1/2, so the sum is 1 + 1/2 = 3/2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In triangle PQR, right-angled at Q, PQ = 6 cm and QR = 8 cm. The value of sin P is:",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "4/3"
+   ],
+   "correct": "B",
+   "explanation": "Hypotenuse PR = sqrt(36 + 64) = 10 cm. For angle P the opposite side is QR = 8, so sin P = 8/10 = 4/5. A is cos P, C is tan P inverted wrongly as 6/8, D is greater than 1 so it cannot be a sine."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If θ is an acute angle and sin θ = cos θ, then θ is:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct": "B",
+   "explanation": "sin and cos are equal only at 45° (both equal 1/sqrt(2)). At 30° and 60° they are 1/2 and sqrt(3)/2 in opposite order; at 90° sin = 1 and cos = 0."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A ladder 10 m long leans against a wall making an angle of 60° with the ground. The height reached by the ladder on the wall is:",
+   "options": [
+    "5 m",
+    "5sqrt(3) m",
+    "10sqrt(3) m",
+    "20 m"
+   ],
+   "correct": "B",
+   "explanation": "sin 60° = height/10, so height = 10 × sqrt(3)/2 = 5sqrt(3) m ≈ 8.66 m. A uses cos 60° instead of sin 60°; C and D are longer than the ladder itself."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following is undefined?",
+   "options": [
+    "tan 0°",
+    "sin 90°",
+    "cos 90°",
+    "tan 90°"
+   ],
+   "correct": "D",
+   "explanation": "tan 90° = sin 90°/cos 90° = 1/0, which is undefined. tan 0° = 0, sin 90° = 1 and cos 90° = 0 are all defined."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If tan θ = 3/4 for an acute angle θ, then sin θ is:",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "5/3"
+   ],
+   "correct": "A",
+   "explanation": "Opposite = 3, adjacent = 4, so hypotenuse = 5. sin θ = opposite/hypotenuse = 3/5. B is cos θ, C repeats tan θ, D is greater than 1."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The angle of elevation of the top of a tower from a point 30 m from its foot is 30°. The height of the tower is:",
+   "options": [
+    "10sqrt(3) m",
+    "30sqrt(3) m",
+    "15 m",
+    "60 m"
+   ],
+   "correct": "A",
+   "explanation": "tan 30° = height/30, so height = 30 × 1/sqrt(3) = 10sqrt(3) m ≈ 17.3 m. B uses tan 60° by mistake; C and D do not satisfy the tangent ratio."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "sin 30° × cos 60° + cos 30° × sin 60° is equal to:",
+   "options": [
+    "1/2",
+    "sqrt(3)/2",
+    "1",
+    "3/2"
+   ],
+   "correct": "C",
+   "explanation": "sin 30° × cos 60° = (1/2)(1/2) = 1/4. cos 30° × sin 60° = (sqrt(3)/2)(sqrt(3)/2) = 3/4. Sum = 1/4 + 3/4 = 1."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In a right-angled triangle the two acute angles are A and C. Which statement is always true?",
+   "options": [
+    "sin A = sin C",
+    "sin A = cos C",
+    "tan A = tan C",
+    "cos A = cos C"
+   ],
+   "correct": "B",
+   "explanation": "A + C = 90°, so the side opposite A is adjacent to C; hence sin A = cos C. The others hold only when A = C = 45°."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A kite string 100 m long makes an angle of 30° with the ground. The height of the kite above the ground is:",
+   "options": [
+    "25 m",
+    "50 m",
+    "50sqrt(3) m",
+    "100 m"
+   ],
+   "correct": "B",
+   "explanation": "sin 30° = height/100, so height = 100 × 1/2 = 50 m. C uses cos 30° (that gives the horizontal distance)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If cos θ = 5/13 for an acute angle θ, then tan θ is:",
+   "options": [
+    "5/12",
+    "12/5",
+    "12/13",
+    "13/12"
+   ],
+   "correct": "B",
+   "explanation": "Adjacent = 5, hypotenuse = 13, so opposite = sqrt(169 - 25) = 12. tan θ = opposite/adjacent = 12/5. A is its reciprocal, C is sin θ."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "From the top of a cliff 40 m high, the angle of depression of a boat is 45°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "20 m",
+    "40 m",
+    "40sqrt(2) m",
+    "80 m"
+   ],
+   "correct": "B",
+   "explanation": "Angle of depression 45° equals the angle of elevation from the boat, so tan 45° = 40/distance, giving distance = 40 m. C is the straight-line distance from the top of the cliff to the boat, not from the foot."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In a right triangle where angle A is 30° and side opposite it is 11 cm, what is the hypotenuse?",
+   "options": [
+    "22 cm",
+    "22√3 cm",
+    "11√3 cm",
+    "33 cm"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). sin 30° = 11/hypotenuse = 1/2, so hypotenuse = 22 cm.",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. common entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/264ab9c1/Grade-12-Mathematics_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Maths Unit 5 Introduction to Trigonometry"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A sector of a circle of diameter 8 cm is formed by a central angle of 45°. What is the area of the sector?",
+   "options": [
+    "(2π+8) cm²",
+    "2π cm²",
+    "π cm²",
+    "8π cm²"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). r=4; area=(45/360)π(16)=2π cm².",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. natural stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2016-natural",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Maths Unit 5 Introduction to Trigonometry"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If sin θ = 12/13 and θ is acute, the value of (tan θ + cos θ) is:",
+   "options": [
+    "181/65",
+    "12/5",
+    "25/13",
+    "60/13"
+   ],
+   "correct": "A",
+   "explanation": "Opposite = 12, hypotenuse = 13, so adjacent = sqrt(169 - 144) = 5. tan θ = 12/5 and cos θ = 5/13. Sum = 12/5 + 5/13 = (156 + 25)/65 = 181/65. B is tan θ alone; C and D come from adding fractions wrongly."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The value of (sin 60° cos 30° + cos 60° sin 30°) / tan 45° is:",
+   "options": [
+    "1/2",
+    "1",
+    "sqrt(3)/2",
+    "2"
+   ],
+   "correct": "B",
+   "explanation": "sin 60° cos 30° = (sqrt(3)/2)(sqrt(3)/2) = 3/4; cos 60° sin 30° = (1/2)(1/2) = 1/4; sum = 1. Dividing by tan 45° = 1 gives 1."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A man observes the top of a building at an angle of elevation of 30°. He walks 40 m towards the building and the angle becomes 60°. The height of the building is:",
+   "options": [
+    "20sqrt(3) m",
+    "40 m",
+    "20 m",
+    "40sqrt(3) m"
+   ],
+   "correct": "A",
+   "explanation": "Let h be the height and x the second distance. tan 60° = h/x gives x = h/sqrt(3). tan 30° = h/(x + 40) gives x + 40 = h sqrt(3). Subtract: 40 = h sqrt(3) - h/sqrt(3) = 2h/sqrt(3), so h = 20sqrt(3) m ≈ 34.6 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If tan θ = 1/sqrt(3) and θ is acute, then (sin θ + cos θ) is:",
+   "options": [
+    "(1 + sqrt(3))/2",
+    "(sqrt(3) + 1)/sqrt(3)",
+    "sqrt(3)/2",
+    "1"
+   ],
+   "correct": "A",
+   "explanation": "tan θ = 1/sqrt(3) gives θ = 30°. sin 30° + cos 30° = 1/2 + sqrt(3)/2 = (1 + sqrt(3))/2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "In triangle ABC, right-angled at B, AB = 9 cm and AC = 15 cm. The value of tan A + tan C is:",
+   "options": [
+    "25/12",
+    "12/5",
+    "5/4",
+    "3/2"
+   ],
+   "correct": "A",
+   "explanation": "BC = sqrt(225 - 81) = 12 cm. tan A = BC/AB = 12/9 = 4/3. tan C = AB/BC = 9/12 = 3/4. Sum = 4/3 + 3/4 = (16 + 9)/12 = 25/12."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A pole of height 12 m casts a shadow of length 12sqrt(3) m on level ground. The angle of elevation of the sun is:",
+   "options": [
+    "60°",
+    "45°",
+    "30°",
+    "75°"
+   ],
+   "correct": "C",
+   "explanation": "tan(angle) = height/shadow = 12/(12sqrt(3)) = 1/sqrt(3), so the angle is 30°. A would need the shadow to be shorter than the pole."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If 0° < θ < 90° and cos θ = sin 30°, then θ equals:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct": "C",
+   "explanation": "sin 30° = 1/2, and cos 60° = 1/2, so θ = 60°. Equivalently θ = 90° - 30° by the complementary-angle rule."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two towers of heights 20 m and 14 m stand on level ground 8 m apart. The distance between their tops is:",
+   "options": [
+    "8 m",
+    "10 m",
+    "12 m",
+    "14 m"
+   ],
+   "correct": "B",
+   "explanation": "Difference in height = 20 - 14 = 6 m. The line joining the tops is the hypotenuse of a right triangle with legs 8 m and 6 m: sqrt(64 + 36) = 10 m."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The value of sin^2 30° + cos^2 30° + tan^2 45° is:",
+   "options": [
+    "1",
+    "3/2",
+    "2",
+    "5/2"
+   ],
+   "correct": "C",
+   "explanation": "sin^2 30° + cos^2 30° = 1/4 + 3/4 = 1 (true for any angle). tan^2 45° = 1. Total = 2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "From a point on level ground, the angle of elevation of the top of a tower is 45°. From a point 20 m nearer the tower, it is 60°. The height of the tower is:",
+   "options": [
+    "10(3 + sqrt(3)) m",
+    "20sqrt(3) m",
+    "10(3 - sqrt(3)) m",
+    "30 m"
+   ],
+   "correct": "A",
+   "explanation": "Let h be the height. First distance = h/tan 45° = h. Second distance = h/tan 60° = h/sqrt(3). Difference: h - h/sqrt(3) = 20, so h(1 - 1/sqrt(3)) = 20, h = 20 sqrt(3)/(sqrt(3) - 1) = 10(3 + sqrt(3)) m ≈ 47.3 m."
+  }
+ ],
+ "id": 16
+}

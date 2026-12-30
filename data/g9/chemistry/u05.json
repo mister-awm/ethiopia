@@ -1,0 +1,939 @@
+{
+ "title": "Chemical Bonding",
+ "subject": "Chemistry",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 5",
+ "unitTitle": "Chemical Bonding",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Chemistry Student Textbook 2023, Grade 9 Unit 5 review (book pp. 173-175), answered by pika. Conversions: true/false (6-17) and fill-in-the-blank (18-30) converted to MCQ. Book slips flagged in questions 1, 5 and 27. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "1. Which of the following does not contain ionic bond?",
+   "options": [
+    "Sulfur dioxide",
+    "Sodium oxide",
+    "Silicon dioxide",
+    "Silver oxide"
+   ],
+   "correct": "A",
+   "explanation": "Book slip: both sulfur dioxide (A) and silicon dioxide (C) are covalent and contain no ionic bond, so the question has two correct options; A is given as the expected answer. Sodium oxide and silver oxide are ionic metal oxides."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "2. Which substances has ions in its bonding model?",
+   "options": [
+    "Copper",
+    "Carbon dioxide",
+    "Copper oxide",
+    "Carbon"
+   ],
+   "correct": "C",
+   "explanation": "Copper oxide is an ionic compound of Cu2+ and O2- ions. Copper and carbon are elements with metallic/covalent bonding and carbon dioxide is molecular."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "3. Which of the following is ionic compound",
+   "options": [
+    "HCl",
+    "NaCl",
+    "CO2",
+    "HBr"
+   ],
+   "correct": "B",
+   "explanation": "Sodium chloride is formed by electron transfer from a metal to a nonmetal, giving Na+ and Cl- ions. The others are covalent molecules."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "4. Which of the following molecules doesn't follow octet rule?",
+   "options": [
+    "CH4",
+    "CCl4",
+    "BCl3",
+    "CO2"
+   ],
+   "correct": "C",
+   "explanation": "In BCl3 boron has only six electrons around it, an incomplete octet. Carbon has eight in CH4, CCl4 and CO2."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "5. Which of the following compounds does not contain lone pair electrons?",
+   "options": [
+    "H2O",
+    "NH3",
+    "HF",
+    "CCl4"
+   ],
+   "correct": "D",
+   "explanation": "Book slip: strictly, the chlorine atoms in CCl4 do carry lone pairs; D is the intended answer because the central carbon atom has no lone pair, unlike oxygen in H2O, nitrogen in NH3 and fluorine in HF."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "6. Tell whether the statement is true or false: An Octet rule states that an element should have eight valence electrons in a bond or exactly fill up its valence shell.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True, as stated in the book: atoms tend to gain, lose or share electrons to reach eight valence electrons, like a noble gas."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "7. Tell whether the statement is true or false: Many elements in the third-row and beyond have been observed to form compounds in which the central atom is surrounded by more than eight electrons.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. Examples such as PCl5 (10 electrons around P) and SF6 (12 around S) have expanded octets."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "8. Tell whether the statement is true or false: An ionic compound is denoted by writing its net negative charge in superscript immediately after the chemical structure for the atom/molecule.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. An ionic compound as a whole is electrically neutral and is written as a formula such as NaCl; superscript charges are written on individual ions, and they may be positive or negative."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "9. Tell whether the statement is true or false: Ions can be formed by ionization, which is the process of a neutral atom losing or gaining electrons.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. Losing electrons gives a cation; gaining electrons gives an anion."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "10. Tell whether the statement is true or false: As a general rule, ionic bond is formed between non-metallic elements.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. Ionic bonds generally form between a metallic element (loses electrons) and a non-metallic element (gains electrons)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "11. Tell whether the statement is true or false: An ionic bond forms when the electronegativity difference between the two bonding atoms is less than 2.0.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. In the book's rule, an electronegativity difference of 2.0 or more gives an ionic bond; smaller differences give polar or nonpolar covalent bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "12. Tell whether the statement is true or false: The properties of covalent compounds relate to how strongly the positive and negative ions attract each other, in a covalent bond.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. That statement describes ionic compounds. Covalent compounds contain molecules held by weak intermolecular forces, which explains their low melting and boiling points."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "13. Tell whether the statement is true or false: Most of the ionic compounds are crystalline solids.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. Ions pack into a regular crystal lattice at room temperature."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "14. Tell whether the statement is true or false: Considerable heat energy is required to separate the strong electrostatic attraction force between the positive and negative ions in ionic compounds.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. The strong attraction between oppositely charged ions is why ionic compounds have high melting and boiling points."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "15. Tell whether the statement is true or false: The number of bonds that an atom can form can often be predicted from the number of electrons needed to reach an octet.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. For example carbon needs four electrons, so it forms four covalent bonds; oxygen needs two, so it forms two."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "16. Tell whether the statement is true or false: A non-polar covalent bond forms when the electronegativity difference between the atoms is in the range of 0.5-2.0.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. A difference of 0.5-2.0 gives a polar covalent bond. Nonpolar covalent bonds have a very small difference, below about 0.5."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "17. Tell whether the statement is true or false: Once the covalent bond is formed, it is possible to distinguish the origin of the electrons.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. Shared electrons belong to both atoms; their origin cannot be distinguished."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "18. Fill in the blank spaces: There are two ways in which atoms can satisfy the octet rule. One way is by _______________ their valence electrons with other atoms. The second way is by _______________ valence electrons from one atom to another.",
+   "options": [
+    "sharing; transferring",
+    "transferring; sharing",
+    "losing; sharing",
+    "gaining; losing"
+   ],
+   "correct": "A",
+   "explanation": "Sharing gives covalent bonding; transferring electrons from one atom to another gives ionic bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "19. Fill in the blank: Losing, gaining or sharing of the valence electrons is always accompanied by_____________.",
+   "options": [
+    "formation of a chemical bond, with an energy change",
+    "a change in the number of protons",
+    "formation of new elements",
+    "no energy change"
+   ],
+   "correct": "A",
+   "explanation": "Bond formation involves energy change and produces molecules or compounds with new properties. Protons do not change in chemical bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "20. Fill in the blank: Atoms of ____________ tend to lose all of their valence electrons, which leave them with an octet from the next lowest principal energy level.",
+   "options": [
+    "nonmetals",
+    "metals",
+    "noble gases",
+    "halogens"
+   ],
+   "correct": "B",
+   "explanation": "Metals lose their valence electrons to form cations with a noble-gas configuration."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "21. Fill in the blank: Any atom or molecule with a net charge, either positive or negative, is known as ______________.",
+   "options": [
+    "an ion",
+    "an isotope",
+    "a molecule",
+    "an atom"
+   ],
+   "correct": "A",
+   "explanation": "A charged atom or group of atoms is an ion: cation if positive, anion if negative."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "22. Fill in the blank: A bond formed by two oppositely charged ions due to electrostatic force is known as ______________. ",
+   "options": [
+    "covalent bond",
+    "ionic bond",
+    "metallic bond",
+    "hydrogen bond"
+   ],
+   "correct": "B",
+   "explanation": "Electrostatic attraction between cations and anions is the ionic bond."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "23. Fill in the blank: In the ______________ for an atom, the chemical symbol of the element is written, and the valence electrons are represented as dots surrounding it.",
+   "options": [
+    "Lewis symbol (dot formula)",
+    "structural formula",
+    "empirical formula",
+    "molecular formula"
+   ],
+   "correct": "A",
+   "explanation": "The Lewis symbol/dot formula shows valence electrons as dots around the element symbol."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "24. Fill in the blank: Polar solvents dissolve polar compounds and non-polar solvents dissolve non-polar compounds. This is commonly referred to as ____________.",
+   "options": [
+    "like dissolves like",
+    "octet rule",
+    "ionization",
+    "electronegativity"
+   ],
+   "correct": "A",
+   "explanation": "'Like dissolves like' summarises that similar polarity favours dissolving."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "25. Fill in the blank: Bonds sharing more than one pair of electrons are called _______________.",
+   "options": [
+    "single bonds",
+    "multiple bonds",
+    "ionic bonds",
+    "metallic bonds"
+   ],
+   "correct": "B",
+   "explanation": "Double and triple bonds, sharing two or three pairs, are multiple bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "26. Fill in the blank: ______________ occur between identical atoms or between different atoms whose difference in electronegativity is insufficient to allow the transfer of electrons to form ions.",
+   "options": [
+    "Ionic bonds",
+    "Covalent bonds",
+    "Metallic bonds",
+    "Coordinate bonds only"
+   ],
+   "correct": "B",
+   "explanation": "When electron transfer does not occur, atoms share electrons in covalent bonds."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "27. Fill in the blank: Only atoms of the same element, which have the same electronegativity, can be joined by a ______________ bond.",
+   "options": [
+    "polar covalent",
+    "nonpolar covalent",
+    "ionic",
+    "coordinate"
+   ],
+   "correct": "B",
+   "explanation": "Book slip: identical atoms certainly form nonpolar covalent bonds (for example H-H and Cl-Cl), but different atoms with very similar electronegativity can also form essentially nonpolar bonds, so 'only' is too strong."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "28. Fill in the blank: A property that helps us distinguish a non-polar covalent bond from a polar covalent bond is __________________.",
+   "options": [
+    "electronegativity difference",
+    "atomic mass",
+    "density",
+    "melting point"
+   ],
+   "correct": "A",
+   "explanation": "A large electronegativity difference makes the bond polar; a tiny difference makes it nonpolar."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "29. Fill in the blank: When molecules share electrons equally in a covalent bond, there is no net electrical charge across the molecule. Such type of covalent molecule is known as _____________ molecule.",
+   "options": [
+    "polar",
+    "nonpolar",
+    "ionic",
+    "polyatomic"
+   ],
+   "correct": "B",
+   "explanation": "Equal sharing gives no partial charges, so the molecule is nonpolar."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "30. Fill in the blank: A ________________ is a covalent bond where the electron pair is provided by only one of the bonded atoms but shared by both atoms after bond formation.",
+   "options": [
+    "coordinate covalent bond",
+    "ionic bond",
+    "metallic bond",
+    "double bond"
+   ],
+   "correct": "A",
+   "explanation": "A coordinate (dative) covalent bond uses a lone pair donated by one atom."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "31. How many types of chemical bonds are there? What are they?",
+   "modelAnswer": "Three main types in this unit: ionic bond, covalent bond (including polar, nonpolar and coordinate covalent) and metallic bond."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "32. Name one solvent in which most of the ionic compounds dissolve.",
+   "modelAnswer": "Water, a polar solvent."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "33. In which state do ionic compounds conduct electricity?",
+   "modelAnswer": "When molten (liquid) or dissolved in water, because then the ions are free to move. They do not conduct as solids."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "34. Why do the nonpolar covalent compounds not conduct electricity?",
+   "modelAnswer": "They consist of neutral molecules with no ions and no free electrons to carry charge."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "35. What type of chemical bonds are found in each of the following compounds? a. Potassium chloride b. Carbon dioxide c. Hydrogen chloride d. Water e. Magnesium oxide f. Calcium fluoride g. Methane h. Sodium chloride i. Ammonia j. Phosphorus pentachloride k. Sulphur hexachloride",
+   "modelAnswer": "Ionic: a. potassium chloride, e. magnesium oxide, f. calcium fluoride, h. sodium chloride. Covalent: b. carbon dioxide (polar C=O bonds), c. hydrogen chloride (polar), d. water (polar), g. methane (nonpolar C-H bonds), i. ammonia (polar), j. phosphorus pentachloride (covalent, expanded octet), k. sulphur hexachloride (covalent, expanded octet)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "36. In what type of solvents do the a) polar compounds and b) nonpolar compounds dissolve?",
+   "modelAnswer": "a) Polar compounds dissolve in polar solvents such as water. b) Nonpolar compounds dissolve in nonpolar solvents such as petrol or benzene. Like dissolves like."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "37. Why are molecules more stable than atoms?",
+   "modelAnswer": "In a molecule the atoms have completed their octets (or duplet for hydrogen) by sharing electrons and are at lower energy than the separate reactive atoms."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "38. What are the criteria due to which a covalent bond becomes polar or nonpolar?",
+   "modelAnswer": "The electronegativity difference between the bonded atoms: about 0.5-2.0 gives a polar covalent bond; below about 0.5 the sharing is nearly equal and the bond is nonpolar (book's ranges)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "39. Why are the partial positive and negative charge developed within a polar covalent molecule?",
+   "modelAnswer": "The more electronegative atom attracts the shared electron pair more strongly, gaining a partial negative charge, while the other atom is left with a partial positive charge."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "40. What is a coordinate covalent bond?",
+   "modelAnswer": "A covalent bond in which both shared electrons are provided by one atom (from its lone pair) but are shared by both atoms after formation; also called a dative bond."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "41. Define a) polar covalent compound and b) nonpolar covalent compound.",
+   "modelAnswer": "a) A compound whose molecules have an uneven distribution of charge (partial positive and negative ends) because electrons are shared unequally. b) A compound whose molecules share electrons equally, with no net partial charges."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "42. Give some examples in which coordinate covalent bond formation takes place.",
+   "modelAnswer": "Formation of the ammonium ion NH4+ from NH3 + H+, the hydronium ion H3O+ from H2O + H+, and compounds such as Al2Cl6."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "43. Draw the Lewis dot formulae for the bond formations in the following compounds. a. NaCl b. CaF2 c. H2 d. O2 e. N2 f. H2O g. NH3 h. CH4",
+   "modelAnswer": "a. Na loses its one valence electron to Cl: Na+ [Cl with 8 dots]-. b. Ca loses 2 electrons, one to each F: Ca2+ and two [F with 8 dots]-. c. H:H single bond, each H has 2 electrons. d. O=O double bond, each O has 2 lone pairs. e. N triple bond N, each N has 1 lone pair. f. H-O-H, oxygen has 2 lone pairs. g. N bonded to 3 H atoms, nitrogen has 1 lone pair. h. C bonded to 4 H atoms, no lone pairs on carbon."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "44. What are the factors responsible for the formation of covalent bond and ionic bond?",
+   "modelAnswer": "The tendency of atoms to attain a stable octet/noble-gas configuration, the electronegativity difference between the atoms (large difference favours electron transfer and ionic bonding; small difference favours sharing and covalent bonding), and the energy released on bond formation."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "45. Why do the noble gases not take part in a chemical reaction?",
+   "modelAnswer": "They already have complete outer shells (octet, or duplet for helium), so they are stable and have no tendency to gain, lose or share electrons."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "46. What type of bond formation takes place between a) a metal and a nonmetal and b) two nonmetals?",
+   "modelAnswer": "a) Ionic bond formation (electron transfer). b) Covalent bond formation (electron sharing)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "47. Why do most of the ionic compounds exist in solid state while the covalent compounds are mostly in gaseous or liquid state?",
+   "modelAnswer": "Strong electrostatic attractions hold ions in a solid lattice, whereas covalent molecules are held to each other only by weak intermolecular forces, so they separate easily into liquids or gases."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "48. Why is the density of ionic compounds high and that of covalent compounds low?",
+   "modelAnswer": "Ions pack closely and tightly in a crystal lattice, giving high density. Covalent molecules are held loosely with larger spaces between them, giving low density."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "49. Why are the melting points and boiling points of the ionic compounds high and those of covalent compounds low?",
+   "modelAnswer": "Much heat energy is needed to overcome strong ionic attractions, but only a little is needed to overcome weak forces between covalent molecules."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "50. Why do pure covalent compound not conduct electricity?",
+   "modelAnswer": "They contain neutral molecules with no free ions or free electrons to carry electric charge."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "51. Why are ionic compounds soluble in water?",
+   "modelAnswer": "Water is polar: its partial charges attract and separate the ions (hydration), overcoming the lattice attraction for many ionic compounds."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "52. Why do polar covalent compounds dissolve in water?",
+   "modelAnswer": "Like dissolves like: polar water molecules attract the partial charges of polar solute molecules and pull them apart into solution."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "53. What types of bonds exist in the following ions? a) ammonium ion b) hydronium ion?",
+   "modelAnswer": "a) NH4+: three ordinary covalent N-H bonds and one coordinate covalent bond from nitrogen's lone pair to H+. b) H3O+: two ordinary covalent O-H bonds and one coordinate covalent bond from oxygen's lone pair to H+."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which compound is formed by electron transfer?",
+   "options": [
+    "CO2",
+    "MgCl2",
+    "CH4",
+    "NH3"
+   ],
+   "correct": "B",
+   "explanation": "Magnesium (metal) transfers electrons to chlorine (nonmetal), forming Mg2+ and Cl- ions."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The formula of the compound formed between Ca2+ and O2- is",
+   "options": [
+    "Ca2O2",
+    "CaO",
+    "CaO2",
+    "Ca2O"
+   ],
+   "correct": "B",
+   "explanation": "Charges balance 1:1, so CaO."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "How many lone pairs are on oxygen in H2O?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "C",
+   "explanation": "Oxygen has 6 valence electrons; 2 are used in bonds, leaving 2 lone pairs."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A triple bond shares how many electrons?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct": "D",
+   "explanation": "Three shared pairs = 6 electrons, as in N2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which substance conducts electricity when molten but not as a solid?",
+   "options": [
+    "NaCl",
+    "Sugar",
+    "Copper",
+    "Diamond"
+   ],
+   "correct": "A",
+   "explanation": "Ionic compounds conduct only when ions can move: molten or in solution."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Metallic bonding is attraction between",
+   "options": [
+    "positive metal cores and delocalised electrons",
+    "cations and anions",
+    "shared electron pairs",
+    "molecules"
+   ],
+   "correct": "A",
+   "explanation": "Metal atoms sit in a sea of delocalised valence electrons attracted to the positive cores."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which molecule is nonpolar overall?",
+   "options": [
+    "HCl",
+    "H2O",
+    "CO2",
+    "NH3"
+   ],
+   "correct": "C",
+   "explanation": "CO2 is linear and symmetrical, so the two polar C=O bonds cancel. The others have net polarity."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The charge on the ion formed by aluminium (2,8,3) is",
+   "options": [
+    "Al+",
+    "Al2+",
+    "Al3+",
+    "Al3-"
+   ],
+   "correct": "C",
+   "explanation": "Aluminium loses its 3 valence electrons to reach an octet."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Electronegativity difference of 2.5 between two atoms suggests a bond that is",
+   "options": [
+    "nonpolar covalent",
+    "polar covalent",
+    "ionic",
+    "metallic"
+   ],
+   "correct": "C",
+   "explanation": "A difference of 2.0 or more (book's rule) gives ionic bonding."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which has an expanded octet?",
+   "options": [
+    "CH4",
+    "NH3",
+    "SF6",
+    "H2O"
+   ],
+   "correct": "C",
+   "explanation": "Sulfur in SF6 is surrounded by 12 electrons."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Lewis symbol of chlorine (2,8,7) shows how many dots?",
+   "options": [
+    "1",
+    "2",
+    "7",
+    "17"
+   ],
+   "correct": "C",
+   "explanation": "Dots represent valence electrons: 7."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Ionic compounds are brittle because",
+   "options": [
+    "ions are soft",
+    "like charges repel when layers shift",
+    "electrons are delocalised",
+    "molecules slide easily"
+   ],
+   "correct": "B",
+   "explanation": "Shifting a layer brings ions of the same charge together, and repulsion splits the crystal."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair will form a covalent compound?",
+   "options": [
+    "Na and Cl",
+    "Ca and O",
+    "C and H",
+    "K and Br"
+   ],
+   "correct": "C",
+   "explanation": "Two nonmetals share electrons; the other pairs are metal + nonmetal (ionic)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In NH4+, the bond formed by nitrogen's lone pair is",
+   "options": [
+    "ionic",
+    "coordinate covalent",
+    "metallic",
+    "hydrogen bond"
+   ],
+   "correct": "B",
+   "explanation": "Nitrogen donates both electrons to H+, a coordinate (dative) bond."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which property is typical of covalent compounds?",
+   "options": [
+    "High melting point",
+    "Conduct when molten",
+    "Low boiling point",
+    "Crystalline ionic lattice"
+   ],
+   "correct": "C",
+   "explanation": "Weak intermolecular forces give low melting and boiling points."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the bond formed between two or more atoms by sharing of electrons?",
+   "options": [
+    "Valence bond",
+    "Covalent bond",
+    "Metallic bond",
+    "Ionic bond"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Sharing electron pairs is covalent bonding; ionic bonding is electron transfer and metallic bonding is a sea of delocalised electrons.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What property of an ionic compound can be investigated by heating it in a crucible?",
+   "options": [
+    "Crystallization point",
+    "Malleability",
+    "Solubility",
+    "Melting point"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Heating in a crucible tests melting behaviour; solubility needs a solvent and malleability needs hammering.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which reaction scheme below illustrates the formation of a cation?",
+   "options": [
+    "Mg2+ + 2e- -> Mg",
+    "S + 2e- -> S2-",
+    "2Cl- -> Cl2 + 2e-",
+    "Na -> Na+ + e-"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). A cation forms when a neutral atom loses electrons, as Na -> Na+ + e-. Gaining electrons forms an anion.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student carried out an experiment to determine the melting points of NaCl and CuCl2. He/she added 0.2 g of NaCl and CuCl2 into two different test tubes and heated both tubes simultaneously using a Bunsen burner. Which of the following statements is CORRECT regarding the melting point of NaCl and CuCl2?",
+   "options": [
+    "The melting point of NaCl is higher than that of CuCl2.",
+    "The melting point of NaCl is lower than that of CuCl2.",
+    "Both NaCl and CuCl2 will not melt.",
+    "Both NaCl and CuCl2 will melt at the same time."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). NaCl melts at about 801 degrees C, well above CuCl2 (about 498 degrees C, with decomposition), so NaCl has the higher melting point.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Elements A (2,8,1) and B (2,8,7) combine. The compound and bond type are",
+   "options": [
+    "AB, ionic",
+    "AB, covalent",
+    "A2B, ionic",
+    "AB2, covalent"
+   ],
+   "correct": "A",
+   "explanation": "A loses 1 electron and B gains 1, forming A+ B- with an ionic bond (like NaCl)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which species has 10 electrons and a complete octet in its outer shell?",
+   "options": [
+    "Na atom",
+    "Mg2+",
+    "Cl atom",
+    "O atom"
+   ],
+   "correct": "B",
+   "explanation": "Mg2+ has configuration 2,8 (10 electrons). Na has 11, Cl 17 and O 8 electrons."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The number of covalent bonds in a molecule of ammonia, NH3, is",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": "C",
+   "explanation": "Nitrogen forms three N-H single bonds and keeps one lone pair."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which compound contains both ionic and covalent bonds?",
+   "options": [
+    "NaCl",
+    "NH4Cl",
+    "CH4",
+    "CO2"
+   ],
+   "correct": "B",
+   "explanation": "NH4Cl has covalent (and coordinate) bonds inside NH4+ and ionic attraction between NH4+ and Cl-."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Arrange by melting point, lowest first: NaCl, CH4, MgO",
+   "options": [
+    "CH4 < NaCl < MgO",
+    "NaCl < CH4 < MgO",
+    "MgO < NaCl < CH4",
+    "CH4 < MgO < NaCl"
+   ],
+   "correct": "A",
+   "explanation": "Methane is molecular (very low); MgO has doubly charged ions attracting more strongly than NaCl, so it melts highest."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An atom X needs two electrons to complete its octet. With hydrogen it forms",
+   "options": [
+    "XH",
+    "XH2",
+    "XH3",
+    "XH4"
+   ],
+   "correct": "B",
+   "explanation": "Like oxygen, X forms two covalent bonds: XH2 (for example H2O, H2S)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about metallic bonding is correct?",
+   "options": [
+    "It occurs between nonmetals",
+    "It explains electrical conductivity of metals",
+    "It involves transfer to form anions",
+    "It is weaker than all covalent bonds"
+   ],
+   "correct": "B",
+   "explanation": "Delocalised electrons move freely, carrying charge and heat."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The formula of aluminium oxide is",
+   "options": [
+    "AlO",
+    "Al2O3",
+    "Al3O2",
+    "AlO2"
+   ],
+   "correct": "B",
+   "explanation": "Al3+ and O2- balance as 2 Al3+ (+6) with 3 O2- (-6): Al2O3."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which molecule has a double bond?",
+   "options": [
+    "H2",
+    "Cl2",
+    "O2",
+    "N2"
+   ],
+   "correct": "C",
+   "explanation": "O2 shares two pairs (double bond); H2 and Cl2 are single, N2 is triple."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A solid melts at 801 degrees C, dissolves in water and conducts electricity in solution. It is most likely",
+   "options": [
+    "a covalent compound",
+    "an ionic compound",
+    "a metal",
+    "a noble gas"
+   ],
+   "correct": "B",
+   "explanation": "High melting point plus conduction in solution is the classic ionic-compound pattern (this is NaCl)."
+  }
+ ],
+ "id": 15
+}

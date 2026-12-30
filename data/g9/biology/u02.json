@@ -1,0 +1,583 @@
+{
+ "title": "Characteristics and Classification of Organisms",
+ "subject": "Biology",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 2",
+ "unitTitle": "Characteristics and Classification of Organisms",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 2 review (book pp. 42-43), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Conversions: Part One true/false questions are kept as short-answer questions with the correct true/false answer and reason in the model answer.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 1. Archaea have very different cell walls from bacteria.",
+   "modelAnswer": "True. Archaea have cell walls very different from bacterial cell walls (bacterial walls contain peptidoglycan; archaeal walls do not)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 2. Classification is the process of grouping things based on their similarities.",
+   "modelAnswer": "True. Classification sorts organisms into groups based on their similarities (and differences)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 3. Ethiopia is a primary centre for Eragrostis tef and Guizotia abyssinica.",
+   "modelAnswer": "True. Ethiopia is a primary centre of origin/diversity for tef (Eragrostis tef) and noug (Guizotia abyssinica)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 4. Gymnosperm are seed plant that does not make flowers or fruits",
+   "modelAnswer": "True. Gymnosperms are seed plants with naked seeds; they do not make flowers or fruits."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 5. Linnaeus' developed a four Kingdom system of classification.",
+   "modelAnswer": "False. Linnaeus developed a two-kingdom system (Plantae and Animalia). The five-kingdom system was proposed later by Whittaker."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 6. Some autotrophic bacteria make their own food the way plants do and they are chemosynthetic.",
+   "modelAnswer": "False. Bacteria that make food the way plants do, using sunlight, are photosynthetic. Chemosynthetic bacteria make food using energy from chemical reactions, not sunlight."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 7. The Greek philosopher Aristotle (384-322 BC) developed the first widely accepted biological classification systems.",
+   "modelAnswer": "True. Aristotle developed the first widely accepted biological classification system."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 8. Fungi can reproduce either by vegetative, asexual reproduction through spores formation and sexually.",
+   "modelAnswer": "True. Fungi reproduce vegetatively (for example fragmentation), asexually by spore formation, and sexually."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 9. Many animals have two types of specialized cells not seen in other multicellular organisms.",
+   "modelAnswer": "True. Animals have nerve cells and muscle cells, two specialized cell types not seen in other multicellular organisms."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part One: Say true if the statement is correct or false if the statement is wrong. 10. Unicellular algae are the basis of aquatic food chains and produce much of the oxygen in Earth's atmosphere.",
+   "modelAnswer": "True. Unicellular algae (phytoplankton) form the basis of aquatic food chains and produce much of Earth's atmospheric oxygen through photosynthesis."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "A process by which an organism produces offspring is called........................",
+   "options": [
+    "reproduction",
+    "homeostasis",
+    "development",
+    "inheritance"
+   ],
+   "correct": "A",
+   "explanation": "Producing offspring is reproduction (A). Homeostasis is keeping internal conditions constant, development is growth/change of an organism, and inheritance is transmission of DNA to offspring."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Bacteria that serve as decomposers are",
+   "options": [
+    "photoautotrophs",
+    "chemoautotrophs",
+    "photoheterotrophs",
+    "chemoheterotrophs"
+   ],
+   "correct": "D",
+   "explanation": "Decomposer bacteria obtain energy and carbon from dead organic matter, so they are chemoheterotrophs (D). Autotrophs make their own food and do not decompose dead matter for food."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "All fungi..........................................",
+   "options": [
+    "are multicelled",
+    "are heterotrophs",
+    "form flagellated spores",
+    "all of the above"
+   ],
+   "correct": "B",
+   "explanation": "All fungi are heterotrophs (B). A is wrong because yeasts are single-celled, and C is wrong because most fungi do not form flagellated spores, so D cannot be correct."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Most fungi obtain nutrients from ................................................",
+   "options": [
+    "nonliving organic matter",
+    "living animals",
+    "living plants",
+    "photosynthesis"
+   ],
+   "correct": "A",
+   "explanation": "Most fungi are decomposers feeding on nonliving organic matter (A). They never photosynthesize (D), and only some attack living plants or animals."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Fungal infections are most common in ......................................................",
+   "options": [
+    "plants",
+    "mammals",
+    "insects",
+    "birds"
+   ],
+   "correct": "A",
+   "explanation": "Book slip: the expected school answer is A (plants), because most fungal diseases affect plants and fungi are major plant pathogens. The printed option order is A plants, B mammals, C insects, D birds; answer A in the exam. Mammals, insects and birds get fewer fungal infections by comparison."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": ".............................................. is the transmission of DNA to offspring.",
+   "options": [
+    "reproduction",
+    "homeostasis",
+    "development",
+    "inheritance"
+   ],
+   "correct": "D",
+   "explanation": "Transmission of DNA to offspring is inheritance (D). Reproduction is producing offspring, homeostasis is internal balance, and development is growth and change."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Bacteria, Archaea, and Eukarya are three .............................................",
+   "options": [
+    "families",
+    "kingdoms",
+    "classes",
+    "domains"
+   ],
+   "correct": "D",
+   "explanation": "Bacteria, Archaea and Eukarya are the three domains (D), the highest taxonomic level. Families, kingdoms and classes are lower ranks. Book slip: options A and B are misspelled in the book as 'famalies' and 'kigdom'; the meaning is families and kingdoms."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Organisms require............... and ................to maintain themselves, grow, and reproduce.",
+   "options": [
+    "DNA; energy",
+    "nutrients; energy",
+    "food; sunlight",
+    "DNA; cells"
+   ],
+   "correct": "B",
+   "explanation": "Organisms require nutrients and energy (B) to maintain themselves, grow and reproduce. Sunlight (C) is not required by heterotrophs, and DNA/cells alone do not supply materials and energy."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How do viruses affect human health?",
+   "modelAnswer": "Viruses cause many human diseases, such as influenza, measles, polio, hepatitis and HIV/AIDS. They invade body cells, use them to make more viruses and destroy the cells, causing illness, disability and sometimes death. They spread between people and can cause epidemics."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the major groups of vertebrates?",
+   "modelAnswer": "The major groups of vertebrates are: fish, amphibians, reptiles, birds and mammals."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What ecological roles do bacteria play?",
+   "modelAnswer": "Bacteria are decomposers that break down dead organisms and recycle nutrients; some fix nitrogen from the air into forms plants can use; photosynthetic bacteria produce oxygen and food in aquatic ecosystems; others help digestion in animals and are used in food production. Some bacteria also cause disease."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What ecological roles do fungi play?",
+   "modelAnswer": "Fungi are decomposers that break down dead organic matter and recycle nutrients into the soil; mycorrhizal fungi help plant roots absorb water and minerals; some fungi are food for other organisms; yeasts are used in baking and brewing. Some fungi cause diseases of plants and animals."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the ecological and economic importance of insects",
+   "modelAnswer": "Ecological: insects pollinate flowering plants, are food for birds and other animals, decompose dead matter, and help control pests as predators/parasites. Economic: bees produce honey and wax, silkworms produce silk, pollinators increase crop yields; on the harmful side, some insects are crop pests and vectors of diseases such as malaria (mosquito) and sleeping sickness (tsetse fly)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What structural and functional features do bacteria and archaea share?",
+   "modelAnswer": "Both are prokaryotes: single-celled, no true nucleus and no membrane-bound organelles, DNA is circular and lies in the cytoplasm, they have ribosomes and cell walls, and they reproduce asexually mainly by binary fission. They differ in cell-wall chemistry and membrane lipids, and archaea often live in extreme environments."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "How are plants important?",
+   "modelAnswer": "Plants produce food by photosynthesis for almost all other organisms, release oxygen, absorb carbon dioxide, provide shelter/habitat, prevent soil erosion, and supply humans with food, medicine, timber, fibres and fuel."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which list contains only characteristics of living things?",
+   "options": [
+    "Movement, respiration, sensitivity, growth",
+    "Melting, boiling, freezing",
+    "Rust, decay of rocks, erosion",
+    "Magnetism, gravity, friction"
+   ],
+   "correct": "A",
+   "explanation": "Movement, respiration, sensitivity and growth are characteristics of living things. The other lists are physical processes, not life characteristics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The science of naming, identifying and classifying organisms is",
+   "options": [
+    "ecology",
+    "taxonomy",
+    "genetics",
+    "physiology"
+   ],
+   "correct": "B",
+   "explanation": "Taxonomy names, identifies and classifies organisms. Ecology studies interactions with the environment; genetics studies inheritance."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who is known as the father of taxonomy?",
+   "options": [
+    "Aristotle",
+    "Carolus Linnaeus",
+    "Whittaker",
+    "Darwin"
+   ],
+   "correct": "B",
+   "explanation": "Linnaeus introduced the taxonomic hierarchy and binomial naming, so he is the father of taxonomy. Aristotle made an early system; Whittaker proposed five kingdoms."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The correct order of taxonomic hierarchy from largest to smallest is",
+   "options": [
+    "species, genus, family, order",
+    "domain, kingdom, phylum, class, order, family, genus, species",
+    "kingdom, species, genus, family",
+    "class, phylum, kingdom, domain"
+   ],
+   "correct": "B",
+   "explanation": "The hierarchy runs domain down to species. The other orders reverse or scramble the ranks."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "In the scientific name Homo sapiens, Homo is the",
+   "options": [
+    "species",
+    "genus",
+    "family",
+    "order"
+   ],
+   "correct": "B",
+   "explanation": "The first part of a binomial name is the genus (capitalized); the second is the specific epithet. Family and order are higher ranks."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A dichotomous key helps to",
+   "options": [
+    "cook food",
+    "identify unfamiliar organisms by choices of two possibilities",
+    "measure temperature",
+    "grow bacteria"
+   ],
+   "correct": "B",
+   "explanation": "Dichotomous means two branches; at each stage the user chooses between two possibilities to identify an organism."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Whittaker's five kingdoms are",
+   "options": [
+    "Monera, Protista, Fungi, Plantae, Animalia",
+    "Bacteria, Archaea, Eukarya, Fungi, Plantae",
+    "Animals, plants, viruses, bacteria, algae",
+    "Monera, Fungi, Plantae, Animalia, Viruses"
+   ],
+   "correct": "A",
+   "explanation": "The five kingdoms are Monera, Protista, Fungi, Plantae and Animalia. Viruses are not placed in a kingdom, and Bacteria/Archaea/Eukarya are domains."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Members of Kingdom Monera",
+   "options": [
+    "have a true nucleus",
+    "are prokaryotic, without a true nucleus",
+    "are all multicellular",
+    "all photosynthesize"
+   ],
+   "correct": "B",
+   "explanation": "Monera are prokaryotes without a true nucleus or membrane-bound organelles. They are single-celled and have various modes of nutrition."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which group contains mostly single-celled eukaryotes such as amoeba and unicellular algae?",
+   "options": [
+    "Fungi",
+    "Protista",
+    "Plantae",
+    "Animalia"
+   ],
+   "correct": "B",
+   "explanation": "Protista contains mostly single-celled eukaryotes. Fungi, plants and animals are mainly multicellular."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Fungal cell walls contain",
+   "options": [
+    "cellulose",
+    "chitin",
+    "peptidoglycan",
+    "lignin only"
+   ],
+   "correct": "B",
+   "explanation": "Fungi have cell walls with chitin. Cellulose is in plant walls and peptidoglycan in bacterial walls."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bryophytes such as mosses are characterized by",
+   "options": [
+    "vascular tissue and seeds",
+    "no vascular tissue and no seeds",
+    "flowers and fruits",
+    "naked seeds"
+   ],
+   "correct": "B",
+   "explanation": "Bryophytes have no vascular tissue and are seedless. Gymnosperms have naked seeds; angiosperms have flowers/fruits."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Angiosperms differ from gymnosperms because angiosperms",
+   "options": [
+    "have no seeds",
+    "produce seeds inside a floral ovary that becomes fruit",
+    "have no vascular tissue",
+    "reproduce only asexually"
+   ],
+   "correct": "B",
+   "explanation": "Angiosperm seeds form in an ovary that becomes fruit. Gymnosperm seeds are naked, and both groups have vascular tissue."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Animals without a backbone are called",
+   "options": [
+    "vertebrates",
+    "invertebrates",
+    "mammals",
+    "amphibians"
+   ],
+   "correct": "B",
+   "explanation": "Invertebrates lack a backbone (sponges, worms, molluscs, arthropods). Vertebrates have a backbone."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Ethiopia has high biodiversity mainly because of its",
+   "options": [
+    "small size",
+    "geographical location, topographical diversity and varied climate",
+    "lack of mountains",
+    "uniform desert climate"
+   ],
+   "correct": "B",
+   "explanation": "The book attributes Ethiopia's biodiversity and endemism to location, topography and diverse climate."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which Ethiopian taxonomist is named in the book?",
+   "options": [
+    "Dr. Mesfin Taddese",
+    "Isaac Newton",
+    "Louis Pasteur",
+    "Gregor Mendel"
+   ],
+   "correct": "A",
+   "explanation": "Dr. Mesfin Taddese is one of the renowned Ethiopian taxonomists named in the book, with Sebsebe Demissew, Ensermu Kelbessa, Abebe Getahun and Silesh Nemomissa."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The names of which two taxa are used in binomial nomenclature?",
+   "options": [
+    "The two lowest units of classification",
+    "The two middle units of classification",
+    "The highest and the lowest unit of classification",
+    "The two highest units of classification"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Binomial names use genus and species, the two lowest taxa.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Walia ibex is an endemic animal species in Ethiopia which is found in",
+   "options": [
+    "Nechsar National Park.",
+    "Omo National Park.",
+    "Bale Mountain National Park.",
+    "Simien Mountain National Park."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Walia ibex is endemic to the Simien Mountains.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two organisms belong to the same genus but different species. They must also belong to the same",
+   "options": [
+    "species",
+    "family, order, class, phylum, kingdom and domain",
+    "only the same domain",
+    "no higher taxon"
+   ],
+   "correct": "B",
+   "explanation": "Sharing a genus means sharing all higher ranks above genus, but not the species itself."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An organism is eukaryotic, multicellular, heterotrophic, absorbs food after external digestion, and has chitin cell walls. Its kingdom is",
+   "options": [
+    "Plantae",
+    "Animalia",
+    "Fungi",
+    "Monera"
+   ],
+   "correct": "C",
+   "explanation": "External digestion, absorption and chitin walls identify Fungi. Animals ingest food; plants are autotrophs; Monera are prokaryotes."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about viruses is correct in classification?",
+   "options": [
+    "Viruses belong to Kingdom Monera",
+    "Viruses are not placed in the five kingdoms because they lack cell structure and cannot reproduce alone",
+    "Viruses are protists",
+    "Viruses are fungi"
+   ],
+   "correct": "B",
+   "explanation": "Viruses are acellular and reproduce only inside host cells, so they are not in the five-kingdom system."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A plant has vascular tissue and naked seeds but no flowers. It is a",
+   "options": [
+    "bryophyte",
+    "gymnosperm",
+    "angiosperm",
+    "fern"
+   ],
+   "correct": "B",
+   "explanation": "Vascular tissue with naked seeds and no flowers defines gymnosperms. Bryophytes lack vascular tissue; angiosperms flower."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Chemosynthetic bacteria obtain energy from",
+   "options": [
+    "sunlight",
+    "oxidation of inorganic chemicals",
+    "eating insects",
+    "photosynthesis"
+   ],
+   "correct": "B",
+   "explanation": "Chemosynthesis uses energy from chemical reactions, unlike photosynthesis which uses sunlight."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The scientific name of an organism must be written with",
+   "options": [
+    "genus small letter, species capital",
+    "genus capitalized, specific name small, italicized in print or underlined by hand",
+    "both words capitalized",
+    "common name first"
+   ],
+   "correct": "B",
+   "explanation": "Genus starts with a capital, the specific epithet with a small letter, and the name is italicized or underlined."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pair is correctly matched?",
+   "options": [
+    "Arthropoda - insects, arachnids, crustaceans",
+    "Mollusca - sponges",
+    "Annelida - flat worms",
+    "Vertebrates - insects"
+   ],
+   "correct": "A",
+   "explanation": "Arthropods include insects, arachnids, crustaceans and myriapods. Sponges and flat worms are separate invertebrate groups; insects are invertebrates."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Modern classification uses, in addition to morphology and anatomy,",
+   "options": [
+    "only colour",
+    "DNA (molecular) evidence",
+    "only habitat",
+    "only size"
+   ],
+   "correct": "B",
+   "explanation": "The book notes classification traditionally used morphology/anatomy but recently also DNA."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An endemic species is one that",
+   "options": [
+    "lives everywhere",
+    "is found only in a particular area",
+    "is extinct",
+    "lives only in water"
+   ],
+   "correct": "B",
+   "explanation": "Endemic species occur only in a restricted area; Ethiopia has high endemism. Extinct means no longer living."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which is the main relevance of classification?",
+   "options": [
+    "It makes names longer",
+    "It gives a framework to study relationships between living and extinct organisms and helps agriculture, forestry and medicine",
+    "It stops evolution",
+    "It replaces experiments"
+   ],
+   "correct": "B",
+   "explanation": "Classification shows relationships and is useful in agriculture, forestry and medicine; it does not stop evolution or replace experiments."
+  }
+ ],
+ "id": 11
+}

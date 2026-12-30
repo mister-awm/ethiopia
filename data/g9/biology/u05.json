@@ -1,0 +1,557 @@
+{
+ "title": "Human Health, Nutrition and Disease",
+ "subject": "Biology",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 5",
+ "unitTitle": "Human Health, Nutrition and Disease",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 5 review (book pp. 138), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Conversions: the two fill-in-the-blank questions are converted to MCQ with plausible options. Book slip: the review page header is misprinted 'Unit 4: Reproduction' although the questions are Unit 5.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following nutrient provide more energy?",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Lipids",
+    "Vitamins"
+   ],
+   "correct": "C",
+   "explanation": "Lipids provide about 37 kJ per gram, more than carbohydrate (16 kJ/g) and protein (17 kJ/g). Vitamins do not supply energy."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not belong to deficiency diseases?",
+   "options": [
+    "Kwashiorkor",
+    "Diabetes",
+    "Marasmus",
+    "Scurvy"
+   ],
+   "correct": "B",
+   "explanation": "Diabetes is a non-infectious metabolic disease, not a deficiency disease. Kwashiorkor, marasmus and scurvy are deficiency diseases. Book slip: option D is printed 'Scurv' in the book; it means scurvy."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following diet is composed of carbon, hydrogen, oxygen and nitrogen?",
+   "options": [
+    "Carbohydrate",
+    "Lipids",
+    "Protein",
+    "all"
+   ],
+   "correct": "C",
+   "explanation": "Proteins contain carbon, hydrogen, oxygen and nitrogen (from amino acids). Carbohydrates and lipids contain carbon, hydrogen and oxygen only, so 'all' is wrong."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following minerals are used to synthesize the hemoglobin of red blood cells?",
+   "options": [
+    "Iodine",
+    "Calcium",
+    "Iron",
+    "Phosphorus"
+   ],
+   "correct": "C",
+   "explanation": "Iron is needed to make haemoglobin in red blood cells; lack of iron causes anaemia. Iodine is for the thyroid, calcium/phosphorus mainly for bones and teeth."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following group of people needs high amount of balanced diet?",
+   "options": [
+    "Athletes",
+    "Pregnant women",
+    "Children",
+    "All"
+   ],
+   "correct": "D",
+   "explanation": "Athletes, pregnant women and growing children all need a high amount of balanced diet, so the answer is All."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not the result of obesity?",
+   "options": [
+    "heart disease",
+    "high blood pressure",
+    "diabetes",
+    "Marasmus"
+   ],
+   "correct": "D",
+   "explanation": "Marasmus is caused by under-nutrition, not obesity. Heart disease, high blood pressure and diabetes are results of obesity."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Substance abuse is................",
+   "options": [
+    "using legal drugs in the wrong way",
+    "using illegal drugs/ in the wrong way",
+    "using legal or illegal drugs for medical purpose",
+    "a and b"
+   ],
+   "correct": "D",
+   "explanation": "Substance abuse is using legal or illegal drugs in the wrong way or in excess, so a and b together (D) is correct. Proper medical use (C) is not abuse."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What are the chemicals found in tobacco?",
+   "options": [
+    "Carbon monoxide",
+    "Nicotine",
+    "Tar",
+    "All"
+   ],
+   "correct": "D",
+   "explanation": "Tobacco smoke contains carbon monoxide, nicotine and tar, so All is correct."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What type of drug is alcohol?",
+   "options": [
+    "Depressant",
+    "Stimulant",
+    "Activator",
+    "all"
+   ],
+   "correct": "A",
+   "explanation": "Alcohol is a depressant; it slows down brain activity. Nicotine, caffeine and khat (cathinone) are stimulants, not alcohol."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "What is the stimulant or psychoactive component found in cannabis....",
+   "options": [
+    "Tetrahydrocannabinol",
+    "Cathinone",
+    "Nicotine",
+    "Tar"
+   ],
+   "correct": "A",
+   "explanation": "The psychoactive component of cannabis is tetrahydrocannabinol (THC). Cathinone is in khat, nicotine and tar are in tobacco. Book slip: option C is printed 'Nicotein' in the book; it means nicotine."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Fill in the blank space with appropriate words: Tuberculosis is caused by the bacterium called ______.",
+   "options": [
+    "Mycobacterium tuberculosis",
+    "Vibrio cholerae",
+    "Plasmodium",
+    "HIV"
+   ],
+   "correct": "A",
+   "explanation": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis. Vibrio cholerae causes cholera, Plasmodium causes malaria, and HIV is a virus."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Fill in the blank space with appropriate words: Deficiency disease caused by the shortage of vitamin D is ______.",
+   "options": [
+    "Scurvy",
+    "Rickets",
+    "Kwashiorkor",
+    "Anaemia"
+   ],
+   "correct": "B",
+   "explanation": "Vitamin D shortage causes rickets (soft, deformed bones in children). Scurvy is vitamin C shortage, kwashiorkor is protein shortage, and anaemia is iron shortage."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Discuss the feeding habits that may lead to obesity.",
+   "modelAnswer": "Eating more food than the body needs, especially energy-rich fatty and sugary foods; frequent snacking and large portions; eating high-fat, high-sugar breakfasts and fast foods; drinking sugary drinks; eating late and eating while inactive; and taking in more energy than is released through physical activity, so the extra energy is stored as fat."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List the components of a balanced diet and give a good source of food for each.",
+   "modelAnswer": "Carbohydrates - injera, bread, rice, potato, barley, wheat. Proteins - meat, fish, eggs, milk, beans, lentils. Lipids (fats and oils) - butter, vegetable oils, nuts. Vitamins - fruits and vegetables (for example oranges/lemons for vitamin C; milk, butter, fish oil and sunlight for vitamin D). Minerals - milk/cheese for calcium, meat and green vegetables for iron, iodized salt for iodine. Water - drinking water and foods. Fibre/roughage - whole grains, vegetables and fruits."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain the modes of transmission of infectious diseases.",
+   "modelAnswer": "Infectious diseases spread by: direct contact with an infected person (touching, body fluids, sexual contact, for example HIV); airborne droplets from coughing/sneezing (for example tuberculosis, influenza); contaminated food and water (for example cholera, giardia); vectors such as insects (mosquitoes transmit malaria); and contaminated objects/needles. Control breaks these transmission routes, for example boiling water, hygiene, mosquito nets and safe sex."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What are the three substances which are banned from use during sport competition?",
+   "modelAnswer": "Any three banned classes named in the book, for example: stimulants, anabolic steroids (anabolic agents), and peptide hormones/growth factors. The book also lists street drugs, beta-2 agonists, masking agents, blood doping, narcotics and cannabinoids among banned substances/methods."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Nutrition is the process of",
+   "options": [
+    "making clothes",
+    "taking in food and converting it into energy and vital nutrients",
+    "breathing only",
+    "sleeping"
+   ],
+   "correct": "B",
+   "explanation": "Nutrition is taking in food and converting it into energy and nutrients required for life."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which nutrient is mainly used for growth and repair of body cells?",
+   "options": [
+    "Carbohydrate",
+    "Protein",
+    "Vitamin C",
+    "Water"
+   ],
+   "correct": "B",
+   "explanation": "Proteins build cell structure, growth and repair. Carbohydrates mainly provide energy; vitamins/water do not build tissue."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Kwashiorkor is caused by inadequate",
+   "options": [
+    "vitamin C",
+    "protein",
+    "iron",
+    "iodine"
+   ],
+   "correct": "B",
+   "explanation": "Kwashiorkor is protein deficiency, with swelling of legs/abdomen, flaky skin and hair colour change."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Marasmus is caused mainly by inadequate",
+   "options": [
+    "protein only",
+    "carbohydrate/energy food",
+    "vitamin D",
+    "calcium"
+   ],
+   "correct": "B",
+   "explanation": "The book states marasmus is caused by inadequate carbohydrate (energy) content, making the child very thin."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Anaemia results from lack of",
+   "options": [
+    "iron",
+    "vitamin D",
+    "protein",
+    "fibre"
+   ],
+   "correct": "A",
+   "explanation": "Iron lack reduces haemoglobin, causing anaemia with weakness and tiredness."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Scurvy, with bleeding gums and poor wound healing, is caused by lack of",
+   "options": [
+    "vitamin A",
+    "vitamin C",
+    "vitamin D",
+    "iron"
+   ],
+   "correct": "B",
+   "explanation": "Vitamin C deficiency causes scurvy. Vitamin D deficiency causes rickets; iron deficiency causes anaemia."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A balanced diet contains",
+   "options": [
+    "only protein",
+    "all nutrients in correct amount and proportion",
+    "only energy foods",
+    "no water"
+   ],
+   "correct": "B",
+   "explanation": "A balanced diet has all nutrients in the correct amounts and proportions."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Fibre in the diet mainly helps to",
+   "options": [
+    "provide most energy",
+    "prevent constipation and keep the colon healthy",
+    "make haemoglobin",
+    "build bones"
+   ],
+   "correct": "B",
+   "explanation": "Fibre prevents constipation and keeps the colon healthy; it is not a main energy source."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Malnutrition means",
+   "options": [
+    "only eating too little",
+    "insufficient, excessive or imbalanced intake of nutrients",
+    "eating vegetables",
+    "drinking water"
+   ],
+   "correct": "B",
+   "explanation": "Malnutrition includes under-nutrition, over-nutrition/obesity and imbalanced nutrient intake."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Tar in cigarette smoke is linked mainly to",
+   "options": [
+    "chronic bronchitis and lung cancer",
+    "better breathing",
+    "stronger bones",
+    "improved memory"
+   ],
+   "correct": "A",
+   "explanation": "Tar is a black sticky carcinogen causing chronic bronchitis and lung cancer."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Carbon monoxide in tobacco smoke can cause",
+   "options": [
+    "heart disease and stroke",
+    "rickets",
+    "scurvy",
+    "kwashiorkor"
+   ],
+   "correct": "A",
+   "explanation": "Carbon monoxide is a poisonous gas linked to heart disease and stroke."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The stimulant chemical in khat leaves is",
+   "options": [
+    "THC",
+    "cathinone",
+    "nicotine",
+    "tar"
+   ],
+   "correct": "B",
+   "explanation": "Khat (Catha edulis) contains cathinone. THC is in cannabis; nicotine/tar are in tobacco."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "HIV attacks and destroys mainly",
+   "options": [
+    "red blood cells",
+    "T-lymphocyte cells",
+    "bone cells",
+    "skin cells only"
+   ],
+   "correct": "B",
+   "explanation": "HIV replicates in and destroys T-lymphocytes, weakening immunity and leading to AIDS."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Malaria is transmitted by",
+   "options": [
+    "contaminated water",
+    "mosquito vector",
+    "coughing only",
+    "touching skin"
+   ],
+   "correct": "B",
+   "explanation": "Malaria is vector-borne, transmitted by mosquitoes. Cholera spreads through contaminated water/food."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which disease is non-infectious?",
+   "options": [
+    "Tuberculosis",
+    "Cholera",
+    "Diabetes",
+    "Malaria"
+   ],
+   "correct": "C",
+   "explanation": "Diabetes is not caused by a pathogen. TB, cholera and malaria are infectious."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following enzymes is correctly matched to the food stuffs it acts on?",
+   "options": [
+    "Pepsin - protein",
+    "Maltase - lipids",
+    "Amylase - fats",
+    "Trypsin - starch"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Pepsin digests protein in the stomach; amylase acts on starch, maltase on maltose and trypsin on protein.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Your friend fails suddenly due to heart attack and needs artificial breathing. Which activity is strictly prohibited in this situation?",
+   "options": [
+    "Remove any obstacle from the mouth that might block the airway",
+    "Open the airway by removing any obstacles from the mouth",
+    "Make sure the airway is open and the head is tilted back",
+    "Give mouth-to-mouth resuscitation if he is conscious"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Mouth-to-mouth must not be given to a conscious person; clearing and opening the airway are correct first-aid steps. (Source wording: 'fails' for falls.)",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A child has swollen legs and abdomen, flaky skin, changed hair colour and weakness. The most likely deficiency is",
+   "options": [
+    "vitamin C",
+    "protein (kwashiorkor)",
+    "iron",
+    "vitamin D"
+   ],
+   "correct": "B",
+   "explanation": "Swelling, flaky skin and hair changes are kwashiorkor from protein deficiency. Vitamin C lack causes scurvy; vitamin D lack causes rickets."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing of nutrient and energy value is correct according to the book?",
+   "options": [
+    "Carbohydrate 37 kJ/g",
+    "Lipid 37 kJ/g",
+    "Protein 37 kJ/g",
+    "Vitamin 16 kJ/g"
+   ],
+   "correct": "B",
+   "explanation": "Lipids give about 37 kJ/g; carbohydrate 16 kJ/g and protein 17 kJ/g; vitamins give no energy."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A person eats energy-rich food but does little physical activity, so energy intake exceeds energy released. The expected result is",
+   "options": [
+    "marasmus",
+    "obesity",
+    "scurvy",
+    "anaemia"
+   ],
+   "correct": "B",
+   "explanation": "Imbalance between energy in and energy released stores fat and causes obesity, not deficiency diseases."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Why is vitamin D unusual among vitamins?",
+   "options": [
+    "It is made by the skin upon exposure to sunlight",
+    "It contains iron",
+    "It provides 37 kJ/g",
+    "It is a mineral"
+   ],
+   "correct": "A",
+   "explanation": "The body can make vitamin D in skin exposed to sunlight; it helps absorb calcium and phosphorus."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Nicotine causes addiction mainly because it",
+   "options": [
+    "destroys T-lymphocytes",
+    "activates dopamine release in the brain, giving pleasure",
+    "blocks haemoglobin",
+    "is a depressant"
+   ],
+   "correct": "B",
+   "explanation": "Nicotine stimulates dopamine release and increases heart rate/blood pressure, leading to dependence."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Long-term heavy alcohol use damages mainly the",
+   "options": [
+    "liver, where alcohol is broken down by enzymes",
+    "lungs only",
+    "bones only",
+    "eyes only"
+   ],
+   "correct": "A",
+   "explanation": "Alcohol is broken down by liver enzymes; long-term excess damages liver tissue, replacing it with scar tissue (cirrhosis)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which control measure breaks water-borne transmission of cholera?",
+   "options": [
+    "Mosquito nets",
+    "Boiling drinking water and proper sewage disposal",
+    "Wearing gloves only",
+    "Avoiding sunlight"
+   ],
+   "correct": "B",
+   "explanation": "Cholera spreads through faeces-contaminated water; boiling water and proper sewage disposal break transmission. Nets control mosquito-borne malaria."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "AIDS is best described as",
+   "options": [
+    "the virus itself",
+    "the syndrome resulting from opportunistic diseases after HIV destroys T-lymphocytes",
+    "a bacterial disease",
+    "a deficiency disease"
+   ],
+   "correct": "B",
+   "explanation": "HIV is the virus; AIDS is the syndrome of opportunistic infections after immune destruction."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Doping in sport is banned because it",
+   "options": [
+    "improves fairness",
+    "gives unfair performance advantage and harms health",
+    "is a balanced diet",
+    "prevents all injuries"
+   ],
+   "correct": "B",
+   "explanation": "Banned substances enhance performance unfairly and damage health; WADA tests athletes to protect fairness and health."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which group needs extra balanced diet for the reason given?",
+   "options": [
+    "Pregnant women - growth of the baby and mother's needs",
+    "Athletes - no energy need",
+    "Children - no growth",
+    "Elderly - only sugar"
+   ],
+   "correct": "A",
+   "explanation": "Pregnant women, children and athletes all need high amounts of balanced diet; the other reasons are false."
+  }
+ ],
+ "id": 12
+}

@@ -109,3 +109,5 @@ body.dark .error{background:#450a0a;color:#fecaca}body.dark .success{background:
 body.motion-reduced{--motion:1ms}body.motion-off{--motion:0ms}
 body.motion-off *,body.motion-off *::before,body.motion-off *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}

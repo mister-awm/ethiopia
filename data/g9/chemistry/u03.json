@@ -1,0 +1,834 @@
+{
+ "title": "Structure of the Atom",
+ "subject": "Chemistry",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 3",
+ "unitTitle": "Structure of the Atom",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Chemistry Student Textbook 2023, Grade 9 Unit 3 review (book pp. 105-108), answered by pika. Conversions: true/false (27-30) and fill-in-the-blank (31-33) converted to MCQ; question 23 (six pairs, three of them correct) converted to a four-option MCQ and flagged as a book slip; questions 43 and 44 repeat 34 and 39 in the book and are kept and flagged. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. Which postulate of Dalton's Atomic Theory is considered to be correct even today?",
+   "modelAnswer": "Atoms of different elements combine in simple whole-number ratios to form compounds, and chemical reactions involve the rearrangement (separation and recombination) of atoms. Atoms are not created or destroyed in ordinary chemical reactions."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. \"Like atoms are identical in all respects\". This statement of Dalton's Atomic Theory was contradicted. What discovery did contradict this?",
+   "modelAnswer": "The discovery of isotopes: atoms of the same element can have different masses (different numbers of neutrons), so atoms of one element are not identical in all respects. The discovery of subatomic particles also showed atoms are divisible."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. What was the basis for the proposal of Dalton's Atomic Theory?",
+   "modelAnswer": "Experimental laws of chemical combination: the law of conservation of mass (Lavoisier), the law of definite proportions (Proust) and Dalton's own law of multiple proportions."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. List the three statements that make up the Modern Atomic Theory.",
+   "modelAnswer": "(1) All matter is made of atoms. (2) Atoms of an element have the same atomic number (same number of protons), but their masses may differ because of isotopes. (3) Compounds form when atoms of different elements combine in definite whole-number ratios, and chemical reactions rearrange atoms without creating or destroying them."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. Explain how atoms are composed.",
+   "modelAnswer": "An atom has a tiny, dense, positively charged nucleus at its centre containing protons (+1 charge, about 1 amu) and neutrons (no charge, about 1 amu). Negatively charged electrons (about 1/1836 amu) move around the nucleus in shells/energy levels. In a neutral atom the number of electrons equals the number of protons."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "6. Why was gas at low pressure taken by Thomson while experimenting?",
+   "modelAnswer": "At low pressure the gas in the discharge tube can be ionised and conduct electricity, so cathode rays are produced and can travel across the tube with few collisions with gas molecules."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "7. Tell the mass and the charge of the fundamental particles of an atom.",
+   "modelAnswer": "Electron: mass about 0.00055 amu (5.4858 x 10-4 amu), charge -1. Proton: mass 1.0073 amu, charge +1. Neutron: mass 1.0087 amu, charge 0 (neutral)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "8. Which is larger, a proton or an electron?",
+   "modelAnswer": "A proton. It is about 1836 times heavier than an electron."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "9. Which is larger, a neutron or an electron?",
+   "modelAnswer": "A neutron. It is slightly heavier than a proton and about 1839 times heavier than an electron."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "10. What is an atomic model?",
+   "modelAnswer": "A representation (picture or description) of the structure of an atom and how its particles are arranged and behave, used to explain observed properties."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "11. Who discovered the protons? Based on what experiment was he able to discover these protons?",
+   "modelAnswer": "In the book's account, Goldstein (1886) discovered positive particles (protons) from the canal-ray (anode-ray) experiment using a discharge tube with a perforated cathode: rays passing through the holes in the cathode were deflected towards the negative plate, showing they were positively charged."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "12. Where are most of the mass of an atom located?",
+   "modelAnswer": "In the nucleus, because protons and neutrons, which carry almost all the mass, are concentrated there."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "13. With the increase in the radius of the orbit, the energy of an electron ____________.",
+   "modelAnswer": "Increases (it becomes less negative / less tightly bound to the nucleus)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "14. What is an alpha particle?",
+   "modelAnswer": "A helium nucleus: 2 protons and 2 neutrons, with a charge of +2 and mass number 4 (4/2 He)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "15. Describe J. J. Thomson's Atomic Model.",
+   "modelAnswer": "The plum-pudding model: the atom is a sphere of positive charge with negatively charged electrons embedded in it, like plums in a pudding, so the atom as a whole is electrically neutral. It has no nucleus."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "16. What are the observations and conclusions drawn by J.J. Thomson while conducting experiments with discharge tube for studying the properties of cathode rays?",
+   "modelAnswer": "Observations: cathode rays travel in straight lines (cast a shadow), turn a light paddle wheel (they have mass/momentum), and are deflected towards the positive plate in electric and magnetic fields; their properties do not depend on the gas or the cathode material. Conclusions: cathode rays are streams of negatively charged particles (electrons), which are present in all atoms."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "17. Sketch a diagram of a boron atom, which has five protons and six neutrons in its nucleus.",
+   "modelAnswer": "Nucleus: 5 protons + 6 neutrons. Electrons around it: 2 in the first shell and 3 in the second shell (configuration 2,3), total 5 electrons for a neutral atom."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "18. Sketch a diagram of a helium atom, which has two protons and two neutrons in its nucleus.",
+   "modelAnswer": "Nucleus: 2 protons + 2 neutrons. Electrons: 2 in the first (only) shell (configuration 2)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "19. Define an atomic number. What is the atomic number for a boron atom?",
+   "modelAnswer": "Atomic number (Z) is the number of protons in the nucleus of an atom. Boron has 5 protons, so its atomic number is 5."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "20. What is the atomic number of helium?",
+   "modelAnswer": "2 (helium has 2 protons)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "21. Define an isotope and give example(s).",
+   "modelAnswer": "Isotopes are atoms of the same element with the same atomic number (same protons) but different mass numbers because they have different numbers of neutrons. Examples: 1/1 H, 2/1 H, 3/1 H; 12/6 C and 14/6 C; 16/8 O and 18/8 O."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "22. What is the difference between deuterium and tritium?",
+   "modelAnswer": "Both are hydrogen isotopes (1 proton). Deuterium (2/1 H) has 1 neutron, mass number 2, and is stable. Tritium (3/1 H) has 2 neutrons, mass number 3, and is radioactive."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "23. Which pair represents isotopes? a. 4/2 He and 3/2 He  b. 56/26 Fe and 56/25 Mn  c. 28/14 Si and 31/15 P  d. 40/20 Ca and 40/19 K  e. 56/26 Fe and 58/26 Fe  f. 238/92 U and 235/92 U",
+   "options": [
+    "a only",
+    "e only",
+    "f only",
+    "a, e and f"
+   ],
+   "correct": "D",
+   "explanation": "Book slip: the book gives six pairs and three of them (a, e and f) are isotopes because each pair has the same atomic number but different mass numbers, so there is no single correct pair. Pairs b and d are isobars (same mass number, different elements) and pair c are different elements with different mass numbers."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "24. Write complete symbols of each atom, including their atomic number and the mass number. a. An oxygen atom with 8 protons and 8 neutrons b. A potassium atom with 19 protons and 20 neutrons c. A lithium atom with 3 protons and 4 neutrons d. A magnesium atom with 12 protons and 12 neutrons e. A magnesium atom with 12 protons and 13 neutrons f. A xenon atom with 54 protons and 77 neutrons",
+   "modelAnswer": "a. 16/8 O (mass number 16, atomic number 8). b. 39/19 K. c. 7/3 Li. d. 24/12 Mg. e. 25/12 Mg. f. 131/54 Xe."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "25. Americium-241 (Am-241) is an isotope used in smoke detectors. What is the complete symbol for this isotope?",
+   "modelAnswer": "241/95 Am (mass number 241, atomic number 95)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "26. Carbon-14 is an isotope used to perform radioactive dating tests on previously living material. What is the complete symbol for this isotope?",
+   "modelAnswer": "14/6 C (mass number 14, atomic number 6)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "27. Tell whether the following statement is True or False: According to Thomson's Atomic Model, electrons revolve around the nucleus.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. In Thomson's plum-pudding model there is no nucleus; electrons are embedded in a sphere of positive charge. Revolving around a nucleus came with Rutherford's model."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "28. Tell whether the following statement is True or False: In a discharge tube, anode rays originate when electrons collide with gas molecules.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. Cathode-ray electrons collide with gas molecules and knock electrons off them, forming positive ions that move towards the cathode as anode (canal) rays."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "29. Tell whether the following statement is True or False: 16/8 O and 18/8 O are isotopes while 40/20 Ca and 40/18 Ar are isobars.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "A",
+   "explanation": "True. The oxygen atoms have the same atomic number (8) but different mass numbers, so they are isotopes. Calcium-40 and argon-40 have the same mass number (40) but different atomic numbers, so they are isobars."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "30. Tell whether the following statement is True or False: alpha-ray scattering experiment proved that the positive particles are present in the extra nuclear part of an atom.",
+   "options": [
+    "True",
+    "False",
+    "Cannot be determined from the statement",
+    "True only for metals"
+   ],
+   "correct": "B",
+   "explanation": "False. It proved the opposite: positive charge and most mass are concentrated in the tiny nucleus at the centre of the atom."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "31. Fill in the blank: Anode rays are deflected towards the negative plate in the presence of an electric field because they consist of ___________ particles.",
+   "options": [
+    "positively charged",
+    "negatively charged",
+    "neutral",
+    "uncharged"
+   ],
+   "correct": "A",
+   "explanation": "Anode (canal) rays are streams of positive ions, so they are attracted to the negative plate. Negatively charged particles would go to the positive plate."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "32. Fill in the blank: Some of the alpha-rays' deflection in acute and obtuse angles are due to the presence of the _________ in the center of the atom.",
+   "options": [
+    "electron cloud",
+    "nucleus",
+    "neutron shell",
+    "empty space"
+   ],
+   "correct": "B",
+   "explanation": "Large-angle deflection happens when an alpha particle passes close to the small, dense, positively charged nucleus and is strongly repelled."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "33. Fill in the blank: The energy of an electron present in the first orbit of an atom is ________ than the energy of an electron in the other orbits.",
+   "options": [
+    "higher",
+    "lower",
+    "the same",
+    "zero"
+   ],
+   "correct": "B",
+   "explanation": "The first orbit is closest to the nucleus, so its electron is most tightly bound and has the lowest (most negative) energy. Energy increases in orbits farther from the nucleus."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "34. Which of the following concepts was not considered in Rutherford's Atomic Model?",
+   "options": [
+    "The electrical neutrality of an atom.",
+    "The quantization of energy.",
+    "The electrons revolve around the nucleus at very high speeds.",
+    "The existence of nuclear forces of attraction on the electrons."
+   ],
+   "correct": "B",
+   "explanation": "Rutherford's model did not quantize electron energy; fixed energy levels were introduced by Bohr. Neutrality, fast-moving electrons and nuclear attraction were part of Rutherford's picture."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "35. When alpha particles are sent through a thin metal foil, only one out of ten thousand of them are rebounded. This observation led to the conclusion that",
+   "options": [
+    "Positively charged particles are concentrated at the centre of the atom.",
+    "More number of electrons are revolving around the nucleus of the atom.",
+    "Unit positive charge is only present in an atom.",
+    "The massive sphere with a more negative charge and unit positive charge is present at the center of the atom."
+   ],
+   "correct": "A",
+   "explanation": "Only a tiny, dense, positively charged centre could repel an alpha particle straight back, and only rarely, because it occupies a very small volume."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "36. Canal ray experiment lead to the discovery of ________.",
+   "options": [
+    "protons",
+    "neutrons",
+    "electrons",
+    "nucleus"
+   ],
+   "correct": "A",
+   "explanation": "Canal (anode) rays are positive ions; with hydrogen they are protons. Electrons came from cathode rays, neutrons from Chadwick, and the nucleus from alpha scattering."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "37. In which of the following pairs of shells that energy difference between two adjacent orbits is minimum?",
+   "options": [
+    "K, L",
+    "L, M",
+    "M, N",
+    "N, O"
+   ],
+   "correct": "D",
+   "explanation": "Orbit energies get closer together farther from the nucleus, so the gap between the outermost pair listed, N and O, is the smallest."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "38. Assertion A: An electron in the inner orbit is more tightly bound to the nucleus. Reason B: The greater the absolute value of the energy of an electron, the more tightly the electron is bound to the nucleus.",
+   "options": [
+    "Both A and B are true but B is not the appropriate reason for A.",
+    "Both A and B are individually correct and B is the correct reason for A.",
+    "A is correct but B is not correct.",
+    "Both A and B are not correct."
+   ],
+   "correct": "B",
+   "explanation": "Inner-orbit electrons have the most negative energy (greatest absolute value) and are held most tightly, so B correctly explains A."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "39. If two naturally occurring isotopes of an element are 15/7 X and 11/7 X what is the percentage composition of each isotope of X occurring respectively if the average atomic weight accounts for 14?",
+   "options": [
+    "95, 5",
+    "80, 20",
+    "75, 25",
+    "65, 35"
+   ],
+   "correct": "C",
+   "explanation": "Let the fraction of the mass-15 isotope be x: 15x + 11(1 - x) = 14, so 4x = 3 and x = 0.75. Hence 75% of mass 15 and 25% of mass 11."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "40. An element has two isotopes with mass numbers 16 and 18. The average atomic weight is 16.5. The percentage abundance of these isotopes is ________ and ______ respectively.",
+   "options": [
+    "75, 25",
+    "25, 75",
+    "50, 50",
+    "33.33, 66.67"
+   ],
+   "correct": "A",
+   "explanation": "16x + 18(1 - x) = 16.5 gives x = 0.75, so 75% of mass 16 and 25% of mass 18. The average is closer to 16, so the lighter isotope must be more abundant."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "41. Which among the following are isobars?",
+   "options": [
+    "a/b X, (a+1)/b Y",
+    "a/b X, b/c Y",
+    "a/b X, a/(b+1) Y",
+    "a/b X, (a-1)/(b-1) Y"
+   ],
+   "correct": "C",
+   "explanation": "Isobars have the same mass number but different atomic numbers: both have mass number a, with atomic numbers b and b+1. Option A has the same atomic number (isotopes)."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "42. Some of the elements have fractional atomic masses. The reason for this could be",
+   "options": [
+    "the existence of isobars.",
+    "the existence of isotopes.",
+    "the nuclear reactions.",
+    "the presence of neutrons in the nucleus."
+   ],
+   "correct": "B",
+   "explanation": "Atomic mass is a weighted average of the masses of an element's isotopes, which usually gives a fraction. Isobars are different elements and do not affect one element's average."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "43. Which of the following concepts, was not considered in Rutherford's atomic model?",
+   "options": [
+    "The electrical neutrality of atom.",
+    "The quantization of energy.",
+    "Electrons revolve around the nucleus at very high speed.",
+    "Existence of nuclear forces of attraction on the electrons."
+   ],
+   "correct": "B",
+   "explanation": "Book slip: this is question 34 repeated. Quantization of energy was Bohr's addition, not part of Rutherford's model."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "44. 15/7 X, 11/7 X are two naturally occurring isotopes of an element X. What is the percentage of each isotope of X if the average atomic mass is 14?",
+   "options": [
+    "95, 5",
+    "80, 20",
+    "75, 25",
+    "65, 35"
+   ],
+   "correct": "C",
+   "explanation": "Book slip: this is question 39 repeated. 15x + 11(1 - x) = 14 gives x = 75% for the mass-15 isotope and 25% for mass 11."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "45. Rutherford's alpha-particle scattering experiment eventually led to the conclusion that",
+   "options": [
+    "Mass and energy are related.",
+    "The point of impact with matter can be precisely determined.",
+    "Neutrons are buried deep in the nucleus.",
+    "Electrons are distributed in a large space around the nucleus."
+   ],
+   "correct": "D",
+   "explanation": "Most alpha particles passed straight through, showing the atom is mostly empty space with electrons spread through a large volume around the tiny nucleus. Neutrons were discovered later by Chadwick."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "46. The number of electrons present in the valence shell of an atom with atomic number 38 is",
+   "options": [
+    "2",
+    "10",
+    "1",
+    "8"
+   ],
+   "correct": "A",
+   "explanation": "Configuration of element 38 is 2,8,18,8,2, so the outermost (valence) shell holds 2 electrons."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An atom has 17 protons and 18 neutrons. Its mass number and atomic number are",
+   "options": [
+    "35 and 17",
+    "17 and 35",
+    "18 and 17",
+    "35 and 18"
+   ],
+   "correct": "A",
+   "explanation": "Mass number = protons + neutrons = 17 + 18 = 35. Atomic number = protons = 17."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The electron configuration of sodium (atomic number 11) is",
+   "options": [
+    "2,8",
+    "2,8,1",
+    "2,9",
+    "8,3"
+   ],
+   "correct": "B",
+   "explanation": "Shells fill 2 then 8, leaving 1 electron in the third shell: 2,8,1."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which particle has a charge of -1 and almost no mass?",
+   "options": [
+    "Proton",
+    "Neutron",
+    "Electron",
+    "Alpha particle"
+   ],
+   "correct": "C",
+   "explanation": "The electron carries charge -1 and a mass of only about 0.00055 amu."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Isotopes of an element differ in their number of",
+   "options": [
+    "protons",
+    "electrons in a neutral atom",
+    "neutrons",
+    "atomic number"
+   ],
+   "correct": "C",
+   "explanation": "Isotopes have the same protons (same element) but different neutrons, hence different mass numbers."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The maximum number of electrons in the M shell (n = 3) is",
+   "options": [
+    "2",
+    "8",
+    "18",
+    "32"
+   ],
+   "correct": "C",
+   "explanation": "Maximum electrons = 2n^2 = 2 x 9 = 18."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who discovered the electron?",
+   "options": [
+    "Rutherford",
+    "J. J. Thomson",
+    "Chadwick",
+    "Dalton"
+   ],
+   "correct": "B",
+   "explanation": "Thomson identified the electron from cathode-ray experiments in 1897. Chadwick found the neutron and Rutherford the nucleus."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An ion X2+ has 10 electrons. The atomic number of X is",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "correct": "C",
+   "explanation": "X2+ lost 2 electrons, so the neutral atom had 12 electrons and therefore 12 protons."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which statement about the nucleus is correct?",
+   "options": [
+    "It contains electrons and protons",
+    "It is large and light",
+    "It contains protons and neutrons and most of the mass",
+    "It has a negative charge"
+   ],
+   "correct": "C",
+   "explanation": "The nucleus is tiny, dense and positive, holding protons and neutrons and almost all the mass."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The valence electrons of chlorine (configuration 2,8,7) number",
+   "options": [
+    "2",
+    "7",
+    "8",
+    "17"
+   ],
+   "correct": "B",
+   "explanation": "Valence electrons are those in the outermost shell: 7."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Bohr's model improved on Rutherford's by proposing that electrons",
+   "options": [
+    "are embedded in positive charge",
+    "move in fixed energy levels",
+    "do not exist",
+    "are in the nucleus"
+   ],
+   "correct": "B",
+   "explanation": "Bohr placed electrons in definite orbits/energy levels, explaining why they do not spiral into the nucleus."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An element has isotopes of mass 63 (69%) and 65 (31%). Its average atomic mass is about",
+   "options": [
+    "63.0",
+    "63.6",
+    "64.0",
+    "64.6"
+   ],
+   "correct": "B",
+   "explanation": "(63 x 69 + 65 x 31) / 100 = (4347 + 2015) / 100 = 63.62, about 63.6."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Cathode rays are deflected towards the positive plate because they are",
+   "options": [
+    "positively charged",
+    "negatively charged",
+    "neutral",
+    "made of protons"
+   ],
+   "correct": "B",
+   "explanation": "Opposite charges attract: negative cathode-ray electrons move towards the positive plate."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair are isobars?",
+   "options": [
+    "12/6 C and 14/6 C",
+    "40/18 Ar and 40/20 Ca",
+    "1/1 H and 2/1 H",
+    "16/8 O and 17/8 O"
+   ],
+   "correct": "B",
+   "explanation": "Argon-40 and calcium-40 share mass number 40 but are different elements. The other pairs are isotopes."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The number of neutrons in 56/26 Fe is",
+   "options": [
+    "26",
+    "30",
+    "56",
+    "82"
+   ],
+   "correct": "B",
+   "explanation": "Neutrons = mass number - atomic number = 56 - 26 = 30."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which law states that mass is neither created nor destroyed in a chemical reaction?",
+   "options": [
+    "Law of definite proportions",
+    "Law of multiple proportions",
+    "Law of conservation of mass",
+    "Periodic law"
+   ],
+   "correct": "C",
+   "explanation": "Lavoisier's law of conservation of mass: total mass of reactants equals total mass of products."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is correct about the postulates of Thomson's experiment?",
+   "options": [
+    "Cathode rays are made of positively charged particles, later called electrons.",
+    "Electrons are NOT present in all atoms of all elements.",
+    "Electrons have a very large mass compared to the atom.",
+    "Cathode rays travel in straight lines and can be deflected by electric and magnetic fields"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Cathode rays cast shadows (straight lines) and bend in electric/magnetic fields; the particles are negatively charged electrons, present in all atoms and very light.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Imagine you are a scientist in the 19th century and want to improve Dalton's Atomic Theory. Which of the following new experiments would best refine his ideas?",
+   "options": [
+    "Designing a cathode ray tube experiment to identify subatomic particles.",
+    "Proposing that all atoms are made of fire, water, air, and earth",
+    "Conducting an experiment to prove that atoms cannot form compounds.",
+    "Showing that atoms of the same element have completely different masses."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Cathode rays revealed electrons inside the atom, correcting Dalton's indivisible atom. The other options are false or do not probe atomic structure.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2017 E.C. version 2 (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following CORRECTLY shows the relative charges of an electron, proton and neutron, respectively?",
+   "options": [
+    "0, -1, +1",
+    "0, +1, -1",
+    "-1, 0, +1",
+    "-1, +1, 0"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Electron -1, proton +1, neutron 0.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which statement below CORRECTLY describes the Bohr's model of an atom?",
+   "options": [
+    "Electrons and neutrons are found in the nucleus.",
+    "Protons and electrons are found in the nucleus.",
+    "Electrons move in circular orbits around the nucleus.",
+    "Protons move in circular orbits around the nucleus."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). In Bohr's model electrons occupy fixed circular orbits around the nucleus; protons and neutrons are in the nucleus.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An atom of element Y has mass number 31 and 16 neutrons. Its electron configuration is",
+   "options": [
+    "2,8,5",
+    "2,8,7",
+    "2,8,8,1",
+    "2,8,3"
+   ],
+   "correct": "A",
+   "explanation": "Protons = 31 - 16 = 15, so 15 electrons: 2,8,5."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If the average atomic mass of an element with isotopes of mass 10 and 11 is 10.8, the percentage of the heavier isotope is",
+   "options": [
+    "20%",
+    "50%",
+    "80%",
+    "90%"
+   ],
+   "correct": "C",
+   "explanation": "10(1 - x) + 11x = 10.8 gives x = 0.8, so 80% is the mass-11 isotope."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which observation in the alpha-scattering experiment proved the existence of the nucleus?",
+   "options": [
+    "Most particles passed through undeflected",
+    "A few particles were deflected through large angles",
+    "The foil was gold",
+    "Particles moved in straight lines"
+   ],
+   "correct": "B",
+   "explanation": "Only a concentrated positive mass could turn a fast alpha particle through a large angle."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The ion 16/8 O2- contains",
+   "options": [
+    "8 protons, 8 neutrons, 8 electrons",
+    "8 protons, 8 neutrons, 10 electrons",
+    "8 protons, 10 neutrons, 8 electrons",
+    "10 protons, 8 neutrons, 10 electrons"
+   ],
+   "correct": "B",
+   "explanation": "Oxygen has 8 protons; neutrons = 16 - 8 = 8; O2- gained 2 electrons, so 10 electrons."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which element has configuration 2,8,18,7?",
+   "options": [
+    "Atomic number 35",
+    "Atomic number 27",
+    "Atomic number 25",
+    "Atomic number 37"
+   ],
+   "correct": "A",
+   "explanation": "Total electrons = 2 + 8 + 18 + 7 = 35, so atomic number 35 (bromine)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Dalton's theory could not explain",
+   "options": [
+    "law of conservation of mass",
+    "existence of isotopes",
+    "law of definite proportions",
+    "law of multiple proportions"
+   ],
+   "correct": "B",
+   "explanation": "Dalton said atoms of an element are identical; isotopes of different mass contradict that."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An electron jumps from a higher orbit to a lower orbit. It will",
+   "options": [
+    "absorb energy",
+    "release energy",
+    "gain mass",
+    "become a proton"
+   ],
+   "correct": "B",
+   "explanation": "Moving closer to the nucleus to a lower energy level releases the energy difference, often as light."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The ratio of masses of proton : electron is approximately",
+   "options": [
+    "1 : 1",
+    "1836 : 1",
+    "1 : 1836",
+    "2 : 1"
+   ],
+   "correct": "B",
+   "explanation": "A proton is about 1836 times heavier than an electron."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which species has the same number of electrons as Na+ (atomic number of Na = 11)?",
+   "options": [
+    "Mg (12)",
+    "Ne (10)",
+    "Cl- (17)",
+    "K+ (19)"
+   ],
+   "correct": "B",
+   "explanation": "Na+ has 10 electrons, the same as a neon atom. Mg has 12, Cl- has 18 and K+ has 18."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Tritium (3/1 H) is used as a tracer because it is",
+   "options": [
+    "stable",
+    "radioactive",
+    "the lightest isotope",
+    "an isobar of helium"
+   ],
+   "correct": "B",
+   "explanation": "Tritium's nucleus is unstable and emits radiation, so it can be tracked."
+  }
+ ],
+ "id": 13
+}

@@ -476,25 +476,40 @@ function renderEntrance(){
 }
 
 // ---------- Setup + session ----------
-function openSetup(quiz){setup={quiz,mode:"practice",minutes:15,penalty:0};go("setup")}
+function openSetup(quiz){setup={quiz,mode:"practice",minutes:15,penalty:0,section:"All"};go("setup")}
+const SECTION_ORDER=["Review","MCQ Practice","Entrance","Entrance-style"];
+function quizSections(quiz){
+  const counts={};
+  quiz.questions.forEach(x=>{const s=x.section||"";if(s)counts[s]=(counts[s]||0)+1});
+  return SECTION_ORDER.filter(s=>counts[s]).map(s=>({name:s,count:counts[s]}));
+}
 function renderSetup(){
   if(!setup){go("home",true);return}
   const q=setup.quiz;
+  const sections=quizSections(q);
+  if(setup.section!=="All"&&!sections.some(s=>s.name===setup.section))setup.section="All";
+  const sectionHtml=sections.length>1?
+   "<h2>Which questions?</h2><div class='chip-row'>"+
+   '<button class="chip'+(setup.section==="All"?" active":"")+'" data-section="All">All · '+q.questions.length+'</button>'+
+   sections.map(s=>'<button class="chip'+(setup.section===s.name?" active":"")+'" data-section="'+esc(s.name)+'">'+esc(s.name)+' · '+s.count+'</button>').join("")+"</div>":"";
   shell(crumbs([{label:"Grade "+q.grade,nav:"home"},{label:q.subject},{label:q.title}])+
    "<h1>"+esc(q.subject)+" — "+esc(q.title)+"</h1><p class='muted'>"+esc(q.unit)+" · "+q.questions.length+" questions · "+esc(q.category)+"</p>"+
+   sectionHtml+
    "<h2>How do you want to do it?</h2><div class='mode-grid'>"+
    Object.keys(MODES).map(m=>'<button class="mode-card'+(setup.mode===m?" selected":"")+'" data-mode="'+m+'"><strong>'+MODES[m].label+"</strong><span class='muted'>"+MODES[m].desc+"</span></button>").join("")+"</div>"+
    '<div class="form-grid"><div class="field"><label for="minutes">Time</label><select id="minutes">'+[0,10,15,20,30,60].map(m=>'<option value="'+m+'"'+(setup.minutes===m?" selected":"")+">"+(m?m+" minutes":"No timer")+"</option>").join("")+'</select></div>'+
    '<div class="field"><label for="penalty">Wrong-answer penalty (Entrance)</label><select id="penalty"><option value="0"'+(setup.penalty===0?" selected":"")+'>None</option><option value="0.25"'+(setup.penalty===0.25?" selected":"")+">-0.25 each</option></select></div></div>"+
    '<button class="btn primary big" id="start-btn">▶ Start — '+MODES[setup.mode].label+'</button>'+
    '<p class="muted small" style="text-align:center">Keyboard: A–D or 1–4 answer · ← → move · F flag</p>');
+  document.querySelectorAll("[data-section]").forEach(b=>b.onclick=()=>{setup.section=b.dataset.section;renderSetup()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{setup.mode=b.dataset.mode;renderSetup()});
   document.getElementById("minutes").onchange=e=>setup.minutes=Number(e.target.value);
   document.getElementById("penalty").onchange=e=>setup.penalty=Number(e.target.value);
   document.getElementById("start-btn").onclick=()=>{
     let questions=q.questions.slice();
+    if(setup.section&&setup.section!=="All")questions=questions.filter(x=>(x.section||"")===setup.section);
     if(setup.mode==="entrance")questions=questions.filter(x=>x.type==="mcq");
-    if(!questions.length){toast("No MCQ questions in this set for Entrance mode");return}
+    if(!questions.length){toast("No questions in this section for this mode");return}
     session={quiz:q,questions,mode:setup.mode,minutes:setup.minutes,penalty:setup.mode==="entrance"?setup.penalty:0,
       index:0,answers:{},flags:{},checked:{},known:{},startedAt:Date.now(),endsAt:setup.minutes?Date.now()+setup.minutes*60000:0,dir:"forward"};
     saveSession(); go("session"); startTimer();
@@ -551,7 +566,7 @@ function renderSession(){
    '<div class="progress-wrap"><div class="exam-head"><strong>Q '+(session.index+1)+" / "+session.questions.length+"</strong><span class='muted'>"+answered+" answered</span>"+
    (session.endsAt?'<span class="timer" id="timer">⏱ '+fmtTime(Math.max(0,Math.round((session.endsAt-Date.now())/1000)))+"</span>":"")+"</div>"+
    '<div class="progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div></div>'+
-   '<section class="card question'+(session.dir==="back"?" back":"")+'"><div class="badges"><span class="badge">'+esc(session.quiz.category)+'</span><span class="badge">'+(q.type==="mcq"?"MCQ":"Short answer")+'</span>'+(session.flags[session.index]?'<span class="badge coming">⚑ Flagged</span>':"")+"</div>"+
+   '<section class="card question'+(session.dir==="back"?" back":"")+'"><div class="badges"><span class="badge">'+esc(session.quiz.category)+'</span>'+(q.section?'<span class="badge">'+esc(q.section)+'</span>':"")+'<span class="badge">'+(q.type==="mcq"?"MCQ":"Short answer")+'</span>'+(session.flags[session.index]?'<span class="badge coming">⚑ Flagged</span>':"")+"</div>"+
    "<h2>"+esc(q.text)+"</h2>"+body+
    '<div class="toolbar"><button class="btn" id="flag-btn">⚑ '+(session.flags[session.index]?"Unflag":"Flag")+'</button>'+
    (session.mode==="practice"&&!checked?'<button class="btn primary" id="check-btn">Check answer</button>':"")+

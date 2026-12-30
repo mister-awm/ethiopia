@@ -1,0 +1,460 @@
+{
+ "title": "Introduction to Biology",
+ "subject": "Biology",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 1",
+ "unitTitle": "Introduction to Biology",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 1 review (book pp. 17-18), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Conversions: the laboratory-tools table (Q6) and safety-signs question (Q7) are kept as short-answer questions with full model answers.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not a property of life?",
+   "options": [
+    "Populations of organisms rarely change over time.",
+    "Living things exhibit complex but ordered organization.",
+    "Organisms take in energy and use it to perform all of life's activities.",
+    "Organisms reproduce their own kind."
+   ],
+   "correct": "A",
+   "explanation": "Populations do change over time through evolution, so A is not a property of life. Ordered organisation (B), using energy (C) and reproduction (D) are all properties of living things."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is the correct procedure of scientific method?",
+   "options": [
+    "Experiment, conclusion, application, question, observation",
+    "Question, observation, experiment, analysis, prediction, result",
+    "Observation, question, hypothesis, prediction, experiment, results, conclusion",
+    "Observation, question, opinion, conclusion, hypothesis"
+   ],
+   "correct": "C",
+   "explanation": "The book's order is observation, question, hypothesis, prediction, experiment, results, conclusion, so C is correct. The others put experiment, opinion or conclusion before a hypothesis is tested."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Hypothesis in biology is best described as...",
+   "options": [
+    "possible explanation of an observation.",
+    "an observation that supports a theory.",
+    "a general principle that explains some aspect of life.",
+    "an unchanging statement that correctly predicts some aspect of life."
+   ],
+   "correct": "A",
+   "explanation": "A hypothesis is a proposed, testable explanation of an observation (A). B describes evidence, C describes a theory, and D is wrong because a hypothesis can be rejected after testing."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Which of the following is not the correct method of handling chemicals?",
+   "options": [
+    "wearing a disposable respirator mask when handling chemicals that are toxic",
+    "never allow laboratory chemicals to contact your bare skin",
+    "never put chemicals open",
+    "return and pour the unused (left over) chemicals to its original container"
+   ],
+   "correct": "D",
+   "explanation": "Unused chemicals must never be returned to the original container because they may contaminate the whole stock, so D is the incorrect method. A and B are correct safety practices. Book slip: option C is awkwardly worded; it means never leave chemicals open, which is correct practice, so in the exam still choose D."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the main difference between light and Electron microscope.",
+   "modelAnswer": "A light microscope uses a beam of light and glass lenses to magnify the specimen. An electron microscope uses a beam of electrons and electromagnets instead of glass lenses, giving much higher magnification and resolution, so it can show extremely small objects such as viruses."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Write the function of the following common laboratory tools: Flasks, Test tubes, Wash bottle, Dropper, Test tube rack, Spatula, Dissecting Pan, Wash bottle, Mortar and pestle.",
+   "modelAnswer": "Flasks: mixing solutions without spilling, gently heating contents, and culturing micro-organisms in broth. Test tubes: holding, mixing and culturing small amounts of substances or micro-organisms. Wash bottle: rinsing laboratory materials with water, controlling pressure by squeezing. Dropper: adding a controlled small amount of solution drop by drop. Test tube rack: holding test tubes upright safely. Spatula: mixing, stirring and scraping substances. Dissecting pan: holding the specimen while it is dissected. Wash bottle: listed twice in the book table; same function as above. Mortar and pestle: crushing and grinding solid substances into powder."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Look at the following laboratory safety signs and write their meaning.",
+   "modelAnswer": "The six signs shown in the book (top to bottom) mean: 1. Do not touch with bare hands. 2. Wear eye protection (safety goggles). 3. Wear a laboratory coat. 4. Wear gloves. 5. Do not eat or drink in the laboratory. 6. No open flame / do not use a flame where it is not allowed."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Why does a microscope have several objective lenses?",
+   "modelAnswer": "Each objective lens has a different magnification power (for example 4x, 10x, 40x and 100x). Several objectives let the user first find the specimen at low power with a wide field of view, then change to higher powers to see more detail."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "What will happen to the field of view in a microscope as you close the diaphragm? Explain your answer.",
+   "modelAnswer": "The field of view becomes darker (dimmer). The diaphragm controls the amount of light reaching the specimen; closing it reduces the light passing through, so less light reaches the eye and the image darkens, although contrast may increase."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Why should you always focus a microscope by moving the objective lens away from the specimen?",
+   "modelAnswer": "Moving the objective away while focusing prevents the lens from crashing into the slide. If you focus by moving the lens towards the specimen, the objective can crush the slide and damage both the specimen and the expensive lens."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Explain the importance of adding oil immersion when using high power objective? How?",
+   "modelAnswer": "Immersion oil is placed between the 100x oil-immersion objective and the cover slip. It stops light rays from bending away (refracting) as they pass from glass into air, so more light enters the objective and the image is brighter and clearer at very high magnification. Use only one drop of oil, and only with the 100x objective."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "List at least three field tools used by biologists.",
+   "modelAnswer": "Any three, for example: insect net (collecting insects), fishing net (collecting fish and other aquatic organisms), hand lens, binoculars, quadrat, collecting jars/bottles, forceps, and a notebook for recording observations. The book names insect nets and fishing nets as field tools."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Biology is the scientific study of",
+   "options": [
+    "rocks and minerals",
+    "living things",
+    "the stars",
+    "chemicals only"
+   ],
+   "correct": "B",
+   "explanation": "Biology comes from bios (life) and logos (study); it is the scientific study of living things. Rocks belong to geology, stars to astronomy, and chemicals alone to chemistry."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following is a property of all living things?",
+   "options": [
+    "They are made of metal",
+    "They maintain relatively constant internal conditions (homeostasis)",
+    "They never change",
+    "They do not need energy"
+   ],
+   "correct": "B",
+   "explanation": "Homeostasis is a property of life. Living things are not made of metal, populations change over time, and all living things need energy."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A scientist notices that seedlings near a window bend towards the light and asks why. This first step is",
+   "options": [
+    "conclusion",
+    "communication",
+    "observation",
+    "experiment"
+   ],
+   "correct": "C",
+   "explanation": "Scientific study begins with careful observation, which leads to a question. Conclusion and communication come at the end; experiment tests a hypothesis."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A good scientific hypothesis must be",
+   "options": [
+    "untestable",
+    "testable",
+    "always correct",
+    "an opinion"
+   ],
+   "correct": "B",
+   "explanation": "Hypotheses must be testable by experiment. An untestable idea or mere opinion cannot be checked, and a hypothesis may be rejected after testing."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If experimental results do not support a hypothesis, the scientist should",
+   "options": [
+    "hide the results",
+    "propose a new hypothesis and test it",
+    "repeat the same conclusion",
+    "stop studying"
+   ],
+   "correct": "B",
+   "explanation": "The book states that if a hypothesis is not supported, a new hypothesis can be proposed. Hiding results or keeping a rejected conclusion is not scientific."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The total magnification of a microscope with a 10x eyepiece and a 40x objective is",
+   "options": [
+    "50x",
+    "400x",
+    "4x",
+    "4000x"
+   ],
+   "correct": "B",
+   "explanation": "Total magnification is eyepiece multiplied by objective: 10 x 40 = 400x. Adding gives 50x, which is wrong."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which tool is used to sterilize culture media and bacterial spores with high-pressure steam?",
+   "options": [
+    "Incubator",
+    "Autoclave",
+    "Petri dish",
+    "Balance"
+   ],
+   "correct": "B",
+   "explanation": "An autoclave sterilizes with high temperature and pressurized steam. An incubator maintains temperature for growth, a Petri dish holds culture medium, and a balance weighs."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An incubator is used to",
+   "options": [
+    "weigh specimens",
+    "maintain the temperature best suited for growth of micro-organisms",
+    "measure pH",
+    "cut specimens"
+   ],
+   "correct": "B",
+   "explanation": "An incubator maintains a controlled temperature for culturing. Weighing is done with a balance, pH with a pH meter, and cutting with dissecting tools."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which part of the microscope controls the amount of light reaching the specimen?",
+   "options": [
+    "Eyepiece",
+    "Arm",
+    "Diaphragm (iris)",
+    "Stage clip"
+   ],
+   "correct": "C",
+   "explanation": "The diaphragm controls light intensity. The eyepiece is looked through, the arm supports the microscope, and the stage clip holds the slide."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The rotating mount that holds the objective lenses is the",
+   "options": [
+    "base",
+    "nose piece",
+    "body tube",
+    "condenser"
+   ],
+   "correct": "B",
+   "explanation": "The nose piece is the rotating mount holding objectives, allowing magnification to be changed. The base supports the microscope and the body tube connects eyepiece to objectives."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "When starting to focus a microscope, you should first use",
+   "options": [
+    "the 100x oil objective",
+    "low power (4x) objective",
+    "no objective",
+    "the fine knob only at high power"
+   ],
+   "correct": "B",
+   "explanation": "Always focus on low power first to find the specimen, then increase magnification. Starting at 100x makes finding and focusing very difficult and risks damage."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following is a correct laboratory safety rule?",
+   "options": [
+    "Taste chemicals to identify them",
+    "Eat in the laboratory if careful",
+    "Never taste or sniff chemicals",
+    "Leave chemical containers open"
+   ],
+   "correct": "C",
+   "explanation": "Never taste or sniff chemicals; some are dangerous or deadly. Eating in the lab and leaving containers open are forbidden."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "If a chemical burns your skin in the laboratory, you should immediately",
+   "options": [
+    "cover it with a lab coat",
+    "flood the burned area with cold tap water for several minutes",
+    "apply another chemical",
+    "wait until the lesson ends"
+   ],
+   "correct": "B",
+   "explanation": "The book says to flood the burned area with cold tap water for several minutes to minimize damage. Waiting or adding chemicals makes the injury worse."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Penicillin is an antibiotic produced by",
+   "options": [
+    "a virus",
+    "mould fungi or bacteria",
+    "a plant root",
+    "an insect"
+   ],
+   "correct": "B",
+   "explanation": "Antibiotics such as penicillin are produced by mould fungi or bacteria. Viruses, roots and insects do not produce penicillin."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which field tool is used for collecting insects?",
+   "options": [
+    "Fishing net",
+    "Insect net",
+    "Autoclave",
+    "Crucible"
+   ],
+   "correct": "B",
+   "explanation": "An insect net collects insects. A fishing net collects fish, an autoclave sterilizes, and a crucible withstands high temperatures for melting."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "When a biologist shares her research findings with other fellow biologists, she is",
+   "options": [
+    "making her hypothesis.",
+    "reporting her result.",
+    "drawing her conclusion.",
+    "analyzing her data."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Abrari past-paper bank (unofficial reconstruction)). Sharing findings is reporting/communicating results, the final step of the scientific method.",
+   "source": "Abrari unofficial EUEE past-paper bank, Biology 2015 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/biology-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student tests whether temperature affects seed germination by germinating beans at room, cold and hot temperatures and measuring seedling length. The measured seedling length is the",
+   "options": [
+    "hypothesis",
+    "observation that started the study",
+    "result/data used to draw a conclusion",
+    "communication step"
+   ],
+   "correct": "C",
+   "explanation": "Seedling length is data collected during the experiment, used to conclude whether the hypothesis is supported. The hypothesis is the proposed explanation, not the measurement."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about resolution is correct?",
+   "options": [
+    "Resolution is how many times larger the image is",
+    "Resolution is the ability to distinguish two separate points",
+    "Resolution is the same as magnification",
+    "Resolution decreases with electron microscopes"
+   ],
+   "correct": "B",
+   "explanation": "Resolution is distinguishing two separate points. Magnification is how many times larger the image is; electron microscopes give higher resolution, not lower."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A compound light microscope differs from a simple light microscope because it",
+   "options": [
+    "uses electrons",
+    "has two or more glass lenses",
+    "has no lenses",
+    "uses electromagnets"
+   ],
+   "correct": "B",
+   "explanation": "Compound microscopes have two or more lenses (eyepiece and objective systems). Electrons and electromagnets belong to electron microscopes."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which sequence correctly shows communication in science?",
+   "options": [
+    "Writing a paper and submitting it to a scientific journal",
+    "Keeping results secret",
+    "Repeating an experiment privately forever",
+    "Asking a question"
+   ],
+   "correct": "A",
+   "explanation": "Scientists communicate by writing papers for scientific journals so others can repeat the work. Keeping results secret prevents verification."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A cover slip is placed over a specimen mainly to",
+   "options": [
+    "magnify it 100 times",
+    "protect the specimen and microscope and prevent drying",
+    "sterilize it",
+    "weigh it"
+   ],
+   "correct": "B",
+   "explanation": "Cover slips protect the specimen from dirt/chemicals, protect the objective and lock in moisture. They do not magnify, sterilize or weigh."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing is correct?",
+   "options": [
+    "Balance - measures pH",
+    "pH meter - measures acidity or basicity",
+    "Thermometer - weighs specimens",
+    "Tongs - measures temperature"
+   ],
+   "correct": "B",
+   "explanation": "A pH meter measures acidity/basicity. A balance weighs, a thermometer measures temperature, and tongs lift hot objects."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Why must an experiment be repeatable by other scientists?",
+   "options": [
+    "So results can become part of scientific knowledge only if others get similar results",
+    "To waste materials",
+    "So the hypothesis is never tested",
+    "To avoid communication"
+   ],
+   "correct": "A",
+   "explanation": "An answer becomes scientific knowledge only when other scientists can duplicate the experiment and achieve similar results."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student carries a microscope by the eyepiece with one hand. This is wrong because a microscope should be carried",
+   "options": [
+    "upside down",
+    "by the arm with a hand beneath the base, held upright",
+    "by the objective lenses",
+    "only after removing all lenses"
+   ],
+   "correct": "B",
+   "explanation": "Grip the arm and support the base, holding it upright. Carrying by the eyepiece or objectives can damage the microscope."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which application of biology is correctly matched?",
+   "options": [
+    "Fermentation by yeasts - wine-making and bread baking",
+    "Autoclaving - collecting insects",
+    "Forensic DNA analysis - making cheese",
+    "Sewage filter beds - observing stars"
+   ],
+   "correct": "A",
+   "explanation": "Yeast fermentation is used in wine-making, brewing and bread baking. The other pairings mix up unrelated applications."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Immersion oil should be used",
+   "options": [
+    "with the 4x objective",
+    "only with the 100x oil-immersion objective, one drop",
+    "on the eyepiece",
+    "instead of a cover slip"
+   ],
+   "correct": "B",
+   "explanation": "Oil is used only with the 100x objective and only one drop. It is never put on the eyepiece or used at low power."
+  }
+ ],
+ "id": 10
+}

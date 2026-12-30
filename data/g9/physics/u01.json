@@ -1,0 +1,451 @@
+{
+ "title": "Physics and Human Society",
+ "subject": "Physics",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 1",
+ "unitTitle": "Physics and Human Society",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Physics Student Textbook 2023, Unit 1 end of unit questions (book pp. 8-9), answered by pika. Two book questions had five options; each was reduced to four options as noted in its explanation. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "1. The Greek word 'phusis' for nature is appropriate in describing the field of physics. Which one of the following is the best answer for this?",
+   "options": [
+    "Physics is a natural science that studies life and living organisms on habitable planets like Earth.",
+    "Physics is a natural science that studies the laws and principles of our universe.",
+    "Physics is a physical science that studies the composition, structure, and changes of matter in our universe.",
+    "Physics is a social science that studies the social behavior of living beings on habitable planets like Earth."
+   ],
+   "correct": "B",
+   "explanation": "Physics describes the basic mechanisms and laws that make our universe behave the way it does, so B is best. A describes biology, C describes chemistry, and D describes a social science, not physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "2. A moving car suddenly comes to a rest after applying brakes. Which branch of physics do you think is appropriate to explain this phenomenon?",
+   "options": [
+    "Mechanics",
+    "Acoustics",
+    "Electromagnetism",
+    "Nuclear physics"
+   ],
+   "correct": "A",
+   "explanation": "Mechanics deals with the motion of objects and the forces acting on them, which is exactly what braking involves. Acoustics is sound, electromagnetism is electric and magnetic fields, and nuclear physics is the nuclei of atoms. (The book also lists a fifth option, 'None of the above', removed here to keep four options.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "3. Which of the following is not one of the branches of physics?",
+   "options": [
+    "Thermodynamics",
+    "Optics",
+    "Classical physics",
+    "Evolution"
+   ],
+   "correct": "D",
+   "explanation": "Evolution is a topic in biology, not a branch of physics. Thermodynamics (heat), optics (light) and classical physics (physics developed up to the end of the 19th century) all belong to physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "4. Which of the following is not a historical contributor in physics?",
+   "options": [
+    "Willebrod Snell",
+    "Daniel Bernoulli",
+    "Thomas Young",
+    "Charles Darwin"
+   ],
+   "correct": "D",
+   "explanation": "Charles Darwin is famous for evolution in biology, not for physics. Snell (refraction), Bernoulli (fluids) and Young (light waves) all contributed to physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "5. Which of the following institution/project does not apply the principle of physics?",
+   "options": [
+    "Ethiopian Aviation Industry",
+    "Grand Ethiopian Renaissance Dam (GERD)",
+    "Quality and Standard Authority of Ethiopia",
+    "None of the above"
+   ],
+   "correct": "D",
+   "explanation": "All of them apply physics: aviation uses mechanics and aerodynamics, GERD uses energy conversion and fluid flow, and quality/standards work uses measurement. So none of A-C is correct, and D is the answer. (The book also lists 'Ethiopian Radiation Protection Authority' as a fourth institution, which likewise applies physics; it was removed here to keep four options.)"
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "6. Which branch of Physics is most important when studying the nature and behavior of light?",
+   "options": [
+    "Quantum Mechanics",
+    "Nuclear Physics",
+    "Optics",
+    "Thermodynamics"
+   ],
+   "correct": "C",
+   "explanation": "Optics deals with the behaviour, propagation and properties of light. Quantum mechanics deals with the smallest particles, nuclear physics with atomic nuclei, and thermodynamics with heat."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "7. Galileo's famous experiment at the leaning tower of Pisa demonstrated that",
+   "options": [
+    "what goes up must come down",
+    "all objects fall to earth at the same rate, regardless of their mass",
+    "heavier object falls faster than lighter object of the same size",
+    "gravity does not act on a falling object"
+   ],
+   "correct": "B",
+   "explanation": "Galileo showed that objects fall at the same rate regardless of mass (ignoring air resistance). C is the older belief his experiment disproved, and D is false because gravity is what pulls falling objects down."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The word physics comes from the Greek word 'phusis', which means:",
+   "options": [
+    "motion",
+    "nature",
+    "energy",
+    "matter"
+   ],
+   "correct": "B",
+   "explanation": "Phusis means nature, which is why physics is a branch of natural science."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A person who studies physics is called a:",
+   "options": [
+    "chemist",
+    "biologist",
+    "physicist",
+    "geologist"
+   ],
+   "correct": "C",
+   "explanation": "A person who studies physics is a physicist. The others study chemistry, biology and the Earth."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which branch of physics deals with the study of sound, its production, transmission and effects?",
+   "options": [
+    "Optics",
+    "Acoustics",
+    "Thermodynamics",
+    "Astrophysics"
+   ],
+   "correct": "B",
+   "explanation": "Acoustics is the branch dealing with sound. Optics is light, thermodynamics is heat, astrophysics is astronomical objects."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The branch of physics that studies thermal energy and the transfer of heat is:",
+   "options": [
+    "Mechanics",
+    "Electromagnetism",
+    "Thermodynamics",
+    "Nuclear physics"
+   ],
+   "correct": "C",
+   "explanation": "Thermodynamics studies thermal energy and heat transfer. Mechanics is motion, electromagnetism is electric/magnetic fields, nuclear physics is atomic nuclei."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which branch of physics deals with the structure, properties and reactions of the nuclei of atoms?",
+   "options": [
+    "Quantum mechanics",
+    "Nuclear physics",
+    "Optics",
+    "Acoustics"
+   ],
+   "correct": "B",
+   "explanation": "Nuclear physics studies the nuclei of atoms. Quantum mechanics deals with the behaviour of the smallest particles such as electrons, protons and neutrons."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Physics developed from the Renaissance to the end of the 19th century is called:",
+   "options": [
+    "modern physics",
+    "classical physics",
+    "quantum physics",
+    "applied physics"
+   ],
+   "correct": "B",
+   "explanation": "The book calls physics from the Renaissance to the end of the 19th century classical physics; revolutionary discoveries from the beginning of the 20th century brought modern physics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Who is known as the 'father of modern physics' and first studied the solar system using a telescope?",
+   "options": [
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Michael Faraday"
+   ],
+   "correct": "B",
+   "explanation": "Galileo Galilei is called the father of modern physics (also of observational astronomy and the scientific method) and first studied the solar system with a telescope."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Sir Isaac Newton is most famous for:",
+   "options": [
+    "the theory of relativity",
+    "radioactivity",
+    "laws of motion and gravity",
+    "electromagnetic induction"
+   ],
+   "correct": "C",
+   "explanation": "Newton developed the laws of motion and gravity. Relativity is Einstein, radioactivity is Marie Curie, electromagnetic induction is Faraday."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Michael Faraday's main discoveries include the principles underlying:",
+   "options": [
+    "electromagnetic induction",
+    "the laws of motion",
+    "the theory of relativity",
+    "radioactivity"
+   ],
+   "correct": "A",
+   "explanation": "Faraday contributed to electromagnetism and electrochemistry, including electromagnetic induction, diamagnetism and electrolysis."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Marie Curie conducted pioneering research on:",
+   "options": [
+    "heat and mechanical work",
+    "radioactivity",
+    "light and optics",
+    "sound waves"
+   ],
+   "correct": "B",
+   "explanation": "Marie Curie researched radioactivity and discovered the elements polonium and radium; she was the first woman to win a Nobel Prize. Heat and mechanical work is Joule's area."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Albert Einstein is best known for developing:",
+   "options": [
+    "the laws of motion",
+    "the theory of relativity",
+    "electrolysis",
+    "the telescope"
+   ],
+   "correct": "B",
+   "explanation": "Einstein developed the theory of relativity and also contributed to quantum mechanics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "James Prescott Joule discovered the relationship between heat and:",
+   "options": [
+    "electricity",
+    "mechanical work",
+    "magnetism",
+    "light"
+   ],
+   "correct": "B",
+   "explanation": "Joule studied the nature of heat and its relationship to mechanical work, leading to the law of conservation of energy."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The field that applies the principles and methods of physics to study biological phenomena is:",
+   "options": [
+    "geophysics",
+    "medical physics",
+    "biophysics",
+    "astrophysics"
+   ],
+   "correct": "C",
+   "explanation": "Biophysics applies physics to biological phenomena. Geophysics applies physics to the Earth, medical physics to diagnosis and therapy, astrophysics to astronomical objects."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "X-rays, magnetic resonance imaging (MRI) and ultrasonic blood flow measurements are applications of physics in:",
+   "options": [
+    "geology",
+    "medical physics",
+    "engineering",
+    "chemistry"
+   ],
+   "correct": "B",
+   "explanation": "Diagnostics and medical therapy such as x-rays, MRI and ultrasonic measurements belong to medical physics."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following everyday devices works on principles of physics?",
+   "options": [
+    "Refrigerator",
+    "Radio",
+    "Television",
+    "All of the above"
+   ],
+   "correct": "D",
+   "explanation": "The book lists cars, airplanes, refrigerators, radios and televisions among devices whose working principles rely on physics, so all of the above is correct."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A good scientific theory is one which is",
+   "options": [
+    "simple (less complex), has a wide scope, and is accurate and consistent.",
+    "simple (less complex), specific in scope, and is accurate and consistent.",
+    "more complex, has a wide scope, is accurate and consistent.",
+    "more complex, specific in scope, consistent but not accurate."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Good theory: simple, wide scope, accurate and consistent.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A student wants to understand why an electric fan rotates and why it is difficult to walk on a smooth plane. These phenomena are best explained by:",
+   "options": [
+    "chemistry",
+    "physics",
+    "biology",
+    "geology"
+   ],
+   "correct": "B",
+   "explanation": "The book gives exactly these as examples of physical phenomena physics explains: rotation of an electric fan and difficulty of walking on a smooth plane (friction)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which pairing of scientist and contribution is WRONG?",
+   "options": [
+    "Galileo Galilei - falling objects fall at the same rate regardless of mass",
+    "Michael Faraday - electromagnetic induction",
+    "Marie Curie - laws of motion and gravity",
+    "Albert Einstein - theory of relativity"
+   ],
+   "correct": "C",
+   "explanation": "Laws of motion and gravity belong to Isaac Newton. Marie Curie's contribution was radioactivity (polonium and radium). The other pairings are correct."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An engineer designing a building must consider structural stability, heating, lighting and cooling. This shows physics is the foundation of:",
+   "options": [
+    "engineering",
+    "evolution",
+    "social science",
+    "literature"
+   ],
+   "correct": "A",
+   "explanation": "The book states that in architecture/engineering, physics is at the heart of structural stability, acoustics, heating, lighting and cooling for buildings."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Radioactive dating of rocks and earthquake analysis are parts of geology that rely heavily on:",
+   "options": [
+    "biology",
+    "physics",
+    "chemistry only",
+    "astronomy only"
+   ],
+   "correct": "B",
+   "explanation": "The book states parts of geology, including radioactive dating, earthquake analysis and heat transfer across Earth's surface, rely heavily on physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about classical and modern physics is correct?",
+   "options": [
+    "Classical physics began at the start of the 20th century.",
+    "Revolutionary discoveries from the beginning of the 20th century transformed classical physics into modern physics.",
+    "Modern physics ended at the end of the 19th century.",
+    "Classical physics deals only with the nuclei of atoms."
+   ],
+   "correct": "B",
+   "explanation": "Classical physics covers the Renaissance to the end of the 19th century; discoveries from the early 20th century transformed it into modern physics. A and C reverse the timeline; D describes nuclear physics."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The behaviour of the smallest particles such as electrons, protons and neutrons is studied in:",
+   "options": [
+    "classical mechanics",
+    "quantum mechanics",
+    "acoustics",
+    "thermodynamics"
+   ],
+   "correct": "B",
+   "explanation": "Within mechanics, quantum mechanics deals with the behaviour of the smallest particles, while classical mechanics deals with laws of motion of forces and physical objects."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Chemistry deals with interactions of atoms and molecules, yet it is rooted in:",
+   "options": [
+    "atomic and molecular physics",
+    "optics",
+    "acoustics",
+    "astrophysics"
+   ],
+   "correct": "A",
+   "explanation": "The book states chemistry is rooted in atomic and molecular physics, which is why physics is a foundation of chemistry."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which of the following is NOT listed in the book as a branch of physics?",
+   "options": [
+    "Mechanics",
+    "Acoustics",
+    "Astrophysics",
+    "Botany"
+   ],
+   "correct": "D",
+   "explanation": "Mechanics, acoustics and astrophysics are in the book's table of branches. Botany is the study of plants, a part of biology."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A hospital uses ultrasound to measure blood flow and MRI to image internal organs. The branch of applied physics involved, and the scientist famous for electromagnetism, are respectively:",
+   "options": [
+    "medical physics; Michael Faraday",
+    "biophysics; Isaac Newton",
+    "geophysics; Marie Curie",
+    "astrophysics; Galileo Galilei"
+   ],
+   "correct": "A",
+   "explanation": "Ultrasonic blood flow measurement and MRI are medical physics. Faraday is the scientist famous for electromagnetism. The other pairings mix up fields and scientists."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Historical Ethiopian structures such as the Obelisk of Axum and the rock-hewn churches of Lalibela have kept their balance for hundreds of years. Their survival mainly depends on principles of:",
+   "options": [
+    "optics",
+    "mechanics",
+    "acoustics",
+    "nuclear physics"
+   ],
+   "correct": "B",
+   "explanation": "Keeping balance and standing stable is about forces and motion, which is mechanics. The book uses these heritages as examples of structures whose working principles rely on physics."
+  }
+ ],
+ "id": 17
+}

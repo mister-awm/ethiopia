@@ -1,0 +1,497 @@
+{
+ "title": "Motion in a Straight Line",
+ "subject": "Physics",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 3",
+ "unitTitle": "Motion in a Straight Line",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Physics Student Textbook 2023, Unit 3 end of unit questions and problems (book pp. 54-57), answered by pika. Figure-based questions have the figure described in words in the question text. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 1. How are average velocity and instantaneous velocity related in a uniform motion?",
+   "modelAnswer": "In uniform motion the velocity is constant, so the average velocity over any time interval is equal to the instantaneous velocity at every instant. They are the same."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 2. What does the area under velocity against time graph describe in a uniform motion?",
+   "modelAnswer": "The area under a velocity-time graph gives the displacement (distance travelled in the direction of motion). For uniform motion the graph is a rectangle of height v and width t, so area = v × t = displacement."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 3. If the slope of the graph is zero in a distance against time graph, what can one conclude about the motion of the body?",
+   "modelAnswer": "The slope of a distance-time graph is the speed. Zero slope means the distance does not change with time, so the body is at rest (speed and velocity are zero)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 4. When do we say that the acceleration of a body is (a) positive? (b) negative?",
+   "modelAnswer": "(a) Acceleration is positive when the velocity increases in the chosen positive direction, i.e. the body speeds up in the direction of motion (final velocity greater than initial velocity).\n(b) Acceleration is negative when the velocity decreases, i.e. the body slows down; the acceleration is opposite to the direction of motion. This is also called deceleration or retardation."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 5. Here are three pairs of initial and final positions, respectively; along an x axis. Which pairs give a negative displacement: (a) -3 m, 5 m; (b) -3 m, -7 m; (c) 7 m, -3 m?",
+   "modelAnswer": "Displacement = final position - initial position.\n(a) 5 - (-3) = +8 m (positive)\n(b) -7 - (-3) = -4 m (negative)\n(c) -3 - 7 = -10 m (negative)\nSo pairs (b) and (c) give a negative displacement."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 6. An athlete covers a 100 m distance in 55 seconds. Calculate the average speed of the athlete.",
+   "modelAnswer": "Average speed = total distance / total time = 100 m / 55 s ≈ 1.82 m/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 7. A car moves with a steady speed of 60 km/hr for 2 hours between two towns A and B. If the average speed of the car for the round trip is 50 km/hr, then compute the speed of the car when it moves from B to A.",
+   "modelAnswer": "Distance from A to B = speed × time = 60 km/h × 2 h = 120 km. Round trip distance = 240 km. Average speed for round trip = total distance / total time, so total time = 240/50 = 4.8 h. Time for return trip = 4.8 - 2 = 2.8 h. Speed from B to A = 120 km / 2.8 h ≈ 42.9 km/h."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 8. Based on the distance against time graph of a certain car shown in the Figure below, answer the following questions. (The graph is a straight line from s = 20 m at t = 0 to s = 80 m at t = 20 s.) (a) What is the initial position of the car? Take your reference frame at the origin. (b) How fast is the car going?",
+   "modelAnswer": "(a) At t = 0 the graph starts at s = 20 m, so the initial position of the car is 20 m from the origin.\n(b) Speed = slope of the graph = change in distance / change in time = (80 - 20) m / (20 - 0) s = 60/20 = 3 m/s. The car moves at a constant speed of 3 m/s."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 9. A man riding a horse maintained an average speed of 30km/hr to cover the distance between two villages A and B in 45 minutes. How far apart are villages A and B?",
+   "modelAnswer": "45 minutes = 0.75 h. Distance = average speed × time = 30 km/h × 0.75 h = 22.5 km. The villages are 22.5 km apart."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 10. An airplane lands with an initial velocity of 70.0 m/s and then decelerates at 1.50 m/s^2 for 40.0 s. What is its final velocity?",
+   "modelAnswer": "Deceleration means acceleration a = -1.50 m/s^2. Final velocity v = u + at = 70.0 + (-1.50 × 40.0) = 70.0 - 60.0 = 10.0 m/s in the direction of motion."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 11. The following table describes the distance covered by a body moving along a straight line to north direction for the first 10 seconds. S(m): 0, 20, 40, 60, 80, 100 at t(s): 0, 2, 4, 6, 8, 10. Based on the information given in the table, (a) plot the distance against time graph using excel worksheet. (b) compute the velocity of the car. (c) plot the velocity against time graph of the car using excel worksheet. (d) determine the initial position of the car",
+   "modelAnswer": "(a) The distance-time graph is a straight line through the origin passing through (2, 20), (4, 40), (6, 60), (8, 80), (10, 100), showing uniform motion.\n(b) Velocity = change in distance / change in time = 20 m / 2 s = 10 m/s to the north (the same for every interval).\n(c) The velocity-time graph is a horizontal straight line at v = 10 m/s from t = 0 to t = 10 s, because the velocity is constant.\n(d) At t = 0, S = 0, so the initial position is 0 m (the origin/reference point)."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "Part I, 12. An athlete swims from the north end to the south end of a 50.0 m pool in 20.0 s and makes the return trip to the starting position in 22.0 s. (a) What is the athlete's average velocity for the first half of the swim? (b) What is the average velocity of the athlete for the second half of the swim? (c) What is the athlete's average velocity for the round trip?",
+   "modelAnswer": "(a) Average velocity = displacement/time = 50.0 m south / 20.0 s = 2.50 m/s towards the south.\n(b) Average velocity = 50.0 m north / 22.0 s ≈ 2.27 m/s towards the north.\n(c) For the round trip the total displacement is zero (the athlete returns to the starting position), so the average velocity for the round trip is 0 m/s, even though the average speed is not zero."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Part II, 13. A train is traveling on a straight track at a constant speed. In 80 seconds it covers a distance of 2400 meters. What is the speed of the train?",
+   "options": [
+    "30 m/s",
+    "40 m/s",
+    "60 m/s",
+    "100 m/s"
+   ],
+   "correct": "A",
+   "explanation": "Speed = distance/time = 2400 m / 80 s = 30 m/s. The other values come from wrong division."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Part II, 14. A car is traveling on a straight highway at a speed of 90 km/h. How far does the car travel in 15 minutes?",
+   "options": [
+    "50 km",
+    "30 km",
+    "22.5 km",
+    "12.5 km"
+   ],
+   "correct": "C",
+   "explanation": "15 minutes = 0.25 h. Distance = speed × time = 90 × 0.25 = 22.5 km. B would be the distance in 20 minutes; A and D use the wrong time conversion."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Part II, 15. A car accelerates from rest to a speed of 20 m/s in 10 seconds. What is the acceleration of the car during this time interval?",
+   "options": [
+    "1 m/s^2",
+    "2 m/s^2",
+    "0.5 m/s^2",
+    "5 m/s^2"
+   ],
+   "correct": "B",
+   "explanation": "Acceleration = change in velocity / time = (20 - 0)/10 = 2 m/s^2."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Part II, 16. The following figure shows the speed versus time graph of a car moving in a straight line. (Speed is constant from A to B, decreases from B to C, then increases from C to D.) Between which two points is the car experiencing uniform motion?",
+   "options": [
+    "Between B and C",
+    "Between C and D",
+    "Between A and B",
+    "Between B and C, C and D"
+   ],
+   "correct": "C",
+   "explanation": "Uniform motion means constant speed, shown by a horizontal line on a speed-time graph. That is the part from A to B. From B to C the car slows down and from C to D it speeds up, so those parts are not uniform motion."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "Part II, 17. A man walks 7 km in 2 hours and 2 km in 1 hour in the same direction. What is the man's average velocity for the whole journey?",
+   "options": [
+    "3 km/h",
+    "2 km/h in the same direction",
+    "2 km/h",
+    "3 km/h in the same direction"
+   ],
+   "correct": "D",
+   "explanation": "Average velocity = total displacement / total time = (7 + 2) km / (2 + 1) h = 3 km/h, and velocity must include direction, so D is complete. A has the right size but no direction; B and C have the wrong size."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Motion along a straight line in a specific direction is called:",
+   "options": [
+    "circular motion",
+    "rectilinear motion",
+    "oscillatory motion",
+    "random motion"
+   ],
+   "correct": "B",
+   "explanation": "The book calls motion in a straight line rectilinear motion. Circular motion follows a circle and oscillatory motion moves back and forth."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An object is said to be in motion if it:",
+   "options": [
+    "has a large mass",
+    "changes its position relative to a reference point",
+    "is very far from the origin",
+    "moves in a circle only"
+   ],
+   "correct": "B",
+   "explanation": "Motion is change of position relative to a reference point. Mass and distance from origin do not define motion."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which of the following is a scalar quantity?",
+   "options": [
+    "Displacement",
+    "Velocity",
+    "Distance",
+    "Acceleration"
+   ],
+   "correct": "C",
+   "explanation": "Distance has magnitude only, so it is scalar. Displacement, velocity and acceleration also include direction."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A student walks 400 m east and then 400 m west back to the start. Her displacement is:",
+   "options": [
+    "800 m",
+    "400 m east",
+    "0 m",
+    "400 m west"
+   ],
+   "correct": "C",
+   "explanation": "Displacement is change in position; she ends where she started, so displacement is zero. 800 m is the total distance travelled."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A bus travels 180 km in 3 hours at steady speed. Its speed is:",
+   "options": [
+    "30 km/h",
+    "60 km/h",
+    "90 km/h",
+    "540 km/h"
+   ],
+   "correct": "B",
+   "explanation": "Speed = distance/time = 180/3 = 60 km/h."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A speed of 72 km/h is equal to:",
+   "options": [
+    "10 m/s",
+    "15 m/s",
+    "20 m/s",
+    "25 m/s"
+   ],
+   "correct": "C",
+   "explanation": "To convert km/h to m/s divide by 3.6: 72/3.6 = 20 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The velocity of an object is best described as:",
+   "options": [
+    "distance divided by time",
+    "speed together with direction of motion",
+    "change in speed only",
+    "total path length"
+   ],
+   "correct": "B",
+   "explanation": "Velocity is speed with direction. A defines speed; D defines distance."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A cyclist moves 300 m north in 60 s. Her average velocity is:",
+   "options": [
+    "5 m/s north",
+    "5 m/s",
+    "0.2 m/s north",
+    "18000 m/s north"
+   ],
+   "correct": "A",
+   "explanation": "Average velocity = displacement/time = 300/60 = 5 m/s, and direction (north) must be included. B misses the direction."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Acceleration occurs whenever an object:",
+   "options": [
+    "moves at constant velocity",
+    "speeds up, slows down, or changes direction",
+    "is at rest",
+    "moves in a straight line at steady speed"
+   ],
+   "correct": "B",
+   "explanation": "The book states acceleration occurs whenever an object speeds up, slows down, or changes direction. Constant velocity means zero acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A car increases its velocity from 10 m/s to 25 m/s in 5 s. Its average acceleration is:",
+   "options": [
+    "2 m/s^2",
+    "3 m/s^2",
+    "5 m/s^2",
+    "7 m/s^2"
+   ],
+   "correct": "B",
+   "explanation": "a = (25 - 10)/5 = 15/5 = 3 m/s^2."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Uniform motion is motion along a straight line with:",
+   "options": [
+    "increasing velocity",
+    "decreasing velocity",
+    "constant velocity",
+    "zero displacement"
+   ],
+   "correct": "C",
+   "explanation": "Uniform motion has constant velocity (constant speed in a given direction), so acceleration is zero."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The slope of a position-versus-time graph at a specific time gives:",
+   "options": [
+    "acceleration",
+    "distance",
+    "instantaneous velocity",
+    "average speed only"
+   ],
+   "correct": "C",
+   "explanation": "The book states the slope of a position-time graph at a specific time gives the instantaneous velocity at that time."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "On a speed-time graph, a horizontal line represents:",
+   "options": [
+    "increasing acceleration",
+    "zero acceleration (constant speed)",
+    "the body at rest only",
+    "decreasing speed"
+   ],
+   "correct": "B",
+   "explanation": "A horizontal speed-time line means speed does not change, so acceleration is zero. It does not by itself mean the body is at rest; that needs speed = 0."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A runner covers 200 m in 25 s. Her average speed is:",
+   "options": [
+    "4 m/s",
+    "8 m/s",
+    "10 m/s",
+    "0.125 m/s"
+   ],
+   "correct": "B",
+   "explanation": "Average speed = 200/25 = 8 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "A body moves from position x = 4 m to x = -6 m along the x-axis. Its displacement is:",
+   "options": [
+    "10 m",
+    "-10 m",
+    "-2 m",
+    "2 m"
+   ],
+   "correct": "B",
+   "explanation": "Displacement = final - initial = -6 - 4 = -10 m. The negative sign shows direction opposite to the positive x-direction."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A, B and C are three points, in that order, on a straight line road with AB=40 km and BC=90 km. A woman travels from A to B at 10 km/h and then from B to C at 15 km/h. What is the average speed of the woman for the journey from A to C?",
+   "options": [
+    "25 km/h",
+    "13 km/h",
+    "5 km/h",
+    "6 km/h"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Distance 130 km, time 4+6=10 h, average 13 km/h. Not mean of speeds.",
+   "source": "Temari.et — Grade 12 Physics 2015 E.C. entrance exam version 1 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/c0b0fc64/Grade-12-Physics_2015-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2015 E.C.",
+   "topic": "Grade 9 Physics Unit 3 Motion in a Straight Line"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A car travels 60 km at 40 km/h and then another 60 km at 60 km/h in the same direction. Its average velocity for the whole journey is:",
+   "options": [
+    "50 km/h",
+    "48 km/h",
+    "52 km/h",
+    "40 km/h"
+   ],
+   "correct": "B",
+   "explanation": "Times: 60/40 = 1.5 h and 60/60 = 1 h, total 2.5 h. Average velocity = total displacement/total time = 120/2.5 = 48 km/h. A wrongly averages the two speeds."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An object moves with velocity 15 m/s east for 4 s, then 10 m/s west for 2 s. Its average velocity for the whole motion is:",
+   "options": [
+    "6.67 m/s east",
+    "5 m/s east",
+    "12.5 m/s east",
+    "2.5 m/s west"
+   ],
+   "correct": "A",
+   "explanation": "Displacement east = 15 x 4 = 60 m; displacement west = 10 x 2 = 20 m. Net displacement = 40 m east. Total time = 6 s. Average velocity = 40/6 = 6.67 m/s east. B and C wrongly average the speeds; D has the wrong direction."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The position of a body changes from x = -2 m to x = 10 m in 4 s. Its average velocity is:",
+   "options": [
+    "2 m/s",
+    "3 m/s",
+    "-3 m/s",
+    "12 m/s"
+   ],
+   "correct": "B",
+   "explanation": "Displacement = 10 - (-2) = 12 m. Average velocity = 12/4 = 3 m/s in the positive x-direction."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A train decelerates uniformly from 30 m/s to 10 m/s in 10 s. Its acceleration is:",
+   "options": [
+    "2 m/s^2",
+    "-2 m/s^2",
+    "4 m/s^2",
+    "-4 m/s^2"
+   ],
+   "correct": "B",
+   "explanation": "a = (final - initial)/time = (10 - 30)/10 = -2 m/s^2. The negative sign shows deceleration opposite to the motion."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "On a velocity-time graph, the area under the graph between two times gives the ____, and the slope gives the ____.",
+   "options": [
+    "acceleration; displacement",
+    "displacement; acceleration",
+    "speed; distance",
+    "distance; speed"
+   ],
+   "correct": "B",
+   "explanation": "Area under velocity-time graph = displacement (v × t). Slope = change in velocity/change in time = acceleration."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A body moves at a constant speed of 20 m/s for 15 s, then remains at rest for 5 s. Its average speed over the whole 20 s is:",
+   "options": [
+    "20 m/s",
+    "15 m/s",
+    "10 m/s",
+    "5 m/s"
+   ],
+   "correct": "B",
+   "explanation": "Distance covered = 20 × 15 = 300 m. Average speed = total distance/total time = 300/20 = 15 m/s. A ignores the rest time."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement is correct?",
+   "options": [
+    "Average speed can be zero for a moving body that returns to its start.",
+    "Average velocity can be zero for a body that returns to its start, even though it moved.",
+    "Distance and displacement are always equal.",
+    "Instantaneous velocity is always greater than average velocity."
+   ],
+   "correct": "B",
+   "explanation": "Returning to the start makes displacement zero, so average velocity is zero, while distance and average speed are not zero. C holds only for straight motion in one direction; D is false in uniform motion where they are equal."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A car accelerates from rest at 3 m/s^2 for 8 s. Its final velocity is:",
+   "options": [
+    "11 m/s",
+    "24 m/s",
+    "2.67 m/s",
+    "96 m/s"
+   ],
+   "correct": "B",
+   "explanation": "v = u + at = 0 + 3 × 8 = 24 m/s."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "A distance-time graph is a straight line sloping upward. This shows the body is moving with:",
+   "options": [
+    "increasing speed",
+    "constant speed",
+    "decreasing speed",
+    "zero speed"
+   ],
+   "correct": "B",
+   "explanation": "Constant slope means distance changes at a constant rate, i.e. constant speed (uniform motion). A curve would show changing speed."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Two students run the same 100 m track. Student A finishes in 12.5 s and student B in 10 s. The ratio of A's average speed to B's average speed is:",
+   "options": [
+    "5:4",
+    "4:5",
+    "1:1",
+    "2:1"
+   ],
+   "correct": "B",
+   "explanation": "A's speed = 100/12.5 = 8 m/s. B's speed = 100/10 = 10 m/s. Ratio A:B = 8:10 = 4:5. A inverts the ratio."
+  }
+ ],
+ "id": 18
+}

@@ -1,0 +1,524 @@
+{
+ "title": "Periodic Classification of Elements",
+ "subject": "Chemistry",
+ "grade": "9",
+ "category": "Review",
+ "tags": [
+  "Review",
+  "MCQ Practice",
+  "Entrance"
+ ],
+ "unit": "Grade 9 Unit 4",
+ "unitTitle": "Periodic Classification of Elements",
+ "source": "default",
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Chemistry Student Textbook 2023, Grade 9 Unit 4 review (book pp. 138-139), answered by pika. Conversions: true/false questions 1-5 kept as short answer because the book asks for reasons; the unnumbered group/period/block table converted to one short-answer question. Book heading 'PART IIV: Chalenge' is a misprint for Part III: Challenge. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions.",
+ "questions": [
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "1. Identify whether the statement is true or false and give your reason if false: The modern periodic law was proposed by Mosley.",
+   "modelAnswer": "True. Moseley showed elements should be arranged by atomic number, which is the basis of the modern periodic law: properties recur periodically when elements are arranged by increasing atomic number."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "2. Identify whether the statement is true or false and give your reason if false: Elements across a period have consecutive atomic numbers.",
+   "modelAnswer": "True. Moving one place to the right in a period increases the atomic number by one."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "3. Identify whether the statement is true or false and give your reason if false: All elements with high ionization energy also have high electron affinity.",
+   "modelAnswer": "False. Noble gases have very high ionization energy but almost no tendency to gain an electron, so their electron affinity is very low. The two properties do not always go together."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "4. Identify whether the statement is true or false and give your reason if false: As the atomic number of elements increases in the periodic table, their atomic radius also increases.",
+   "modelAnswer": "False. Across a period atomic radius decreases as atomic number increases, because the growing nuclear charge pulls electrons closer. Radius increases down a group, where new shells are added."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "5. Identify whether the statement is true or false and give your reason if false: Transition metals are found in four periods. Each corresponds to the filling of valence electrons in the 3d, 4d, 5d, and 6d orbitals.",
+   "modelAnswer": "True. The d-block (transition metals) appears in periods 4, 5, 6 and 7, corresponding to filling of the 3d, 4d, 5d and 6d subshells respectively."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "6. The periodic law states that",
+   "options": [
+    "similar properties recur periodically when elements are arranged according to increasing atomic number",
+    "similar properties recur periodically when elements are arranged according to increasing atomic weight",
+    "similar properties are everywhere on the periodic table",
+    "elements in the same period have same characteristics"
+   ],
+   "correct": "A",
+   "explanation": "The modern periodic law is based on atomic number. Arrangement by atomic weight was Mendeleev's older version and caused anomalies."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "7. Which element is most similar to Sodium",
+   "options": [
+    "Potassium",
+    "Aluminium",
+    "Oxygen",
+    "Calcium"
+   ],
+   "correct": "A",
+   "explanation": "Potassium is in the same group (Group IA) as sodium, so it has the same number of valence electrons and similar properties."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "8. Which element is most similar to Calcium?",
+   "options": [
+    "Carbon",
+    "Oxygen",
+    "Strontium",
+    "Iodine"
+   ],
+   "correct": "C",
+   "explanation": "Strontium is in the same group (Group IIA) as calcium. Carbon only shares a similar name/symbol start."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "9. Who were the two chemists that came up with the periodic law?",
+   "options": [
+    "John Dalton and Michael Faraday",
+    "Dmitri Mendeleev and Lothar Meyer",
+    "Michael Faraday and Lothar Meyer",
+    "John Dalton and Dmitri Mendeleev"
+   ],
+   "correct": "B",
+   "explanation": "Mendeleev and Lothar Meyer independently proposed periodic classification based on atomic mass and properties."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "10. The statement that is not true about electron affinity is",
+   "options": [
+    "It causes energy to be released",
+    "It causes energy to be absorbed",
+    "It is expressed in electron volts",
+    "It involves formation of an anion"
+   ],
+   "correct": "B",
+   "explanation": "When an atom gains an electron to form an anion, energy is usually released, not absorbed, so B is the untrue statement."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "11. Which of the following is Dobereiner's triad?",
+   "options": [
+    "Ne, Ca, Na",
+    "H2, N2, O2",
+    "Li, Na, K",
+    "Na, Br, Ar"
+   ],
+   "correct": "C",
+   "explanation": "Li, Na and K are a Dobereiner triad of similar elements; the atomic mass of Na is about the average of Li and K."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "12. Write the period number, group number and block of the element having atomic number 42.",
+   "options": [
+    "5, 5, d",
+    "5, 6, d",
+    "5, 2, d",
+    "5, 15, p"
+   ],
+   "correct": "B",
+   "explanation": "Element 42 is molybdenum, configuration ending in 4d: period 5, group 6, d-block."
+  },
+  {
+   "type": "mcq",
+   "section": "Review",
+   "text": "13. X, Y and Z are three consecutive elements. X on addition of one electron and Y on addition of two electrons become isoelectronic with element Z. Which of the following is the correct property of Element Y?",
+   "options": [
+    "Atomic number of Y is higher than atomic number of Z.",
+    "Atomic number of Y is higher than atomic number of X.",
+    "Element Y is placed in periodic table at left side of element X if both are in same period.",
+    "None of these"
+   ],
+   "correct": "C",
+   "explanation": "X has one electron fewer than Z and Y has two fewer, so the order by atomic number is Y, X, Z. Y therefore sits to the left of X in the same period."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "To which group, period, and sublevel block do the following elements belong? Magnesium; Phosphorous; Krypton; Manganese; Gold; Potassium",
+   "modelAnswer": "Magnesium: Group IIA (2), Period 3, s-block. Phosphorus: Group VA (15), Period 3, p-block. Krypton: Group VIIIA (18), Period 4, p-block. Manganese: Group VIIB (7), Period 4, d-block. Gold: Group IB (11), Period 6, d-block. Potassium: Group IA (1), Period 4, s-block."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "14. Briefly describe the significance of Mendeleev's periodic table.",
+   "modelAnswer": "He arranged elements by atomic mass into groups of similar properties, left gaps for undiscovered elements and predicted their properties accurately (for example gallium and germanium), and corrected some atomic masses. It showed properties recur periodically."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "15. What is Moseley's contribution to the modern periodic table?",
+   "modelAnswer": "Moseley showed that atomic number, not atomic mass, is the fundamental property of an element. Arranging by atomic number removed the anomalies in Mendeleev's table and gave the modern periodic law."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "16. Describe the general layout of a modern periodic table.",
+   "modelAnswer": "Elements are arranged by increasing atomic number in horizontal rows called periods (7) and vertical columns called groups (18). Metals are on the left and centre, nonmetals on the right, metalloids along the boundary; the d-block transition metals are in the middle and the f-block lanthanides and actinides are placed below."
+  },
+  {
+   "type": "short",
+   "section": "Review",
+   "text": "17. What is the most important relationship among elements in the same group in the periodic table?",
+   "modelAnswer": "They have the same number of valence electrons, so they have similar chemical properties."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Elements in the same period have the same number of",
+   "options": [
+    "valence electrons",
+    "electron shells",
+    "protons",
+    "neutrons"
+   ],
+   "correct": "B",
+   "explanation": "Period number equals the number of occupied shells. Valence electrons are the same down a group."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which group contains the noble gases?",
+   "options": [
+    "Group IA",
+    "Group VIIA",
+    "Group VIIIA",
+    "Group IIA"
+   ],
+   "correct": "C",
+   "explanation": "Noble gases with full outer shells are in Group VIIIA (18)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Atomic radius generally decreases across a period because",
+   "options": [
+    "more shells are added",
+    "nuclear charge increases and pulls electrons closer",
+    "electrons are lost",
+    "mass decreases"
+   ],
+   "correct": "B",
+   "explanation": "Protons increase while electrons enter the same shell, so attraction strengthens and the atom shrinks."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The most electronegative element is",
+   "options": [
+    "oxygen",
+    "chlorine",
+    "fluorine",
+    "caesium"
+   ],
+   "correct": "C",
+   "explanation": "Fluorine has electronegativity 4.0, the highest. Caesium is among the least electronegative."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An element with configuration 2,8,2 belongs to",
+   "options": [
+    "Group IIA, Period 3",
+    "Group IA, Period 2",
+    "Group IIA, Period 2",
+    "Group VIIIA, Period 3"
+   ],
+   "correct": "A",
+   "explanation": "Two valence electrons give Group IIA; three shells give Period 3 (magnesium)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Ionization energy is the energy needed to",
+   "options": [
+    "add an electron to an atom",
+    "remove an electron from an atom",
+    "melt a metal",
+    "break a molecule"
+   ],
+   "correct": "B",
+   "explanation": "Ionization energy removes an electron from a gaseous atom to form a positive ion."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which element is a halogen?",
+   "options": [
+    "Sodium",
+    "Chlorine",
+    "Calcium",
+    "Helium"
+   ],
+   "correct": "B",
+   "explanation": "Chlorine is in Group VIIA, the halogens."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Down a group, ionization energy generally",
+   "options": [
+    "increases",
+    "decreases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct": "B",
+   "explanation": "Outer electrons are farther from the nucleus and more shielded, so they are easier to remove."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The s-block elements are in groups",
+   "options": [
+    "IA and IIA",
+    "IIIA to VIIIA",
+    "IB to VIIIB",
+    "only VIIIA"
+   ],
+   "correct": "A",
+   "explanation": "Groups IA and IIA fill the s subshell."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Mendeleev arranged elements mainly by",
+   "options": [
+    "atomic number",
+    "atomic mass",
+    "electronegativity",
+    "density"
+   ],
+   "correct": "B",
+   "explanation": "Mendeleev used increasing atomic mass; atomic number came later with Moseley."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which is a metalloid?",
+   "options": [
+    "Iron",
+    "Silicon",
+    "Sulfur",
+    "Potassium"
+   ],
+   "correct": "B",
+   "explanation": "Silicon lies on the metal-nonmetal boundary and shows intermediate properties."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "An element in Period 4, Group VIIA has valence electrons numbering",
+   "options": [
+    "4",
+    "7",
+    "17",
+    "2"
+   ],
+   "correct": "B",
+   "explanation": "Group VIIA elements have 7 valence electrons (for example bromine)."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Electron affinity is greatest (most energy released) generally for",
+   "options": [
+    "alkali metals",
+    "noble gases",
+    "halogens",
+    "alkaline earth metals"
+   ],
+   "correct": "C",
+   "explanation": "Halogens need one electron to complete their octet, so they attract an added electron strongly."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "The law of octaves was proposed by",
+   "options": [
+    "Dobereiner",
+    "Newlands",
+    "Moseley",
+    "Dalton"
+   ],
+   "correct": "B",
+   "explanation": "Newlands noticed every eighth element had similar properties."
+  },
+  {
+   "type": "mcq",
+   "section": "MCQ Practice",
+   "text": "Which pair is in the same group?",
+   "options": [
+    "Na and Mg",
+    "Cl and Br",
+    "O and F",
+    "Ca and K"
+   ],
+   "correct": "B",
+   "explanation": "Chlorine and bromine are both halogens in Group VIIA."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which statement below CORRECTLY describes periodicity? Periodicity is",
+   "options": [
+    "a row in the Periodic Table which contains elements with same number of shells.",
+    "a regular repetition of chemical and physical properties in the Periodic Table.",
+    "a column in the Periodic Table which contains elements with similar chemical properties.",
+    "a measure of electronegativity which runs from least electronegative to most electronegative elements."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Abrari past-paper bank (unofficial reconstruction)). Periodicity is the regular repetition of properties across periods. A row is a period and a column is a group.",
+   "source": "Abrari unofficial EUEE past-paper bank, Chemistry 2017 E.C. (site states unofficial reconstruction, not official EAES paper/key)",
+   "sourceUrl": "https://abrari.app/papers/chemistry-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Chemistry Unit 4 Periodic Classification of Elements"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Element X has atomic number 20. Its group, period and block are",
+   "options": [
+    "IIA, 4, s",
+    "IA, 4, s",
+    "IIA, 3, p",
+    "VIIIA, 4, p"
+   ],
+   "correct": "A",
+   "explanation": "Calcium: configuration 2,8,8,2, so Group IIA, Period 4, s-block."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which order of atomic radius is correct?",
+   "options": [
+    "Na > Mg > Al",
+    "Al > Mg > Na",
+    "Mg > Na > Al",
+    "Na > Al > Mg"
+   ],
+   "correct": "A",
+   "explanation": "Radius decreases across Period 3 from sodium to aluminium."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An element forms an oxide X2O and a chloride XCl. X most likely belongs to",
+   "options": [
+    "Group IIA",
+    "Group IA",
+    "Group VIIA",
+    "Group VIIIA"
+   ],
+   "correct": "B",
+   "explanation": "X forms X+ ions (one Cl- balances it), like Group IA metals."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which element has the highest first ionization energy?",
+   "options": [
+    "Na",
+    "Mg",
+    "Cl",
+    "Ar"
+   ],
+   "correct": "D",
+   "explanation": "Argon, a noble gas with a full shell, holds its electrons most tightly among these."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "The diagonal relationship is shown by which pair?",
+   "options": [
+    "Li and Mg",
+    "Na and K",
+    "Be and Ca",
+    "B and C"
+   ],
+   "correct": "A",
+   "explanation": "Lithium (Period 2) resembles magnesium (Period 3, next group) diagonally."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "An element with configuration 2,8,18,5 is in",
+   "options": [
+    "Group VA, Period 4, p-block",
+    "Group VA, Period 3, p-block",
+    "Group IIIA, Period 4, d-block",
+    "Group VIIA, Period 4, p-block"
+   ],
+   "correct": "A",
+   "explanation": "Five valence electrons (Group VA), four shells (Period 4), p-block (arsenic)."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Which statement about transition metals is correct?",
+   "options": [
+    "They are in the s-block",
+    "They form coloured compounds and variable oxidation states",
+    "They are all gases",
+    "They have full d subshells only"
+   ],
+   "correct": "B",
+   "explanation": "Transition (d-block) metals commonly show variable oxidation states and coloured ions."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "If element A is in Group IIA and element B is in Group VIIA, the compound they form is likely",
+   "options": [
+    "AB",
+    "AB2",
+    "A2B",
+    "A2B7"
+   ],
+   "correct": "B",
+   "explanation": "A forms A2+ and B forms B-, so two B- are needed: AB2, like CaCl2."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Electronegativity generally increases",
+   "options": [
+    "down a group and left to right",
+    "up a group and left to right",
+    "down a group and right to left",
+    "only down a group"
+   ],
+   "correct": "B",
+   "explanation": "Electronegativity rises towards fluorine: up groups and across periods to the right."
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance-style",
+   "text": "Moseley's work resolved the anomaly of which pair in Mendeleev's table?",
+   "options": [
+    "Na and K",
+    "Ar and K",
+    "Li and Be",
+    "F and Cl"
+   ],
+   "correct": "B",
+   "explanation": "Argon (mass about 40) comes before potassium (mass about 39) by atomic number, fixing the mass-order problem."
+  }
+ ],
+ "id": 14
+}
