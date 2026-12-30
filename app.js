@@ -27,7 +27,7 @@
 // ============================================================
 "use strict";
 const CATEGORIES=["Review","Exercise","Exam","Entrance","MCQ Practice"];
-const SUBJECTS=["Biology","Chemistry","Physics","Maths","English","Agriculture","Geography","History","Economics","Citizenship","IT","HPE","Scholastic Aptitude","Other"];
+const SUBJECTS=["Maths","Physics","Chemistry","Biology","English","Other"];
 const GRADES=["9","10","11","12","Entrance"];
 const LETTERS=["A","B","C","D"];
 const CUSTOM_KEY="misterExamCustomQuizzes";
@@ -369,7 +369,7 @@ async function loadCoverage(){
     coverage=await r.json();
   }catch(e){
     coverageError="Coverage map could not load (offline or file opened directly). Your ready quizzes below still work.";
-    coverage={totalCourses:42,totalUnits:328,readyUnits:2,readyQuestions:30,courses:[],entrance:{streams:{Natural:["English","Maths","Scholastic Aptitude","Physics","Chemistry","Biology"],Social:["English","Maths","Scholastic Aptitude","Geography","History","Economics"]}}};
+    coverage={totalCourses:16,totalUnits:100,readyUnits:29,readyQuestions:1388,courses:[],entrance:{streams:{"Natural Science":["Maths","Physics","Chemistry","Biology"]}}};
   }
 }
 async function loadUnitQuiz(course,unit){
@@ -433,7 +433,7 @@ function renderHome(){
    '<div class="toolbar"><button class="btn primary" data-nav="entrance">🎓 Entrance practice</button><button class="btn" data-nav="coverage">📚 All Review coverage map</button><button class="btn" data-nav="ai">✨ Ask AI Tutor</button></div>'+
    (coverageError?'<p class="error">'+esc(coverageError)+"</p>":"")+
    "<h2>2. Subject — Grade "+esc(selectedGrade)+"</h2>"+
-   (courses.length?'<div class="grid">'+courses.map(c=>'<button class="card tap-card" data-subject="'+esc(c.slug)+'"><h3>'+esc(c.subject)+'</h3><p class="muted">'+c.units.length+" units · "+readyCount(c)+" ready · "+questionCount(c)+' questions</p><span class="badge '+(readyCount(c)?"ready":"coming")+'">'+(readyCount(c)?readyCount(c)+" ready":"Coming soon")+"</span></button>").join("")+"</div>"
+   (courses.length?'<div class="grid">'+courses.map(c=>'<button class="card tap-card subject-card subj-'+esc(c.slug)+'" data-subject="'+esc(c.slug)+'"><h3>'+esc(c.subject)+'</h3><p class="muted">'+c.units.length+" units · "+readyCount(c)+" ready · "+questionCount(c)+' questions</p><span class="badge '+(readyCount(c)?"ready":"coming")+'">'+(readyCount(c)?readyCount(c)+" ready":"Coming soon")+"</span></button>").join("")+"</div>"
      :'<div class="grid">'+ready.map(quizCard).join("")+"</div>")+
    "<h2 style='margin-top:26px'>Ready now</h2>"+(ready.length?'<div class="grid">'+ready.map(quizCard).join("")+"</div>":'<div class="card empty">No ready quizzes yet. Add one in Manage.</div>')
   );
@@ -451,7 +451,7 @@ function renderUnits(){
     const q=searchText.toLowerCase();
     const units=c.units.filter(u=>!q||u.title.toLowerCase().includes(q)||String(u.n)===q);
     document.getElementById("unit-list").innerHTML=units.length?units.map(u=>
-      '<button class="card tap-card unit-row" data-unit="'+u.n+'"><span class="unit-num">'+u.n+'</span><span class="grow"><h3>'+esc(u.title)+'</h3><span class="muted small">Unit '+u.n+" · Review"+(u.questions?" · "+u.questions+" questions":"")+'</span></span><span class="badge '+(u.status==="ready"?"ready":"coming")+'">'+(u.status==="ready"?"Ready":"Coming soon")+"</span></button>").join("")
+      '<button class="card tap-card unit-row subj-'+esc(c.slug)+'" data-unit="'+u.n+'"><span class="unit-num">'+u.n+'</span><span class="grow"><h3>'+esc(u.title)+'</h3><span class="muted small">Unit '+u.n+" · Review"+(u.questions?" · "+u.questions+" questions":"")+'</span></span><span class="badge '+(u.status==="ready"?"ready":"coming")+'">'+(u.status==="ready"?"Ready":"Coming soon")+"</span></button>").join("")
       :'<div class="card empty"><h3>No unit matches</h3><p class="muted">Try another word, or clear the search.</p><button class="btn" id="clear-search">Clear search</button></div>';
     document.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>openUnit(c,c.units[Number(b.dataset.unit)-1]));
     const cs=document.getElementById("clear-search"); if(cs)cs.onclick=()=>{searchText="";renderUnits()};
@@ -499,11 +499,11 @@ function renderCoverage(){
   const cc=document.getElementById("cov-clear"); if(cc)cc.onclick=()=>{coverageFilter={grade:"All",status:"All",q:""};renderCoverage()};
 }
 function renderEntrance(){
-  const streams=coverage&&coverage.entrance?coverage.entrance.streams:{Natural:[],Social:[]};
+  const streams=coverage&&coverage.entrance?coverage.entrance.streams:{"Natural Science":[]};
   const custom=allQuizzes().filter(q=>q.category==="Entrance"||q.tags.includes("Entrance"));
   shell(crumbs([{label:"Entrance"}])+"<h1>Entrance practice</h1>"+
    "<p class='muted'>Collected past entrance questions, organised by subject, every answer verified and labelled with its source and year. Entrance-style questions inside each unit are written in entrance format — the two are never mixed up.</p>"+
-   Object.keys(streams).map(stream=>"<h2>"+esc(stream)+" stream</h2><div class='grid'>"+streams[stream].map(sub=>{
+   Object.keys(streams).map(stream=>"<h2>"+esc(stream)+"</h2><div class='grid'>"+streams[stream].map(sub=>{
      const mine=custom.filter(q=>q.subject===sub);
      return '<article class="card"><h3>'+esc(sub)+'</h3><p class="muted">'+(mine.length?mine.length+" set(s) ready":"No verified paper yet")+'</p><span class="badge '+(mine.length?"ready":"coming")+'">'+(mine.length?"Ready":"Coming soon")+"</span></article>"}).join("")+"</div>").join("")+
    (custom.length?"<h2>Ready entrance sets</h2><div class='grid'>"+custom.map(quizCard).join("")+"</div>":

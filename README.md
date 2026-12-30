@@ -41,7 +41,7 @@ app.js              the whole app, organised in commented sections:
 quizzes.js          built-in sets: starter quizzes + collected entrance
                     questions by subject (Maths/Physics/Chemistry/Biology)
 data/
-  index.json        coverage map: 42 courses, 328 units (Grades 9–12),
+  index.json        coverage map: 16 courses, 100 units (Grades 9–12, Maths/Physics/Chemistry/Biology only),
                     each unit status ready|coming, question count, path
   g9/ g10/ g11/ g12/
     {subject}/u{nn}.json   one ready unit's questions (lazy-loaded)
