@@ -322,6 +322,91 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "A ball is thrown upwards with an initial velocity of 15 m/s. How high will it go? (Assume g = 10 m/s²)",
+   "options": [
+    "12 Meters",
+    "11.25 meters",
+    "225 meters",
+    "14.18 meters"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). h = u²/2g = 225/20 = 11.25 m.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is true for an object in uniformly accelerated motion?",
+   "options": [
+    "The object moves at constant speed",
+    "The object's velocity changes by the same amount in each time interval",
+    "The object's acceleration is zero",
+    "The object moves in a straight line with zero velocity"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Constant acceleration means equal Δv in equal times.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The coordinate of a particle in meters is given by x(t) = 18t - 3t², where the time t is in seconds. At what value t will the particle become momentarily at rest?",
+   "options": [
+    "6 sec",
+    "4 sec",
+    "3 sec",
+    "0 sec"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). v = 18 - 6t = 0 gives t = 3 s.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A stone dropped from rest at a height h takes time t to reach the ground. If it were dropped from height 9h, the time to reach the ground is:",
+   "options": [
+    "2t",
+    "4t",
+    "t",
+    "3t"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). t ∝ √h, so √9 = 3 times longer.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements is correct about a uniformly accelerated motion?",
+   "options": [
+    "The acceleration is constant.",
+    "The velocity is constant.",
+    "The displacement increases at a uniform rate.",
+    "The speed is constant but the direction is changing."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Uniform acceleration = constant acceleration.",
+   "source": "Temari.et — Grade 12 Physics 2017 E.C. entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/b1cae828/Grade-12-Physics_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Physics Unit 2 Uniformly Accelerated Motion"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A train accelerates uniformly from rest to 30 m/s in 10 s, travels at 30 m/s for 20 s, then decelerates uniformly to rest in 10 s. The average speed for the whole journey is:",
    "options": [

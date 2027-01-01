@@ -3,40 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ethiopian Grades 9-12 Maths, Physics, Chemistry and Biology: book review questions, MCQ practice and collected entrance questions, organised by unit.">
+<meta name="description" content="Ethiopian Grades 9-12 Maths, Physics, Chemistry and Biology: book review questions, MCQ practice and collected entrance questions by year, organised by unit.">
 <title>Mister's Exam Website</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
-  <button class="brand" data-nav="home" aria-label="Home"><span class="brand-mark" aria-hidden="true">✓</span><span>Exam Website</span></button>
+  <button type="button" class="brand" data-nav="home" aria-label="Exam Website home">
+    <span class="brand-mark" data-icon="book" aria-hidden="true"></span>
+    <span>Exam Website</span>
+  </button>
   <nav class="topnav" aria-label="Main">
-    <button data-nav="home">Home</button>
-    <button data-nav="coverage">All Review</button>
-    <button data-nav="entrance">Entrance</button>
-    <button data-nav="manage">Manage</button>
-    <button data-nav="ai">✨ AI Tutor</button>
-    <button id="motion-toggle" aria-label="Motion setting">Motion: On</button>
-    <button id="theme-toggle" aria-label="Switch dark or light theme">🌙</button>
+    <button type="button" data-nav="home"><span data-icon="home" aria-hidden="true"></span><span>Home</span></button>
+    <button type="button" data-nav="entrance"><span data-icon="target" aria-hidden="true"></span><span>Entrance</span></button>
+    <button type="button" data-nav="manage"><span data-icon="layers" aria-hidden="true"></span><span>Manage</span></button>
+    <button type="button" data-nav="ai"><span data-icon="spark" aria-hidden="true"></span><span>AI Tutor</span></button>
+    <button type="button" id="theme-toggle" aria-label="Switch to dark theme"><span data-icon="moon" aria-hidden="true"></span><span class="theme-label">Dark</span></button>
   </nav>
 </header>
 <main id="app" class="container" aria-live="polite">
-  <div class="skeleton" aria-label="Loading"><i></i><i></i><i></i></div>
+  <div class="loading" role="status"><p>Loading exam practice…</p><div class="skeleton" aria-hidden="true"><i></i><i></i><i></i></div></div>
   <noscript><p class="card">This exam website needs JavaScript turned on.</p></noscript>
 </main>
 <footer class="footer">
-  <p>Your own quizzes and settings stay in this browser. No history is kept.</p>
-  <p>AI Tutor: offline help needs no key. Live AI uses your own key, saved only in this browser — never share it.</p>
+  <p>Maths · Physics · Chemistry · Biology — Grades 9–12. No history is kept.</p>
 </footer>
-<nav class="bottomnav" aria-label="Mobile">
-  <button data-nav="home"><span aria-hidden="true">🏠</span><small>Home</small></button>
-  <button data-nav="coverage"><span aria-hidden="true">📚</span><small>Review</small></button>
-  <button data-nav="entrance"><span aria-hidden="true">🎓</span><small>Entrance</small></button>
-  <button data-nav="manage"><span aria-hidden="true">🛠</span><small>Manage</small></button>
-  <button data-nav="ai"><span aria-hidden="true">✨</span><small>AI Tutor</small></button>
-  <span class="nav-indicator" aria-hidden="true"></span>
+<nav class="bottomnav" aria-label="Main">
+  <button type="button" data-nav="home"><span data-icon="home" aria-hidden="true"></span><small>Home</small></button>
+  <button type="button" data-nav="entrance"><span data-icon="target" aria-hidden="true"></span><small>Entrance</small></button>
+  <button type="button" data-nav="manage"><span data-icon="layers" aria-hidden="true"></span><small>Manage</small></button>
+  <button type="button" data-nav="ai"><span data-icon="spark" aria-hidden="true"></span><small>AI Tutor</small></button>
 </nav>
-<button class="ai-fab" data-nav="ai" aria-label="Open AI Tutor">✨ AI</button>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="quizzes.js"></script>
 <script src="app.js"></script>

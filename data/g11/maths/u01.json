@@ -315,6 +315,312 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "The solution set of the equation 5|2x-1| - 3|4x+5| = 2 is equal to:",
+   "options": [
+    "{6/11}",
+    "{-11, -9, -6/11}",
+    "{}",
+    "{-9, -6/11}"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Checking the three sign intervals gives x=-9 and x=-6/11; both satisfy the original equation.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 4 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-4",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Given relation R = {(x,y): y > x-2, y > -x-2, y ≤ 4}. Which is the domain and range of R respectively?",
+   "options": [
+    "(-6,6) and (-2,4]",
+    "(-2,4] and (-6,6)",
+    "[-6,6] and (-2,4)",
+    "(-2,4) and (-6,6)"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Region is above the V with vertex (0,-2) and at/below y=4; at y=4, -6<x<6, and -2<y≤4.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 4 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-4",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The solution set of the equation |7 - (x+2)| + |3x-3| = 0 is equal to:",
+   "options": [
+    "{-1,2}",
+    "{}",
+    "{-7/4, 1/2}",
+    "{1/2, 7/4}"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Both terms must be zero: x=5 and x=1 at once, impossible, so the set is empty.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 3 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-3",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the domain of the function f(x) = √(3 - x²)?",
+   "options": [
+    "[√3, ∞)",
+    "[−√3, √3]",
+    "[-3, 3]",
+    "(-∞, √3] ∪ [√3, ∞)"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Need 3-x²≥0, i.e. x²≤3, so -√3≤x≤√3.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. social science stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "If x < 0, then, the simplest form of f(x) = (4x + 10|x|)/(2x) is equal to:",
+   "options": [
+    "3",
+    "7",
+    "-3",
+    "-7"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). For x<0, |x|=-x, so (4x-10x)/(2x)=-3.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 2 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following intervals is the solution set of the inequality |2 - x| < 8?",
+   "options": [
+    "(-10,6)",
+    "(-6,10)",
+    "(-8,8)",
+    "(-6,12)"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). -8<2-x<8 gives -10<-x<6, and reversing signs gives -6<x<10.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 2 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is false about the relation R = {(x,y) | x,y ∈ R, y ≤ -x² + 4 and y ≥ 2x - 4}?",
+   "options": [
+    "Domain of R is [-4,2]",
+    "Range of R is [-12,4]",
+    "p(2,1) is a point on the graph of R⁻¹",
+    "Range of R⁻¹ [-4,4]"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Curves meet at x=-4 and x=2, so domain is [-4,2] and range of R⁻¹ equals that domain, not [-4,4]; D is false as printed.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 2 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is equal to f(x) = √((x - 1)²), for every x ∈ R?",
+   "options": [
+    "g(x) = x + 1",
+    "g(x) = x - 1",
+    "g(x) = |x - 1|",
+    "g(x) = |x| + 1"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). √(u²)=|u| for every real u, so f(x)=|x-1|.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 2 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The domain and range of the function f(x) = 2x^(2/3) are respectively",
+   "options": [
+    "R and R",
+    "[0,∞) and R",
+    "R and [0,∞)",
+    "[0,∞) and [0,∞)"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). x^(2/3)=(∛x)² is defined for all reals and is never negative.",
+   "source": "Temari.et — Grade 12 Mathematics 2017 E.C. version 2 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2017-version-2",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Consider the greatest integer function defined by f(x) = [x - 1]. Which of the following sets is the domain of f?",
+   "options": [
+    "The set of rational numbers.",
+    "The set of integers.",
+    "The set of real numbers.",
+    "The set of natural numbers."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). The greatest-integer function is defined for every real input.",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. round 1 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the solution set for |x² - 5| = 4?",
+   "options": [
+    "{-3,-1,1,3}",
+    "{-3,-2,1,3}",
+    "{-1,1}",
+    "{-1,1}"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). x²-5=4 gives x=±3; x²-5=-4 gives x=±1. Note options C and D are printed identically in the source (both incorrect).",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. version 4 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018-version-4",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the solution set of 1 - 2|x+2| = 6?",
+   "options": [
+    "{}",
+    "{1/2,9/2}",
+    "{5,9}",
+    "{-4}"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). It would need |x+2|=-5/2, impossible.",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. version 6 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018-version-6",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The solution set of |5 - 3x| + 9 > 17 is:",
+   "options": [
+    "(-∞, -1] ∪ [13/3, ∞)",
+    "(-∞, 13/3) ∪ (-1, ∞)",
+    "(-1, ∞)",
+    "(-∞, -1) ∪ (13/3, ∞)"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). |5-3x|>8 gives 5-3x>8 (x<-1) or 5-3x<-8 (x>13/3), endpoints excluded.",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. version 6 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018-version-6",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The solution set of |2x+1| = x-7 is",
+   "options": [
+    "{-8,-2}",
+    "{-8,2}",
+    "{8,2}",
+    "{}"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Candidates x=-8 and x=2 both make x-7 negative, so neither works; empty set.",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. version 1 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018-version-1",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "If f(x) = √(x + 2)/(x + 2) and g(x) = 1/x - 2 then what is the value of f(g(x)) for all x > 0?",
+   "options": [
+    "√x - 2",
+    "√x + 2",
+    "√x",
+    "1/√x"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). g(x)+2=1/x, so f(g(x))=√(1/x)/(1/x)=√x for x>0.",
+   "source": "Temari.et — Grade 12 Mathematics 2015 E.C. both streams (version 1) entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is Not the property of f(x) = x^(2/5)?",
+   "options": [
+    "f(xy) = f(x)f(y)",
+    "decreasing on (-∞,0]",
+    "the range is real number",
+    "the graph is symmetric with respect to the y-axis"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). x^(2/5)=(fifth root of x)² is never negative; range is [0,∞), not all reals. The other three hold.",
+   "source": "Temari.et — Grade 12 Mathematics 2015 E.C. both streams (version 1) entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is true about a function f defined by f(x) = √(1/(5x-7))?",
+   "options": [
+    "Domain of f is {x ∈ R | x ≥ 7}.",
+    "Range of f is {f(x) ∈ R | f(x) ≥ 1}.",
+    "Range of f is {f(x) ∈ R | f(x) > 0}.",
+    "Domain of f is {x ∈ R | x ≥ 7/5}."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). Need 5x-7>0 (x>7/5, endpoint excluded, so D is false); values are all positive numbers.",
+   "source": "Temari.et — Grade 12 Mathematics 2015 E.C. social science stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2015-social",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is true about the signum function, f(x) = sgn x?",
+   "options": [
+    "Its domain is the set of real numbers",
+    "Its range is the set of real numbers",
+    "Its domain is {-1, 0, 1}",
+    "Its range is [0, ∞)"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). sgn is defined for all reals; its range is {-1,0,1}.",
+   "source": "Temari.et — Grade 12 Mathematics 2014 E.C. social science stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2014-social",
+   "year": "2014 E.C.",
+   "topic": "Grade 11 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "If f(x) = x^2 + 1 and g(x) = 2x - 1, then (f o g)(x) equals:",
    "options": [

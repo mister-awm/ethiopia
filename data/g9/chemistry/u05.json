@@ -806,6 +806,57 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following descriptions of the property of a covalent compound is CORRECT?",
+   "options": [
+    "Covalent compounds have low melting and boiling points.",
+    "Most covalent compounds are solids at room temperature.",
+    "Most covalent compounds are soluble in water.",
+    "Covalent compounds are non-volatile."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Simple molecular covalent compounds have weak intermolecular forces, so low melting/boiling points (giant covalent structures are the exception).",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is CORRECT about the formation of a covalent bond? A covalent bond is formed",
+   "options": [
+    "between positively and negatively charged ions.",
+    "between mobile and stationary electrons.",
+    "by the sharing of valence electrons.",
+    "by the transfer of valence electrons."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Covalent bonds form by sharing valence electron pairs.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the CORRECT Lewis electron -dot symbol of MgO? (Atomic number: Mg = 12 and O = 8)",
+   "options": [
+    "Mg+ : .. O : .. 2-",
+    "Mg+2 : .. O : .. -",
+    "Mg+ : .. O : .. -",
+    "Mg+2 : .. O : .. 2-"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Mg transfers two electrons to O, giving Mg2+ and O2- with an octet. Dot notation as printed in source.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2016 E.C. (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 5 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "Elements A (2,8,1) and B (2,8,7) combine. The compound and bond type are",
    "options": [

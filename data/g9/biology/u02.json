@@ -450,6 +450,74 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is the feature of kingdom Monera? Its members are",
+   "options": [
+    "unicellular without separated nucleus.",
+    "multicellular with cell walls.",
+    "mainly autotrophic and saprophytic.",
+    "reproduced by hypha formation."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Monera are unicellular prokaryotes with no membrane-bound nucleus.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following plant species is endemic to Ethiopia?",
+   "options": [
+    "Percica papaya",
+    "Eucaliprus globulose",
+    "Aurocaria baramuleta",
+    "Guizotia abyssinica"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Guizotia abyssinica (noug/niger seed) originated in the Ethiopian highlands; the others are introduced. Option spellings as in source.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A biology teacher provided common names of three organisms; human being, dog and housefly to his students to write the correct scientific names of each organism. In which of the following ways should the students write the correct scientific names, respectively?",
+   "options": [
+    "Homo Sapiens, Canis Familiaris and Musca Domestica",
+    "Homo sapiens, Canis familiaris and Musca domestica",
+    "homo sapiens, Canis familiaris and Musca domestica",
+    "Homo sapiens, Canis familiaris and musca domestica"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Genus capitalised, species lower-case: Homo sapiens, Canis familiaris, Musca domestica.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following plants is NOT endemic to Ethiopia?",
+   "options": [
+    "Noug",
+    "Enset",
+    "Zigba",
+    "Mango"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Mango introduced from southern Asia; noug/enset/zigba are Ethiopian flora in textbook.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 9 Biology Unit 2 Characteristics and Classification of Organisms"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "Two organisms belong to the same genus but different species. They must also belong to the same",
    "options": [

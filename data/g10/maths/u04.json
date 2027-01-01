@@ -465,6 +465,40 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "The radian measure of an angle of 120° is equal to:",
+   "options": [
+    "2π/3",
+    "4π/3",
+    "π/2",
+    "π/4"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). 120×π/180=2π/3 radians.",
+   "source": "Temari.et — Grade 12 Mathematics 2014 E.C. natural science stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2014",
+   "year": "2014 E.C.",
+   "topic": "Grade 10 Maths Unit 4 Trigonometric Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is NOT true about the function f(x) = tan⁻¹x?",
+   "options": [
+    "The line x = -π/2 is a vertical asymptote to the graph of f.",
+    "The graph of f is the image of the graph of y = tan x after it is reflected with respect to the line y = x.",
+    "The graph of f intersects the x-axis at (0, 0).",
+    "The line y = π/2 is a horizontal asymptote to the graph of f."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). tan⁻¹x is defined on all reals with horizontal asymptotes y=±π/2 and no vertical asymptote.",
+   "source": "Temari.et — Grade 12 Mathematics 2016 E.C. natural science stream entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Maths Unit 4 Trigonometric Functions"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "The solutions of sin theta = sqrt(3)/2 for 0 <= theta < 360 degrees are:",
    "options": [

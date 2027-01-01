@@ -424,6 +424,227 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Assume your friend has a blood type that has no antigen on his red blood cells but produces antibodies A and B, loses blood due to a car accident. If blood transfision is necessary to save his life, your friend can receive blood from someone with",
+   "options": [
+    "blood type AB.",
+    "blood type O.",
+    "blood type B.",
+    "blood type A."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). No A/B antigens plus anti-A and anti-B antibodies is type O, which can receive red cells only from type O.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A man eats only vegetables, beans, banana and orange for one week continuously in his lunch and dinner. For this man, what nutrients are most likely missed in his meal to be a balanced diet?",
+   "options": [
+    "Carbohydrates",
+    "Lipids",
+    "Proteins",
+    "Minerals"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Beans give protein, fruit/vegetables carbohydrate, vitamins, minerals; little fat/oil, so lipids are missed.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is correct about the process of digestion or absorption of food in the small intestine?",
+   "options": [
+    "Proteins are converted into amino acids by the action of hydrochloric acid and amylase.",
+    "Bile emulsifies fats to increase the surface area to make it easier for lipase.",
+    "Water is reabsorbed into the small intestine and metabolic wastes are excreted.",
+    "Glucose and non-hydrolyzed starch molecules are absorbed through the lacteal"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Bile emulsifies fat droplets, increasing surface area for lipase; starch must be hydrolysed before absorption.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "If your body cannot make enough red blood cells, which one of the following mineral rich foods can correct this problem?",
+   "options": [
+    "Iron-rich food",
+    "Iodine-rich food",
+    "Calcium-rich food",
+    "Sodium-rich food"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Iron is at the centre of haemoglobin; lack causes anaemia.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is a major carbohydrate found in plants that humans cannot digest?",
+   "options": [
+    "Glycogen",
+    "Fructose",
+    "Cellulose",
+    "Maltose"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Cellulose beta-1,4 links cannot be cut by human enzymes; passes as fibre.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which part of the digestive system is responsible for producing enzymes that digest carbohydrates, proteins, and fats?",
+   "options": [
+    "Stomach",
+    "Small intestine",
+    "Pancreas",
+    "Liver"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Pancreatic juice has amylase, proteases and lipase together.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements about red blood cells is true?",
+   "options": [
+    "Red blood cells have a nucleus and live for about 10-20 days.",
+    "Red blood cells are shaped as biconcave discs, which gives them a large surface area for oxygen exchange.",
+    "Red blood cells are responsible for fighting infections in the body.",
+    "Red blood cells are made in the liver and transport carbon dioxide around the body."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Mature RBCs are anucleate biconcave discs, ~120 days, large surface for gas exchange.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In the ABO blood group system, which blood type can receive blood from any of the four ABO blood types?",
+   "options": [
+    "Type A",
+    "Type B",
+    "Type AB",
+    "Type O"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). AB has both antigens, neither antibody: universal recipient. O is universal donor.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Assume you wanted to demonstrate compatibility of blood groups. You took four test tubes labelled O, A, B, and AB based on the blood group that each test tube contains. Then you added unknown blood sample in to each tube and no agglutination was observed in each test tube. From you can conclude that the unknown blood sample was,",
+   "options": [
+    "blood group AB",
+    "blood group O",
+    "blood group A",
+    "blood group B"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). No clumping even with O antibodies means no A/B antigens: group O.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The following is a list of functions of the components of blood. 1 Transport of oxygen 2 Eight against diseases 3 Cause blood clotting. Which one of the following is a correct order of blood components responsible for the above functions respectively?",
+   "options": [
+    "White blood cells, platelets, red blood cells",
+    "Platelets, white blood cells, red blood cells",
+    "Red blood cells, white blood cells, platelets",
+    "Red blood cells, platelets, white blood cells"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). RBC oxygen, WBC defence, platelets clotting. 'Eight' as in source for fight.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Why are vaccines important? because they help to",
+   "options": [
+    "trigger the immune system",
+    "kill pathogens",
+    "prevent functional diseases.",
+    "heal wounds"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Vaccine triggers antibodies + memory cells without causing disease.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Functional diseases differ from infection discases in that they",
+   "options": [
+    "are caused by microorganisms.",
+    "occur in the brain and heart.",
+    "are common in females than males.",
+    "show no signs of damage on the organ of organ system"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Functional disease: organ works badly without clear physical damage; infectious caused by microorganisms.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "As compared to infections diseases, functional diseases",
+   "options": [
+    "can spread through the bite of insects",
+    "are passed from person to person through reservoirs",
+    "are Caused by pathogenic microorganisms",
+    "can result from malfunction of organs"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Functional = organ malfunction; infectious = pathogens, transmissible.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 5 Human Health, Nutrition and Disease"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A child has swollen legs and abdomen, flaky skin, changed hair colour and weakness. The most likely deficiency is",
    "options": [

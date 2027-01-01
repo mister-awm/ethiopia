@@ -339,6 +339,74 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "A string can withstand a tension of 16 N. What is the greatest speed at which a body of mass 2 kg can be whirled in a horizontal circle using a string of length 2.0 m?",
+   "options": [
+    "4 m/s",
+    "5 m/s",
+    "16 m/s",
+    "25 m/s"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). T = mv²/r: 16 = 2v²/2, so v = 4 m/s.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following pair angles have equal range?",
+   "options": [
+    "15° and 60°",
+    "30° and 80°",
+    "20° and 60°",
+    "25° and 65°"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Equal range when angles sum to 90°: 25° + 65° = 90°.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A 0.2 kg red ball is thrown horizontally at a speed of 4 m/s from the height of 3 m. A 0.4 kg green ball is thrown horizontally from the same height at the same time with a speed of 8 m/s. Which ball hits the ground first? (neglecting air resistance)",
+   "options": [
+    "The red ball hits the ground first",
+    "The green ball hits the ground first",
+    "Both strikes the ground at the same time",
+    "Their time depends on their density"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Fall time depends only on height; horizontal speed and mass do not matter.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The launching speed of a certain projectile is two times the speed it has at its maximum height. What is the elevation angle at launching?",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). At top speed = v cosθ = v/2, so cosθ = 1/2, θ = 60°.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Physics Unit 2 Two-Dimensional Motion"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "Projectile launched at 50 m/s, 30° above horizontal, level ground. Range is about (g = 9.8 m/s^2):",
    "options": [

@@ -561,6 +561,176 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Ammonium ion (NH4+) is formed when ammonia (NH3) reacts with a hydrogen ion (H+). Which statement correctly analyzes the bond formed in the ammonium ion (NH4+)?",
+   "options": [
+    "All N-H bonds are ionic because the ion carries an overall positive charge.",
+    "N-H bond is formed when nitrogen donates a lone pair of electrons to a hydrogen ion.",
+    "N-H bonds are formed by transfer of electrons from hydrogen to nitrogen atom",
+    "The positive charge causes all bonds in the ion to become nonpolar covalent bonds."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Nitrogen donates its lone pair to H+, a coordinate (dative) covalent bond.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student misunderstood that London dispersion forces are insignificant and can be ignored when predicting physical properties. Which of the following is the best to evaluate this claim?",
+   "options": [
+    "London forces exist only in gaseous molecules and not in liquids or solids.",
+    "London forces are the strongest type of interaction found in all substances.",
+    "London forces exist in all molecules and become significant in large atoms.",
+    "London forces only occur in ionic compounds and have no effect on molecules."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Dispersion forces occur in all atoms/molecules and grow with size and polarizability.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Why is graphite a good conductor of electricity, while diamond (C) is not, even though both are forms of carbon allotropes?",
+   "options": [
+    "Graphite has delocalized electrons due to its hexagonal structure, while diamond does not",
+    "Graphite is a metal having delocalized electron while diamond is a non-metal doesn't.",
+    "Diamond has metallic bonding; while graphite forms ionic bond with each other.",
+    "Both graphite and diamond have identical structures and conductivity randomly."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Graphite has delocalised electrons between layers; diamond's electrons are all in localised bonds.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "When two chlorine atoms combine to form a chlorine molecule (Cl2), a covalent bond is formed due to the overlapping of atomic orbitals. Which orbital overlap is responsible for the formation of the bond in Cl2?",
+   "options": [
+    "Side-by-side overlaps of two p orbitals to forms a pi bond.",
+    "End-to-end overlap of two p orbitals to forms a sigma bond.",
+    "End-to-end overlaps of two s orbitals to forms a sigma bond.",
+    "Side-by-side overlap of s orbital and p orbital forms a pi bond."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Each Cl has a half-filled 3p orbital; end-to-end overlap gives a sigma bond.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "You want to design a set of molecules whose central atoms all exhibit sp2 hybridization. Using the concept of molecular geometry and hybridization, which of the following groups of molecules could best satisfy this requirement?",
+   "options": [
+    "SO2, SO4^2-, C6H6",
+    "CHCl3, C6H6, C2H4",
+    "SO2, C6H6, C2H4",
+    "CHCl3, SO2, C6H6"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). SO2, benzene carbons and ethene carbons each have steric number 3, sp2.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The molecule BF3 consists of a boron atom bonded to three fluorine atoms. Based on VSEPR theory what is the shape and bond angle of BF3?",
+   "options": [
+    "Tetrahedral 109.5 degree bond angles",
+    "Trigonal planar with 120 degree bond angles",
+    "Linear with 180 degree bond angles",
+    "Bent with bond angles less than 120 degree"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Three bonding pairs and no lone pair on B give trigonal planar, 120 degrees.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The hybridization of the central atom xenon (Xe) in xenon tetraflouride, XeF4, is sp3d2. Which of the following is the shape of XeF4?",
+   "options": [
+    "Octahedral",
+    "Square planar",
+    "Tetrahedral",
+    "Seesaw shape"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). XeF4 has 4 bonding pairs and 2 lone pairs opposite each other: square planar. Spelling as printed.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The molecule of carbon tetrachloride (CCl4) has four polar (C-Cl) bonds. However, CCl4 is a non-polar molecule. Which of the following explains the reason for the observed property of CCl4?",
+   "options": [
+    "The molecule is non-polar because of the presence of four polar C-Cl bonds in the molecule.",
+    "The molecule is non-polar because of the difference in electronegativity between carbon and chlorine.",
+    "Even though the bond in CCl4 is polar, the net dipole moment of the molecule is different from zero.",
+    "Even though the bond in CCl4 is polar, the net dipole moment of the molecule is zero."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Tetrahedral symmetry makes the four bond dipoles cancel; net dipole is zero.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A water molecule has two bond pairs and two lone pairs of electrons. Which of the following is CORRECT about these pairs of electrons?",
+   "options": [
+    "The repulsion between the two bonding pairs is greater than the repulsion between the two lone pairs.",
+    "The repulsion between the two lone pairs is greater than the repulsion between the two bonding pairs.",
+    "Bonding pair - lone pair repulsion is greater than lone pair - lone pair repulsion.",
+    "Lone pair - lone pair repulsion is exactly identical with bonding pair - bonding pair repulsion."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Repulsion order: lone-lone > lone-bond > bond-bond.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following resulted from interaction of the atomic orbitals of bonding atoms to produce new electron distribution associated with the entire molecule?",
+   "options": [
+    "Hybrid orbital",
+    "Molecular orbital",
+    "Electron orbit",
+    "Bohr orbit"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2015 E.C., Danulearn EUEE 2015 E.C. Chemistry past paper (site states past paper; answers verified independently)). Combining atomic orbitals gives molecular orbitals spread over the molecule.",
+   "source": "Danulearn EUEE 2015 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2015/",
+   "year": "2015 E.C.",
+   "topic": "Grade 11 Chemistry Unit 2 Chemical Bonding"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "For the molecule XeF4, the shape and hybridisation of Xe are:",
    "options": [

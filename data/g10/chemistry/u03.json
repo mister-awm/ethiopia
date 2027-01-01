@@ -642,6 +642,176 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Aluminum reacts with a certain nonmetallic element, X to form a compound with the general formula AlX. Element X is a diatomic gas at room temperature. Element X must be",
+   "options": [
+    "sulfur",
+    "fluorine",
+    "Bromine",
+    "Nitrogen"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Al is +3, so X must be -3 in AlX; nitrogen is diatomic N2 and forms nitride, AlN.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following oxides is classified as an amphoteric oxide?",
+   "options": [
+    "CaO",
+    "SO2",
+    "Al2O3",
+    "CO2"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Al2O3 reacts with both acids and strong bases.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following chemicals is commonly known as washing soda?",
+   "options": [
+    "NaHCO3",
+    "Na2CO3.10H2O",
+    "NaOH",
+    "Na2SO4"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Washing soda is sodium carbonate decahydrate.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Nitric acid is a colorless fuming liquid with a boiling point of 83°C. However, it turns yellow as it stays for a long time. Which of the following accounts for the observed property of nitric acid?",
+   "options": [
+    "NO3-",
+    "NO2",
+    "NO2-",
+    "NO"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Danulearn EUEE 2018 E.C. Chemistry past paper (site states past paper; answers verified independently)). Decomposition gives brown/yellow NO2 dissolved in the acid.",
+   "source": "Danulearn EUEE 2018 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2018/",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student performs an experiment to distinguish different oxides. He/she puts 100 mL KI solution into four different test tubes and acidifies each with 10 drops of dilute H2SO4 solution. A spatula full of CaO is added to the first tube, Al2O3 to the second, Na2O2 to the third, and P4O10 to the fourth. Finally, 10 mL of starch solution is added to each. In which test tube will a color change be observed? In the test tube that contains",
+   "options": [
+    "Test tube 2",
+    "Test tube 1",
+    "Test tube 3",
+    "Test tube 4"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Danulearn EUEE 2018 E.C. Chemistry past paper (site states past paper; answers verified independently)). Na2O2 is an oxidising peroxide; it oxidises I- to I2, which turns starch blue-black.",
+   "source": "Danulearn EUEE 2018 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2018/",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is a physical property of nitric acid, HNO3?",
+   "options": [
+    "On exposure to light, it turns brown.",
+    "Nitric acid is a corrosive chemical.",
+    "Nitric acid has a pungent smell.",
+    "It forms large number of salts."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Smell is physical; turning brown, corrosiveness and salt formation are chemical.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following reaction is used for the preparation of bases?",
+   "options": [
+    "Reaction of metal hydroxides with dilute acids.",
+    "Reaction of active metal oxides with water",
+    "Heating of a salt with a non-volatile acid.",
+    "Heating of carbonates with dilute acids."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Active metal oxides react with water to give metal hydroxides.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following salts is used in the treatment of waste water?",
+   "options": [
+    "CaCO3",
+    "BaSO4",
+    "FeCl3",
+    "KNO3"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). FeCl3 acts as a coagulant in water/wastewater treatment.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is peroxide?",
+   "options": [
+    "ZnO",
+    "FeO",
+    "K2O",
+    "CaO2"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). CaO2 contains the peroxide ion O2^2-.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Among the following which one is a ternary acid?",
+   "options": [
+    "HBr",
+    "HCl",
+    "H2SO4",
+    "H2S"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). H2SO4 contains three elements (H, S, O); the others are binary acids.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Chemistry Unit 3 Important Inorganic Compounds"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A solution of pH 2 is diluted 10 times with water. The new pH is approximately:",
    "options": [

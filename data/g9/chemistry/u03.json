@@ -701,6 +701,57 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following sub atomic particle is used to determine chemical properties of elements?",
+   "options": [
+    "proton",
+    "electron",
+    "Nucleus",
+    "Neutron"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Valence electrons take part in bonding and reactions, so electrons determine chemical properties.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "On the gold foil experiment, most alpha particles passed straight through the foil while a few were strongly deflected. What conclusion can be drawn from this observation?",
+   "options": [
+    "Atoms are completely solid spheres and destructible.",
+    "Most of the mass of an atom is evenly distributed.",
+    "Electrons are embedded in a positive sphere of an atom.",
+    "Atoms contain a small, dense, positively charged nucleus."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Most particles pass through empty space; rare large deflections show a small dense positive nucleus.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Given the symbols of the three subatomic particles; electrons (e-), protons (p+) and neutrons (n0), which of the following is the CORRECT comparison of the absolute masses of protons, electrons and neutrons?",
+   "options": [
+    "Mass of e- > mass of p+ = mass of n0",
+    "Mass of e- = mass of p+ > mass of n0",
+    "Mass of e- < mass of p+ < mass of n0",
+    "Mass of e- > mass of p+ > mass of n0"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Electron is lightest; neutron is slightly heavier than proton.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 3 Structure of the Atom"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "An atom of element Y has mass number 31 and 16 neutrons. Its electron configuration is",
    "options": [

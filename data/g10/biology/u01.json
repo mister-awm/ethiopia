@@ -433,6 +433,23 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the most advanced and recent event in the history of cell biology?",
+   "options": [
+    "Discovery of the double-helix structure of DNA",
+    "Enovation of the first scanning electron microscopd",
+    "Deseription of the Golgi apparatus",
+    "Sequencing of the human genome"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Golgi 1898, electron microscope 1930s, DNA double helix 1953, human genome sequenced 2003 — most recent. Option spellings as in source.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Biology Unit 1 Sub-Fields of Biology"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A student examines parenchyma and connective tissue under a microscope. The most specific sub-field is",
    "options": [

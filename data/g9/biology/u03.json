@@ -554,6 +554,176 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following statements is correct about the differences between eukaryotic and prokaryotic cells? Prokaryotic cells have",
+   "options": [
+    "membrane bound organelles whereas eukaryotic cells don't have it.",
+    "small ribosomes whereas eukaryotic cells have large ribosomes.",
+    "cell wall whereas eukaryotic cells don't have cell wall.",
+    "division of labor whereas eukaryotic cells don't have it."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Prokaryotes have small 70S ribosomes, eukaryotes larger 80S; membrane-bound organelles and division of labour are eukaryotic.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "From the following alternatives select the common features that are found both in animal and plant cells.",
+   "options": [
+    "Cell membrane, nucleus, cytoplasm, lysosome and Golgi apparatus",
+    "Cell membrane, nucleus, cytoplasm, mitochondria and endoplasmic reticulum",
+    "Cell membrane, nucleus, cytoplasm, chloroplast and Golgi apparatus",
+    "Cell membrane, nucleus, cytoplasm, large vacuole and Golgi apparatus"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Both are eukaryotic: membrane, nucleus, cytoplasm, mitochondria, ER. Chloroplast/large vacuole are plant, lysosome typical animal.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A biology teacher grouped his students in to two groups and ordered group I to place a slice of potato in hypertonic solution and group II in hypotonic solution. What will happen to the potato slice in group I and group II? For group I, the potato slice will be",
+   "options": [
+    "turgid while for group II it will be flaccid.",
+    "haemolyzed while for group II it will be flaccid.",
+    "flaccid while for group II it will be turgid.",
+    "turgid while for group II there will be no change."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Hypertonic: water leaves, flaccid. Hypotonic: water enters, turgid. Haemolysis is red blood cells only.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the key difference between prokaryotic and eukaryotic cells?",
+   "options": [
+    "Eukaryotic cells have no nucleus, while prokaryotic cells have a nucleus.",
+    "Eukaryotic cells are unicellular, while prokaryotic cells are multicellular.",
+    "Prokaryotic cells have no membrane-enclosed nucleus, while eukaryotic cells do.",
+    "Eukaryotic cells lack cell membranes, while prokaryotic cells have them."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Prokaryote DNA free in nucleoid; eukaryote DNA in membrane-bound nucleus.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following lipids are made up of fatty acids, glycerol or other alcohol, and phosphoric acid?",
+   "options": [
+    "Triglycerides",
+    "Waxes",
+    "Phospholipids",
+    "Sterol"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Phospholipid: glycerol + 2 fatty acids + phosphate; basis of membrane bilayer.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Among the parts of the cell, which organelles are bounded with Double membrane?",
+   "options": [
+    "Vacoule, endoplasmic reticulum, and ribosome",
+    "Gogibody, chloroplast and lysosome",
+    "Lysosome, Vacoule and nucleus",
+    "Nucleus, mitochondria and chloroplast"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Nucleus, mitochondria, chloroplast double membrane; ER/Golgi/lysosome/vacuole single, ribosome none.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Why are cells that secrete hormones and enzymes rich in rough endoplasmic reticulum? Because they produce more:",
+   "options": [
+    "Carbohydrates",
+    "Lipids",
+    "Proteins",
+    "ATP"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Rough ER (ribosomes) makes proteins for secretion; enzymes/hormones are proteins/peptides.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the role of cholesterol in the cell membrane?",
+   "options": [
+    "maintain the membrane fluidity",
+    "anchor integral proteins with the membrane",
+    "serve as signals to other membrane of cells",
+    "make the membrane selectively permeable"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Cholesterol buffers membrane fluidity (prevents too fluid/rigid).",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "If potato cells are immersed in a hypertonic solution, they will",
+   "options": [
+    "gain water and haemolysed",
+    "lose water and plasmolysed",
+    "gain water and become larger",
+    "lose water and become turgid"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Hypertonic: water leaves by osmosis, protoplast shrinks from wall (plasmolysis).",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which molecule of the plasma membrane contains carbohydrate Chains and allows identification of the cell by the immune system?",
+   "options": [
+    "Peripheral proteins",
+    "Integral proteins",
+    "Glyco proteins",
+    "Channel proteins"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Glycoprotein carbohydrate chains act as cell identity markers.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 9 Biology Unit 3 Cells"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "Which statement is part of modern cell theory?",
    "options": [
@@ -683,5 +853,5 @@
    "explanation": "The long axon and branches allow rapid impulse transmission and many connections."
   }
  ],
- "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 3 review (book pp. 44-73), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Extra sets only: this file contains only MCQ Practice and Entrance-style questions; the Unit 3 Review set is already on the website and is not repeated."
+ "sourceNote": "Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 3 review (book pp. 44-73), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Extra sets only: this file contains only MCQ Practice and Entrance-style questions; the Unit 3 Review set is already on the website and is not repeated. Review questions verbatim from MoE Grade 9 Biology Student Textbook 2023, Grade 9 Unit 3 review (book pp. 44-73), answered by pika. MCQ Practice and Entrance-style questions written by pika from the unit content; Entrance-style means written in entrance-exam format, not copied past-paper questions. Extra sets only: this file contains only MCQ Practice and Entrance-style questions; the Unit 3 Review set is already on the website and is not repeated."
 }

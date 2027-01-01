@@ -556,6 +556,363 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "The two reverse processes that play a significant role in absorbing and releasing carbon dioxide, respectively are",
+   "options": [
+    "combustion and photosynthesis.",
+    "decomposition and respiration.",
+    "respiration and assimilation.",
+    "photosynthesis and respiration."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Photosynthesis absorbs CO2; respiration releases it — reverse processes, in that order.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A student made a collection of plants having flowers and seeds from his locality and compared their embryo, leaves and stems using hand lens. He found that all his collections contain a single seed leaf embryo, long and thin with parallel veins of leaves and stem contains scattered vascular bundles. Which option contains plants that can be categorized under his collection?",
+   "options": [
+    "Grasses, orchids, teff and roses",
+    "Grasses, orchids, teff and beans",
+    "Grasses, sunflowers, teff and maize",
+    "Grasses, orchids, teff and maize"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). One cotyledon, parallel veins, scattered bundles = monocots: grasses, orchids, teff, maize. Roses/beans/sunflower are dicots.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Identify the typical examples for division Gymnospermae and Angiospermae, respectively?",
+   "options": [
+    "Mosses and ferns",
+    "Liverworts and palm trees",
+    "Grasses and legumes",
+    "Juniper and roses"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Juniper (conifer, naked seeds) is gymnosperm; rose (flowering, seeds in fruit) is angiosperm.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which tissues of plant leaves are involved in waterproofing, major photosynthetic and major gas exchange activities, respectively?",
+   "options": [
+    "Guard cells, palisade mesophyll and epidermis",
+    "Guard cells, palisade mesophyll and spongy mesophyll",
+    "Waxy cuticle, palisade mesophyll and spongy mesophyll",
+    "Waxy cuticle, palisade mesophyll and epidermis"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Waxy cuticle waterproofs, palisade does most photosynthesis, spongy air spaces do gas exchange.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is correct about the movement of water in plants? It moves",
+   "options": [
+    "against a water potential gradient.",
+    "across the phloem tissue by diffusion.",
+    "across the tissues of a plant by osmosis",
+    "by using energy until it reaches to the xylem."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Cell-to-cell water movement is osmosis down a water potential gradient, without energy; upward transport is xylem.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What will happen to the growth of the plant when you remove indole-acetic acid from the main shoot part of the plant?",
+   "options": [
+    "The plant will bush out.",
+    "It stimulates dropping of leaves",
+    "The main shoot of the plant elongates",
+    "The growth of side shoots will slow down."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). IAA from shoot tip causes apical dominance; removing it frees side buds, plant bushes out.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What are the roles of grana and stroma in the process of photosynthesis? Grana is a site for",
+   "options": [
+    "cyclic pathway while stroma is a site for non-cyclic pathway.",
+    "photolysis of water while stroma is a site for carbon fixation.",
+    "generation of sugar while stroma is a site for photolysis of water.",
+    "production of NADPH while stroma is a site for chemiosmosis."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Grana/thylakoids: light reactions incl. photolysis; stroma: Calvin cycle carbon fixation.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following comparisons between cyclic and non-cyclic photophosphorylation is correct? Noncyclic photophosphorylation",
+   "options": [
+    "produces ATP, NADPH and O2, but cyclic produces ATP and NADPH.",
+    "uses oxygen as the final electron acceptor, but cyclic uses cytochrome b6f complex.",
+    "uses photosystem I as electron donor, but cyclic uses water as an electron donor.",
+    "involves both photosystems I and II, but cyclic uses only photosystem I."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Non-cyclic uses PSII+PSI (ATP, NADPH, O2); cyclic uses PSI only (ATP only).",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following structures in a leaf is primarily responsible for controlling gas exchange and water loss?",
+   "options": [
+    "Palisade mesophyll",
+    "Stomata",
+    "Xylem",
+    "Phloem"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Stomata with guard cells control gas exchange and transpiration loss.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is NOT a requirement for photosynthesis?",
+   "options": [
+    "Water",
+    "Carbon dioxide",
+    "Chlorophyll",
+    "Nitrogen"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Photosynthesis needs CO2, water, light, chlorophyll; nitrogen is for proteins, not the reaction.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is responsible for the movement of water from the roots to the leaves in plants?",
+   "options": [
+    "Active transport",
+    "Transpiration",
+    "Photosynthesis",
+    "Respiration"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Transpiration pull draws cohesive xylem water column upward.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the role of guard cells in the process of transpiration?",
+   "options": [
+    "They absorb water from the soil.",
+    "They open and close the stomata to regulate water loss.",
+    "They transport sugars through the plant.",
+    "They produce chloroplasts for photosynthesis."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Guard cell turgor opens/closes stomatal pore.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary function of auxins (IAA) in plants?",
+   "options": [
+    "Inhibit cell division",
+    "Stimulate root growth",
+    "Stimulate cell elongation and shoot growth",
+    "Promote fruit ripening"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). IAA loosens shoot cell walls, elongation; fruit ripening is ethylene.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "How does auxin (IAA) affect the growth of shoots and roots in response to gravity?",
+   "options": [
+    "Auxin promotes growth in both shoots and roots",
+    "Auxin promotes growth in shoots and inhibits growth in roots",
+    "Auxin inhibits growth in both shoots and roots",
+    "Auxin inhibits growth in shoots and promotes growth in roots"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Same auxin concentration promotes shoot elongation, inhibits root elongation: shoot bends up, root down.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary function of the Calvin cycle in photosynthesis?",
+   "options": [
+    "To split water molecules",
+    "To convert light energy into chemical energy",
+    "To fix carbon and produce glucose",
+    "To generate oxygen gas"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Calvin cycle fixes CO2 using ATP/NADPH from light reactions.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Where does the light-dependent reaction of photosynthesis take place?",
+   "options": [
+    "In the stroma of the chloroplast",
+    "In the cytoplasm",
+    "In the thylakoid membranes of the chloroplast",
+    "In the mitochondria"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Photosystems in thylakoid membranes; stroma is Calvin cycle.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the role of NADPH in the light-dependent reactions of photosynthesis?",
+   "options": [
+    "To produce ATP",
+    "To provide reducing power for the Calvin cycle",
+    "To absorb light energy",
+    "To split water molecules"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). NADPH carries reducing power to reduce fixed carbon in stroma.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following plants uses the C4 pathway for carbon fixation?",
+   "options": [
+    "Peanuts",
+    "Cacti",
+    "Sugarcane",
+    "Soybeans"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Sugarcane (maize, sorghum) C4; cacti CAM, peanut/soybean C3.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary reason that C4 and CAM plants are more efficient in hot, dry climates?",
+   "options": [
+    "They have larger stomata",
+    "They reduce photorespiration by increasing CO2 concentration in their cells",
+    "They do not require light for photosynthesis",
+    "They only perform photosynthesis at night"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). CO2 concentration at rubisco suppresses photorespiration, saving water.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What does photorespiration involve in C3 plants?",
+   "options": [
+    "The enzyme rubisco adds O2 instead of CO2 to RuBP, wasting energy",
+    "The plant fixes CO2 twice in one cycle",
+    "The plant produces excess sugars that are stored for later use",
+    "The plant converts light energy directly into ATP without CO2 fixation"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Rubisco oxygenation of RuBP wastes carbon/energy, worse when stomata close in heat.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following may NOT be regulated by a plant hormone?",
+   "options": [
+    "Seed dispersal",
+    "Cell elongation",
+    "Cell division",
+    "Fruit ripening"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Auxin elongation, cytokinin division, ethylene ripening; dispersal by wind/water/animals.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 10 Biology Unit 2 Plants"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A plant has vascular tissue, cones and naked seeds but no flowers or fruit. It is a",
    "options": [

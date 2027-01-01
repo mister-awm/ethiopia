@@ -317,6 +317,40 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following relations is a function?",
+   "options": [
+    "R = {(x,y): x,y ∈ R and y² = x}",
+    "R = {(x,y): x,y ∈ R and |y| = x}",
+    "R = {(x,y): x,y ∈ R and y = x²}",
+    "R = {(x,y): x,y ∈ R and y⁴ = x}"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Only y=x² gives exactly one y for each x; the others give two y-values for positive x.",
+   "source": "Temari.et — Grade 12 Mathematics 2018 E.C. round 1 entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2018",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following function is one to one correspondence function from A = [0,1] to B = [2,3]?",
+   "options": [
+    "f(x)=x+2",
+    "f(x)=2x+2",
+    "f(x)=x+3",
+    "f(x)=2x+1"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2015 E.C., Temari.et past paper). f(x)=x+2 maps [0,1] bijectively onto [2,3].",
+   "source": "Temari.et — Grade 12 Mathematics 2015 E.C. both streams (version 1) entrance exam (real past paper as stated by source)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-mathematics-2015",
+   "year": "2015 E.C.",
+   "topic": "Grade 10 Maths Unit 1 Relations and Functions"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "The domain of f(x) = sqrt(4 - x^2) is:",
    "options": [

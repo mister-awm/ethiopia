@@ -318,6 +318,91 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following modern technologies is a direct application of physics in the field of medicine?",
+   "options": [
+    "The production of organic fertilizers",
+    "The classification of plant species",
+    "The study of ancient languages",
+    "The development of Magnetic Resonance Imaging (MRI)"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). MRI uses magnetic fields and radio waves — medical physics.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary overall objective of the Ethiopian Physical Society (EPS)?",
+   "options": [
+    "To sell physics textbooks and laboratory equipment to high schools",
+    "To replace the Ministry of Education in designing the national curriculum",
+    "To promote physics education, research, and its applications across Ethiopia",
+    "To ensure that every student in Ethiopia becomes a professional physicist"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). EPS promotes physics education, research and applications in Ethiopia.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the correct order of steps often used in the 'Making of Physics Knowledge'?",
+   "options": [
+    "Conclusion → Hypothesis → Observation → Experiment",
+    "Observation → Hypothesis → Experiment → Analysis/Conclusion",
+    "Experiment → Conclusion → Theory → Observation",
+    "Theory → Law → Observation → Guess"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Observe, hypothesize, experiment, then analyse and conclude.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "When a beam of light falls on an object from the source of light then light get reflected in all direction after striking the objects. The reflected light reach our eyes and our brain interprets finally we are able to see object around us. Which physics branch concern this action?",
+   "options": [
+    "Mechanics",
+    "Astrophysics",
+    "Acoustic",
+    "Optics"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Light reflection and vision belong to optics.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Civil engineering relies heavily on principles of mechanics to design structures like bridges and buildings. Understanding which concept is crucial for ensuring the stability of a bridge?",
+   "options": [
+    "Electromagnetism",
+    "Fluid dynamics",
+    "Statics and dynamics equilibrium",
+    "Thermodynamics"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Bridge stability needs force and torque equilibrium (statics).",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Physics Unit 1 Physics and Human Society"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A student wants to understand why an electric fan rotates and why it is difficult to walk on a smooth plane. These phenomena are best explained by:",
    "options": [

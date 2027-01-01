@@ -612,6 +612,278 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "An element has two isotopes with masses of 62.93 amu (69.17%) and 64.93 amu (30.83%). What is the average atomic mass?",
+   "options": [
+    "64.54 amu",
+    "63.54 amu",
+    "63.93 amu",
+    "64.93 amu"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). 62.93 x 0.6917 + 64.93 x 0.3083 = 63.55 amu, closest to 63.54 amu.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the effect of increasing atomic size on electronegativity down a group of periodic table?",
+   "options": [
+    "The electronegativity increases because the atomic energy level increases.",
+    "The electronegativity increases because the atomic number increases.",
+    "The electronegativity decreases because the atomic size increases.",
+    "The electronegativity decreases because the atomic size decreases."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Down a group the valence shell is farther from the nucleus, so attraction for bonding electrons falls.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Why does the electron configuration of chromium (Cr) deviate from the expected [Ar] 4s2 3d4?",
+   "options": [
+    "Half-filled d-orbitals are more stable than incomplete filled.",
+    "d-orbital of Chromium is more stable than s-orbital",
+    "4s orbital is in the higher energy than 3d orbital.",
+    "Electron fills the lower energy before higher energy."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Cr is [Ar] 4s1 3d5; the half-filled d subshell gives extra stability.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following statements correctly relates wavelength, frequency, and speed of EMR in vacuum?",
+   "options": [
+    "Wavelength increases, frequency increases, speed decreases",
+    "Wavelength decreases, frequency increases, speed constant",
+    "Wavelength increases, frequency decreases, speed decreases",
+    "Wavelength decreases, frequency decreases, speed constant"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). In vacuum c is constant and c = wavelength x frequency, so they vary inversely.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which combination represents all possible sets of quantum numbers for the 3d electrons?",
+   "options": [
+    "n=3, l=2, ml=-2,-1,0,1,2, ms=+/-1/2",
+    "n=3, l=1, ml=-1,0,1, ms=+/-1/2",
+    "n=3, l=2, ml=-3,-2,-1,0,1,2,3, ms=+1/2",
+    "n=3, l=1, ml=-2,-1,0,1,2, ms=+/-1/2"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). For 3d, n=3 and l=2, so ml runs -2 to +2 and ms is +/-1/2.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Given elements: O, Be, N, B, F: which is the correct increasing order of first ionization energy?",
+   "options": [
+    "Be < B < N < O < F",
+    "F < B < Be < O < N",
+    "N < B < O < Be < F",
+    "B < Be < O < N < F"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). B is below Be (2p electron easier to remove) and O below N (paired 2p repulsion); F is highest.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The electronic configuration of an element in the periodic table is 1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p5. In which block does this element belong?",
+   "options": [
+    "f-block",
+    "d-block",
+    "p-block",
+    "s-block"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). The last electron enters a p orbital, so it is p-block (bromine).",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the core electron configuration of the metal ion in ferric sulfate, Fe2(SO4)3? (Atomic Number of Fe = 26)",
+   "options": [
+    "[Ar]4s2 3d6",
+    "[Ar]4s1 3d6",
+    "[Ar]3d6",
+    "[Ar]3d5"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Iron is Fe3+ here; remove 4s electrons first, leaving [Ar]3d5.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "\"Both the position and the momentum of an electron in atom cannot be determined at the same time\", this is the statement of the:",
+   "options": [
+    "Bohr's theory",
+    "de-Broglie's statement",
+    "Planck's theory",
+    "Heisenberg's uncertainty principle"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). That is Heisenberg's uncertainty principle.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2016 E.C. Tigray (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2016-tigray",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is CORRECT according to Hund's rule?",
+   "options": [
+    "The lowest energy electron configuration for degenerate orbitals is the one with the maximum number of unpaired valence electrons",
+    "No two electrons in a multi-electron atom have the same set of four quantum numbers; principal, secondary, magnetic and spin",
+    "The most stable atomic structures are those in which the electrons are in the lowest energy orbitals available",
+    "Electrons in an atom move in a circular orbits called stationary states and have a dual nature, particle and wave"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Hund's rule: degenerate orbitals fill singly first, maximising unpaired electrons.",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2016 E.C. Tigray (site states real entrance questions)",
+   "sourceUrl": "https://temari.et/exam-prep/papers/grade-12-chemistry-2016-tigray",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The correct electronic configuration for chromium (Cr, Z=24) is",
+   "options": [
+    "1s2 2s2 2p6 3s2 3p6 4s1 3d5",
+    "1s2 2s2 2p6 3s2 3p6 4s2 3d4",
+    "1s2 2s2 2p6 3s2 3p6 3d4 4d2",
+    "1s2 2s2 2p6 3s2 3p6 4s0 3d6"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2013 E.C., Danulearn EUEE 2013 E.C. Chemistry past paper (site states past paper; answers verified independently)). Cr is the half-filled-d exception: [Ar]4s1 3d5.",
+   "source": "Danulearn EUEE 2013 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2013/",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "According to Hund's rule, equal energy (degenerate) orbitals are filled with",
+   "options": [
+    "two electrons of parallel spins placed in the first orbital.",
+    "maximum number of unpaired electrons with opposite spins.",
+    "two electrons of opposite spins placed in the first orbitals.",
+    "maximum number of unpaired electrons with parallel spins."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2013 E.C., Danulearn EUEE 2013 E.C. Chemistry past paper (site states past paper; answers verified independently)). Degenerate orbitals fill singly with parallel spins first.",
+   "source": "Danulearn EUEE 2013 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2013/",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "How much energy would be released as an electron is moved from the n = 4 to the n = 3 energy level? (RH = 2.18x10^-18 J)",
+   "options": [
+    "2.043 x 10^-18 J",
+    "3.981 x 10^-18 J",
+    "1.050 x 10^-19 J",
+    "1.938 x 10^-19 J"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2012 E.C., Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)). Delta E = RH(1/3^2 - 1/4^2) = 2.18e-18 x 0.0486 = 1.06e-19 J, closest to option C.",
+   "source": "Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2012/",
+   "year": "2012 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which set of quantum numbers uniquely defines one of the electrons in an atomic orbital with n = 2 and l = 0?",
+   "options": [
+    "n=2, l=0, ml=1, ms=+1",
+    "n=2, l=0, ml=1, ms=+1/2",
+    "n=2, l=0, ml=0, ms=+1",
+    "n=2, l=0, ml=0, ms=+1/2"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)). l=0 forces ml=0, and ms must be +/-1/2.",
+   "source": "Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2012/",
+   "year": "2012 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is Pauli Exclusion Principle? The Pauli Exclusion Principle states that",
+   "options": [
+    "two electrons in an atom can have the same set of the four quantum numbers.",
+    "an orbital can hold a maximum of two electrons with the same quantum number ms.",
+    "all electrons in an atom are in the same energy state.",
+    "no two electrons in an atom can have the same set of the four quantum numbers."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)). No two electrons share all four quantum numbers.",
+   "source": "Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2012/",
+   "year": "2012 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is the correct relationship between the given parameter and the property of an EMR?",
+   "options": [
+    "The higher the value of the wave length of an EMR, the greater is its energy.",
+    "The lower the frequency of an EMR, the higher is its wave length.",
+    "The higher the value of the wave length of an EMR, the greater is its frequency.",
+    "The lower the value of the frequency of an EMR, the higher is the energy of an EMR."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2012 E.C., Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)). Wavelength and frequency are inversely related.",
+   "source": "Danulearn EUEE 2012 E.C. Chemistry past paper (site states past paper; answers verified independently)",
+   "sourceUrl": "https://danulearn.com/euee/chemistry/2012/",
+   "year": "2012 E.C.",
+   "topic": "Grade 11 Chemistry Unit 1 Atomic Structure and Periodic Properties"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "The number of unpaired electrons in Fe2+ (Z of Fe = 26) is:",
    "options": [

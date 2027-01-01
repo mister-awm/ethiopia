@@ -434,6 +434,159 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one contains the set of vectors?",
+   "options": [
+    "Velocity, force and acceleration",
+    "Speed, velocity and time",
+    "Distance, displacement and speed",
+    "Mass, time and speed"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Velocity, force and acceleration all have magnitude and direction.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Vector resolution is the process of:",
+   "options": [
+    "Adding multiple vectors together",
+    "Finding the components of a vector along specified axes",
+    "Multiplying a vector by a scalar",
+    "Subtracting vectors"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Resolution splits a vector into components along chosen axes.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A force of 10 N acts at an angle of 30° to the horizontal. Find the horizontal component of this force.",
+   "options": [
+    "5 N",
+    "7.07 N",
+    "8.7 N",
+    "14.14 N"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Fx = 10 cos30° ≈ 8.7 N.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Suppose A = 6i + 4j and B = 2i - cj are two vectors in xy-plane. What is the value of c that A + B = 8i + 2j?",
+   "options": [
+    "-2",
+    "-3",
+    "2",
+    "3"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). j-components: 4 - c = 2, so c = 2.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "For what value of b the vectors A = i + 2j + 3k and B = i + bj - k are orthogonal?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). A·B = 1 + 2b - 3 = 0 gives b = 1.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The types of vectors lying on the same plane are",
+   "options": [
+    "Parallel vectors",
+    "Collinear vectors",
+    "Coplanar vectors",
+    "Orthogonal vectors"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Vectors in one plane are coplanar.",
+   "source": "Temari.et — Grade 12 Physics 2018 E.C. entrance exam version 2 answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/24a5e490/Grade-12-Physics_2018-EC-Version-2_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Vector quantities are represented by______",
+   "options": [
+    "direction only.",
+    "magnitude and direction.",
+    "dimensionless values.",
+    "magnitude only."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). A vector needs magnitude and direction.",
+   "source": "Temari.et — Grade 12 Physics 2017 E.C. entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/b1cae828/Grade-12-Physics_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Two displacement vectors have magnitudes 4 m and 3 m. Which one of the following is NOT the possible value of the magnitude of their resultant vector?",
+   "options": [
+    "7 m",
+    "1 m",
+    "12 m",
+    "5 m"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Resultant must lie between 1 m and 7 m; 12 m is impossible.",
+   "source": "Temari.et — Grade 12 Physics 2017 E.C. entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/b1cae828/Grade-12-Physics_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A train is moving along a straight line with a constant acceleration of 5 m/s² when it passes by a traffic light point. From there on, if the time taken by the train to reach a velocity of 30 m/s is 4 seconds, then what is the distance of the train from the traffic point after 8 seconds?",
+   "options": [
+    "160 m",
+    "80 m",
+    "320 m",
+    "240 m"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). u = 30 − 5×4 = 10 m/s; s = 10×8 + ½×5×64 = 240 m.",
+   "source": "Temari.et — Grade 12 Physics 2017 E.C. entrance exam answer key (real past paper as stated by source)",
+   "sourceUrl": "https://content.temari.et/past-papers/b1cae828/Grade-12-Physics_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Physics Unit 3 Motion in One and Two Dimensions"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A particle starts from rest, accelerates at 2 m/s^2 for 5 s, then moves at constant velocity for 5 s. The total distance travelled is:",
    "options": [

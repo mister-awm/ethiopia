@@ -504,6 +504,482 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Sleeping sickness is transmitted by",
+   "options": [
+    "biting of tsetse flies.",
+    "sexual intercourse.",
+    "eating contaminated food.",
+    "droplet infection."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Trypanosoma causing sleeping sickness is transmitted by tsetse fly bite.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Suppose a clinical nurse used a needle to treat a person with HIV/AIDS. What would be the most appropriate method of controlling such microbial infection?",
+   "options": [
+    "Incineration",
+    "Tyndallization",
+    "Sanitization",
+    "Preservation"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Contaminated needle is destroyed by incineration.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following correctly describes the general features of bacteria? They are unicellular microbes with",
+   "options": [
+    "true nucleus and are omnipresent in nature.",
+    "rigid cell wall and a diverse mode of nutrition.",
+    "mitochondria and a special type of chlorophyll",
+    "Golgi bodies and genetic materials of a cell."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Bacteria: rigid peptidoglycan wall, diverse nutrition, no true nucleus/mitochondria/Golgi.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Question: Which group of archaea are found in volcanic vents and hot vapors that contain either obligate aerobes, facultative aerobes or obligate anaerobes?",
+   "options": [
+    "Hyperthermophiles",
+    "Acidophiles",
+    "Halophiles",
+    "Psychrophiles"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Hyperthermophiles live in extreme heat; halophiles salt, acidophiles acid, psychrophiles cold.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "This item is based on the following choices of feeding habit employed by organisms. I. Using nutrients dissolved in the surrounding medium II. Manufacturing own nutrients by photosynthesis III. Depending on other plants or animals for food. Which method/s the protozoan used to get their nutrition? They employed",
+   "options": [
+    "I only.",
+    "I and II only.",
+    "II and III only",
+    "I, II and III."
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Protozoa as a group: saprozoic absorption, photosynthetic (Euglena), holozoic/parasitic feeding.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following diseases is correctly matched with its symptoms and method of transmission?",
+   "options": [
+    "Chickenpox - runny and stuffy nose - respiratory droplets",
+    "Measles - paralysis and hydrophobia - bite from infected animals",
+    "Polio - commonly no sign and symptoms - fecal-oral-route",
+    "Rabies - swollen and painful protid glands - through infected saliva"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Polio: usually symptomless, faecal-oral. Hydrophobia is rabies, swollen parotid glands mumps.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In order to link a specific microorganism to a specific disease, Koch used mouse as experimental animal... What was his first postulate related with this procedure?",
+   "options": [
+    "The same microorganisms are present in every case of the diseases.",
+    "The isolated microorganisms can cause the same disease to susceptible animal.",
+    "The same pathogens are isolated and re-cultivated from experimental animal.",
+    "The microorganisms are isolated from the tissue of a dead animal and pure culture is prepared."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Koch's first postulate: same microorganism in every case of the disease; isolation/infection/re-isolation follow.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following best describes the process of fermentation in yeast cells?",
+   "options": [
+    "Yeast cells use oxygen to break down glucose and produce ATP, water, and carbon dioxide.",
+    "Yeast cells break down glucose without oxygen, producing ethanol and carbon dioxide.",
+    "Yeast cells produce ATP by converting lactic acid into energy.",
+    "Yeast cells use lactic acid as the main energy source in the absence of oxygen."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Yeast fermentation: glucose without oxygen to ethanol + CO2, net 2 ATP.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is NOT a characteristic of bacteria?",
+   "options": [
+    "Bacteria are single-celled organisms.",
+    "Bacterial cells contain a nucleus to store genetic material.",
+    "Bacteria can have structures like flagella to help them move.",
+    "Some bacteria are useful for processes like fermentation and decay."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Bacteria are prokaryotes with nucleoid, no membrane-bound nucleus.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following best describes the habitat of Archaea?",
+   "options": [
+    "Archaea are only found in warm, tropical climates.",
+    "Archaea inhabit extreme environments such as hot springs, saline lakes, and deep-sea vents.",
+    "Archaea only live in the human gut.",
+    "Archaea thrive in forested areas with abundant rainfall."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Archaea are extremophiles of hot springs, salt lakes, vents (some also in gut, so 'only' fails).",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary difference between fungi and plants?",
+   "options": [
+    "Fungi can photosynthesize, while plants cannot.",
+    "Fungi do not have cell walls, while plants do.",
+    "Fungi have chitin in their cell walls, while plants have cellulose.",
+    "Fungi are always unicellular, while plants are always multicellular."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Fungal walls chitin, plant walls cellulose; fungi heterotrophic, no chlorophyll.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following diseases is caused by the protozoan Plasmodium?",
+   "options": [
+    "Giardiasis",
+    "Malaria",
+    "Toxoplasmosis",
+    "Amoebiasis"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Plasmodium, carried by female Anopheles, causes malaria.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary mode of transmission for Leishmania parasites?",
+   "options": [
+    "Contaminated water",
+    "Mosquito bites",
+    "Sand fly bites",
+    "Direct human-to-human contact"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Leishmania transmitted by female phlebotomine sand fly bite.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the outer protein shell of a virus called?",
+   "options": [
+    "Envelope",
+    "Genome",
+    "Capsid",
+    "Peplomer"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Capsid is protein coat; envelope is outer lipid layer in some viruses.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following types of viruses contain RNA as their genetic material?",
+   "options": [
+    "Papovavirus",
+    "Parvovirus",
+    "Retroviruses",
+    "Herpesvirus"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Retroviruses carry RNA + reverse transcriptase; others listed are DNA viruses.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Bacterial cell wall is unique due to its",
+   "options": [
+    "Chemical composition",
+    "Freely permeability",
+    "Selective permeability",
+    "Mechanical support"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Peptidoglycan/murein wall is unique to bacteria; cellulose plants, chitin fungi.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which genus of bacteria oxidize hydrogen sulphide to sulphate and make sulphate ions available to be taken by plant roots from the soil?",
+   "options": [
+    "Klebsiella",
+    "Desulphovibrio",
+    "Azotobacter",
+    "Thiobacillus"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Thiobacillus oxidises H2S to sulphate; Desulphovibrio does reverse, others fix nitrogen.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following diseases is caused by food poisoning bacteria?",
+   "options": [
+    "Candidiasis",
+    "Salmonellosis",
+    "Tuberculosis",
+    "Pneumonia"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Salmonella in contaminated food; candidiasis fungal, TB/pneumonia droplet.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is correct concerning the reproductive cycles of viruses?",
+   "options": [
+    "Both lytic and lysogenic life cycles release new viruses without the genetic alteration of the host cell",
+    "In lysogenic life cycle the DNA of the virus integrate with the hostcell's DNA",
+    "Both lytic and lysogenic life cycles undergo the same life cycle but ending with different results",
+    "In lytic life cycle, viruses are released without killing the host cell."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Lysogenic viral DNA integrates into host DNA; lytic release bursts/kills host.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Unlike free living cells, viruses are completely",
+   "options": [
+    "pathogenic to a living cell",
+    "mutual to a living cell",
+    "parasitic to a living cell",
+    "harmful to a living cell"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Viruses are obligate parasites: no ribosomes/metabolism, need living cell.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Even though pasteurization is a technique used to heat milk, beer and other foods, it cannot preserve food unspoiled for years because it.",
+   "options": [
+    "Cannot kill pathogenic micro organisms",
+    "Reduces the nutritional of the food",
+    "is conducted in containers that are not properly sealed",
+    "uses mild temperature that kills most but not all bacteria"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Mild heat kills most pathogens but spores survive; not sterilisation.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which Of the following diseases is caused by a DNA virus?",
+   "options": [
+    "Cold sore",
+    "Aids",
+    "Swine flu",
+    "Corona"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Herpes simplex (cold sore) DNA virus; HIV, influenza, coronavirus RNA.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which stage of the nitrogen cycle needs the role of Rhizobium?",
+   "options": [
+    "Decomposition",
+    "Denitrification",
+    "Nitrogen fixation",
+    "Nitrification"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2014 E.C., Temari.et past paper). Rhizobium in legume nodules fixes N2 to ammonia.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2014 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ecaa9393/Grade-12-Biology_2014-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2014 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Bacteria can cause diseases in all of the following mechanisms EXCEPT",
+   "options": [
+    "changing the genetic structure of host cells.",
+    "entering living cells and disrupting metabolic systems.",
+    "releasing toxins as they multiply.",
+    "invading and growing on the tissues of organs."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Bacteria invade tissues, release toxins, disrupt metabolism; inserting into host DNA is viral.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is a correct comparison of lytic and lysogenic cycles of virus multiplication?",
+   "options": [
+    "Lysogenic cycle releases new viruses using only chronic cycle.",
+    "Lytic cycle involves incorporation of viral DNA into the host DN",
+    "Lytic cycle releases new viruses only by splitting the host cell.",
+    "Both cycles damage the host cell DNA following infection."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Lytic release bursts host; lysogenic integrates viral DNA as prophage.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the chemical composition of bacterial cell wall?",
+   "options": [
+    "starch",
+    "capsule",
+    "Cellulose",
+    "Peptidoglycan"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Bacterial wall peptidoglycan; cellulose plant wall.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In this biology section, a biology student applied a Gram stain two groups of bacteria named X and Y. At the end, he observed that the bacteria X stained purple while bacteria Y stained pink, which of the following could be the correct conclusion of his experiment? Bacteria",
+   "options": [
+    "X and Y are both Gram negative",
+    "Y are Gram positive and X are Gram negative",
+    "X are Gram positive and Y are Gram negative",
+    "Y and X are both Gram positive"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Gram-positive retain crystal violet (purple); Gram-negative take counterstain (pink).",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Bacteria are used in the production of vinegar to",
+   "options": [
+    "dilute ethanoic acid in to vinegar",
+    "produce alcohol in beer",
+    "supply oxygen for the fermenter",
+    "oxidise alcohol to ethanoic acid"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2012 E.C., Temari.et past paper). Acetobacter oxidises ethanol to ethanoic (acetic) acid.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2012 E.C. selected questions answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/bc741b67/Grade-12-Biology_2012-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2012 E.C.",
+   "topic": "Grade 12 Biology Unit 2 Microorganisms"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A bacterium is found to have a thin peptidoglycan layer, an outer membrane containing lipopolysaccharide, and it takes the pink counterstain. It is:",
    "options": [

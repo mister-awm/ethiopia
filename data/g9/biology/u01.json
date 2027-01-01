@@ -327,6 +327,91 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "A mother milks her cow every morning and the milk usually forms curd after three days. What is the first step to investigate why this change happens?",
+   "options": [
+    "Take action to prevent the milk from curdling",
+    "Read scientific articles about the reason for curdling of milk",
+    "Formulate hypothesis about the reason for milk curdling",
+    "Ask a question why the milk forms curd"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Scientific method: observation, then ask a question, before hypothesis and testing.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A drug efficacy test was condueted under similar set up on two groups of infected mice ( A and B), groups A were the control whereas group B were experimental group. A student gave a placebo to the control group and the drug to the experimental group. At the end, the experimental group got better. Which one of the following is true about the result?",
+   "options": [
+    "Conclusion cannot be reached.",
+    "Placebo has better effect.",
+    "The drug has an effect.",
+    "The experiment was wrong."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). With a placebo control under identical conditions, improvement only in the drug group shows the drug has an effect.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Suppose you did an experiment in a biology laboratory and need to report your work to your biology teacher. Which one of the following steps is correct to report the finding?",
+   "options": [
+    "Title → Procedure → Result → Hyothesis → Prediction → Evaluation",
+    "Title → Hypothesis → Procedure → Prediction → Conclusion → Result",
+    "Title → Hypothesis → Prediction → Procedure → Result → Conclusion",
+    "Title → Prediction → Procedure → Hypothesis → Result → Conclusion"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Report order follows the scientific method: title, hypothesis, prediction, procedure, result, conclusion.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which biological tool is correctly matched with its function?",
+   "options": [
+    "Petri dishes - to culture microorganisms",
+    "Burctte - to measure mass of a substance",
+    "Centrifuges - to collect insects",
+    "Theodolite - to measure the rate of water flow"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Petri dishes culture microorganisms; burette measures volume, centrifuge separates by density, theodolite measures angles.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A grade 12 student marked two dots close to each other using a pen on a piece of paper and observed them under a microscope. The two dots appeared well separated under the microscope. This was due to",
+   "options": [
+    "resolution",
+    "magnification",
+    "staining",
+    "mounting."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Resolution is showing two close points as separate; magnification only enlarges.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 9 Biology Unit 1 Introduction to Biology"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A student tests whether temperature affects seed germination by germinating beans at room, cold and hot temperatures and measuring seedling length. The measured seedling length is the",
    "options": [

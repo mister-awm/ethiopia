@@ -391,6 +391,57 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "The periodic table contains two separate rows of inner transition elements located below the main table. These rows contain 14 elements each and belong to the 6th and 7th periods. Based on their position and electron configurations, which pair of element series correctly corresponds to 6th and 7th periods?",
+   "options": [
+    "Halogens, Nobel gas",
+    "lanthanoids, actinoids",
+    "chalcogens, halogens",
+    "actinoids, halogens"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Lanthanoids are period 6 and actinoids period 7 f-block series. Options transcribed as printed (Halogens/Nobel).",
+   "source": "Temari.et Grade 12 Chemistry entrance exam 2018 E.C. version 3 answer-key PDF (site states real entrance questions; Temari-generated key, not official EAES)",
+   "sourceUrl": "https://content.temari.et/past-papers/37a73bd3/Grade-12-Chemistry_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 9 Chemistry Unit 4 Periodic Classification of Elements"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In the modern periodic table, what is the name of the group that contains the most electronegative elements?",
+   "options": [
+    "Alkali",
+    "Halogens",
+    "Chalcogens",
+    "Noble gases"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Halogens, including fluorine, are the most electronegative group.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 4 Periodic Classification of Elements"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "A given element has atomic number of 55 and mass number of 133. Which of the following describes CORRECTLY the property of this element?",
+   "options": [
+    "The non-metallic character of the element is high.",
+    "The metallic character of the element is high.",
+    "The element has high electron affinity.",
+    "The element has high electronegativity."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)). Z=55 is caesium, an alkali metal with very high metallic character.",
+   "source": "Gobezoch Grade 12 Chemistry National Exam 2016 E.C. (site states national exam questions; answers verified independently)",
+   "sourceUrl": "https://gobezoch.com/exams/chemistry-2016",
+   "year": "2016 E.C.",
+   "topic": "Grade 9 Chemistry Unit 4 Periodic Classification of Elements"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "Element X has atomic number 20. Its group, period and block are",
    "options": [

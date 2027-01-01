@@ -620,6 +620,210 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following is a feature of Octopi and squid in phylum mollusea? They have",
+   "options": [
+    "segmented body with head and thorax.",
+    "well-developed brain.",
+    "lung as a breathing structure.",
+    "hard muscular foot with a hard body."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Octopus and squid are cephalopod molluscs with the most developed brain among invertebrates; they breathe by gills. Spelling as in source.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following adaptations is important for survival of polar bear in very cold environments? Having",
+   "options": [
+    "smaller size",
+    "fine silky fur",
+    "blubbers under the skin",
+    "thick wrinkled ears"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). Blubber insulates against heat loss and stores energy.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "In which one of the following alternatives the whole list contains characteristics of animals?",
+   "options": [
+    "Respire, excrete, autotrophic and reproduce",
+    "Unicellular, excrete, heterotrophic and motility",
+    "Heterotrophic, excrete, motility and grow",
+    "Respire, multicellular, autotrophic and reproduce"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Animals are heterotrophic, excrete, move, grow; none is autotrophic or unicellular.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What does it mean if an animal is poikilothermic? It",
+   "options": [
+    "changes its body temperature with environmental condition.",
+    "increases its metabolic rate during cold and hot conditions.",
+    "keeps its body temperature constant regardless of external changes.",
+    "produces heat when temperature falls by activating the hypothalamus"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Poikilotherm body temperature follows surroundings; constant temperature is homeothermic.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which physiological response helps conserve heat when the core body temperature drops?",
+   "options": [
+    "Sweating",
+    "Vasodilation",
+    "Vasoconstriction",
+    "Panting"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Vasoconstriction reduces skin blood flow and heat loss.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The quick withdrawal of your hand from a hot plate is an example of",
+   "options": [
+    "fixed action pattern.",
+    "innate behavior.",
+    "biological clock.",
+    "key stimulus."
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Reflex withdrawal is innate/inborn, not learned.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following processes describes a biological clock?",
+   "options": [
+    "Removal of one's thumb from hot objects quickly",
+    "The growing of plants towards light",
+    "Circannual migration of birds from temperature to tropical areas",
+    "Kinenis and taxes of woodlice and other simple animals"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Yearly (circannual) migration runs on internal biological clock. 'temperature' as in source for temperate.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Identify learned behavior from the following.",
+   "options": [
+    "Dog trained to hunt.",
+    "Honey bee making honey.",
+    "Child withdrawals hand from hot things.",
+    "Ants making nest."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Trained dog is learned; honey-making, reflex, nest-building innate.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The behavior which trainers look, if modified, could lead to the Desired behavior and reward such a behavior is",
+   "options": [
+    "innate",
+    "instinct",
+    "reflex",
+    "operant"
+   ],
+   "correct": "D",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Rewarding successive approximations shapes operant behaviour.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following examples of behavior describes when a animal stops responding to stimulus or cue after a period of repeated exposure?",
+   "options": [
+    "Imprinting",
+    "Reflex",
+    "Habituation",
+    "Conditioning"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Habituation: response fades after repeated harmless stimulus.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "police man trained a dog on how to find explosive materials through Sniffing; on another instant the same police man observed a week old Puppy following him to the roadside. Which one of the following is Correct about the behaviors of the animal in the observation?",
+   "options": [
+    "The first case is genetically encoded and he second is adaptive",
+    "Both of the cases indicate natural behavior of the animals",
+    "Both of the cases indicate learned behavior of the animals",
+    "The first cases develop through trial and the second genetically Coded."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Trained sniffing = conditioning, puppy following = imprinting; both learned in textbook classification.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "The Ethiopian wolf (Canis simensis) lives and hunt in packs. During patrolling their habitat, both male and female wolves of the group maintain their area with urine containing pheromone. This pattern of behavior best exemplifies",
+   "options": [
+    "courtship behavior",
+    "territorial behavior",
+    "operant behavior",
+    "learned behavior"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Scent-marking/defending area is territorial behaviour.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 11 Biology Unit 2 Animals"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A mammal moves from a cold highland to a hot lowland. Which combination of responses will help it avoid overheating?",
    "options": [

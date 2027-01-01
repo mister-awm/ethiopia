@@ -334,6 +334,57 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following Ethiopian biological research institutes is known for housing a major gene bank in Africa?",
+   "options": [
+    "Addis Ababa University Biology Department",
+    "Institute of Biodiversity Conservation",
+    "Akiliu Lemma Institute of Pathobiology",
+    "Armauer Hansen Research Institute"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Institute of Biodiversity Conservation (now Ethiopian Biodiversity Institute) holds a major gene bank.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 1 Applications of Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary purpose of creating transgenic organisms? To",
+   "options": [
+    "generate pathogenic organisms that fight against non-pathogenic ones",
+    "produce organisms that mimic human beings in every aspect of behaviors",
+    "promote expression of desired genes that improve nutritional quality of organisms",
+    "produce novel organisms that can affect reproduction across different species"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Transgenic organisms express a desired gene from another species, e.g. improved nutrition.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 12 Biology Unit 1 Applications of Biology"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "It is possible to produce human insulin in a bacteria strain. The insulin gene should be inserted in a plasmid and the recombinant DNA plasmid should be inserted into a bacterium. What is the role of bacterium in this process?",
+   "options": [
+    "The source of insulin and modification",
+    "The source of plasmid and insulin production",
+    "Multiplying the recombinant DNA molecule",
+    "Joining the gene of insulin with the gene of plasmid"
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2013 E.C., Temari.et past paper). Bacterium copies recombinant plasmid as it divides and produces insulin; joining done in lab with ligase.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2013 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/ae8595bd/Grade-12-Biology_2013-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2013 E.C.",
+   "topic": "Grade 12 Biology Unit 1 Applications of Biology"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A farmer sprays glyphosate on a field of transgenic maize and only the weeds die. The maize survives because it carries a gene for an enzyme that:",
    "options": [

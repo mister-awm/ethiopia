@@ -411,6 +411,108 @@
   },
   {
    "type": "mcq",
+   "section": "Entrance",
+   "text": "A student concluded that the stage of meiosis on a prepared slide of plant tissue he observed was Anaphase II. What do you think was the reason to come to this conclusion? Observation of",
+   "options": [
+    "divided centromere and separated sister chromatids",
+    "reformed nuclear envelope and reappearance of nucleolus",
+    "one chromosome from each homologous pairs at the poles",
+    "crossing over between non-sister chromatids of homologous pairs"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2016 E.C., Temari.et past paper). In anaphase II centromeres divide and sister chromatids separate; homologues separate in anaphase I, crossing over is prophase I.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2016 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/380164a9/Grade-12-Biology_2016-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2016 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which of the following is correct about mitosis? It is a division of",
+   "options": [
+    "somatic cells to make daughter cells with half chromosome.",
+    "sex cells to make identical daughter cells with doubled chromosome.",
+    "somatic cells to make identical daughter cells.",
+    "sex cells to make different daughter cells."
+   ],
+   "correct": "C",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Mitosis: somatic cells to two identical daughters, chromosome number kept. Halving/sex cells is meiosis.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "Which one of the following features is common for mitosis and meiosis? They both involve",
+   "options": [
+    "replication of DNA and the formation of daughter cells.",
+    "production of daughter cells identical to the parent cell",
+    "formation of cells with the same chromosome number as parent cell.",
+    "spermatogenesis and oogenesis processes in males and females"
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Both replicate DNA first and form daughter cells; identical/same number is mitosis only, gamete formation meiosis only.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "All of the following events occur during telophase I of meiosis I cell division EXCEPT",
+   "options": [
+    "crossing over takes place.",
+    "each of the spindle fibers disappears.",
+    "set of chromosomes come together.",
+    "nuclear envelope reforms."
+   ],
+   "correct": "A",
+   "explanation": "Collected entrance question (2017 E.C., Temari.et past paper). Crossing over is prophase I; telophase I reforms nuclei as spindle disappears.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2017 E.C. answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/b3f53df3/Grade-12-Biology_2017-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2017 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What is the primary function of meiosis in organisms?",
+   "options": [
+    "To produce genetically identical daughter cells for growth and repair",
+    "To produce gametes (sex cells) with half the number of chromosomes",
+    "To replicate DNA for cellular repair",
+    "To divide somatic cells for tissue regeneration"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). Meiosis makes haploid gametes; identical daughters is mitosis.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
+   "section": "Entrance",
+   "text": "What happens during the S phase of the cell cycle?",
+   "options": [
+    "The cell grows and accumulates nutrients",
+    "DNA is replicated to form sister chromatids",
+    "The nuclear envelope dissolves, and chromosomes condense",
+    "The cytoplasm divides into two separate cells"
+   ],
+   "correct": "B",
+   "explanation": "Collected entrance question (2018 E.C., Temari.et past paper). S = synthesis: DNA replication. Growth is G1, cytokinesis divides cytoplasm.",
+   "source": "Temari.et Grade 12 Biology entrance exam 2018 E.C. version 2 answer key (site states real entrance questions)",
+   "sourceUrl": "https://content.temari.et/past-papers/57f4658d/Grade-12-Biology_2018-EC_Entrance-Exam_Answer-Key.pdf",
+   "year": "2018 E.C.",
+   "topic": "Grade 10 Biology Unit 4 Cell Reproduction"
+  },
+  {
+   "type": "mcq",
    "section": "Entrance-style",
    "text": "A cell with 2n=16 undergoes mitosis. Each daughter cell will have",
    "options": [
